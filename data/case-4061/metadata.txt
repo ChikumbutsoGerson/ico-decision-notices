@@ -1,0 +1,6 @@
+Organisation: Crown Prosecution Service
+Date: 2024-01-02
+Sector: Police and criminal justice
+Decision: FOI 31(1): Not upheld
+Abstract: The complainant requested copies of witness statements relating to the trial of Paul Burrell. The Crown Prosecution Service (“CPS”) refused the request, citing the exemptions for law enforcement (section 31) and personal information (section 40(2)). The Commissioner’s decision is that CPS appropriately applied the exemptions contained in section 31(1)(a)-(c) of the FOIA to withhold the requested information. The Commissioner does not require CPS to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027947/ic-262880-s0x5.pdf

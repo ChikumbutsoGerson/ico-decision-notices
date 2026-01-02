@@ -1,0 +1,6 @@
+Organisation: Forest of Dean District Council
+Date: 2023-06-14
+Sector: Local government
+Decision: EIR 12(5)(f): Upheld, EIR 14: Upheld, EIR 5(1): Not upheld
+Abstract: The complainant requested information relating to a development. Forest of Dean District Council (the “council”) initially handled the request under the FOIA but reconsidered it under the EIR during the Commissioner’s investigation and withheld the information under the exception for the interests of the information provider (regulation 12(5)(f)). The Commissioner’s decision is that the council initially wrongly handled the request under the FOIA and breached regulation 5(1) and regulation 14 and that it failed to demonstrate that the exception in regulation 12(5)(f) is engaged. The Commissioner requires the council to disclose the requested information to the complainant.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025572/ic-208843-c4r1.pdf

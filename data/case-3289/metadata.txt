@@ -1,0 +1,6 @@
+Organisation: Information Commissioner's Office
+Date: 2024-04-17
+Sector: Other
+Decision: FOI 44(1)(a): Not upheld
+Abstract: The complainant has requested information relating to a personal data breach (PDB) investigation. The Information Commissioner’s Office (ICO) provided some information within scope of the request but refused to provide the remaining information citing section 44(1)(a) FOIA (prohibitions on disclosure).The Commissioner’s decision is that the ICO is entitled to rely section 44(1)(a) to withhold the requested information. The Commissioner does not require further steps.FOIA - section 44(1)(a) Complaint not upheld.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4029403/ic-270452-f8x2.pdf

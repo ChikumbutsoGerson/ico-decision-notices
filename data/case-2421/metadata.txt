@@ -1,0 +1,6 @@
+Organisation: London Borough of Merton
+Date: 2024-09-05
+Sector: Local government
+Decision: FOI 12: Not upheld, FOI 14: Upheld
+Abstract: The complainant submitted a request to the London Borough of Merton (the council) for a cabinet paper in relation to a named car park. The Commissioner’s decision is that the council correctly relied upon regulation 12(5)(d) (confidentiality of proceedings) to withhold the requested information, and that the public interest favoured maintaining the exception. However, in failing to issue a proper refusal notice, within 20 working days, the council breached regulation 14(3) of the EIR.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4030970/ic-296168-n9m8.pdf

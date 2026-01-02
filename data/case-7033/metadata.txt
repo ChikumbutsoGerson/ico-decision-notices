@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2022-11-07
+Sector: Central government
+Decision: FOI 31: Not upheld, FOI 40: Not upheld, FOI 42: Not upheld
+Abstract: The complainant requested from HM Revenue and Customs (HMRC) all email correspondence between its Chief Executive and “HMRC Sols office” that “includes the string “DR” [disguised remuneration] or the phrase “loan charge”” over a period of eight months in 2018 and 2019. The Commissioner’s decision is that HMRC was correct to withhold information pursuant to sections 31(1)(d), 40(2) and 42 of FOIA. No other FOIA exemptions were used by HMRC to withhold information. The Commissioner does not require HMRC to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022726/ic-133553-h6p5.pdf

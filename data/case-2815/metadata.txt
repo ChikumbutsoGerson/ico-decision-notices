@@ -1,0 +1,6 @@
+Organisation: Northampton General Hospital NHS Trust
+Date: 2024-07-02
+Sector: Health
+Decision: FOI 1: Not upheld
+Abstract: The complainant has requested information about the number of user sessions affected by the presence of a Meta Pixel application on Northampton General Hospital Trust’s website. Northampton General Hospital Trust (‘the Trust’) has stated that it does not hold the requested information. The Commissioner’s decision is that, on the balance of probabilities, the Trust does not hold the requested information under section 1(1)(a) FOIA. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4030218/ic-292888-c5x2.pdf

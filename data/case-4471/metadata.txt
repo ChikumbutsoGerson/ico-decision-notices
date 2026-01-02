@@ -1,0 +1,6 @@
+Organisation: Hampshire County Council
+Date: 2023-10-10
+Sector: Local government
+Decision: FOI 1(1): Upheld, FOI 40(2): Not upheld
+Abstract: The complainant requested information from Hampshire County Council (“the Council”) relating to school transport collection and drop off for the village of Meonstoke. The Council withheld some of the requested information, citing section 40(2) of FOIA (personal information) as its basis for doing so. The Commissioner’s decision is that the Council is entitled to rely on section 40(2) of FOIA to withhold the information it has withheld on this basis. However, he also finds that some information redacted by the council as it does not fall within the scope of the request does, in fact, fall within scope of the request, and that this information should be disclosed. The Commissioner requires the Council to disclose the information redacted from the final sentence of the email sent at 08:19 on 4 November 2022 to ensure compliance with the legislation.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027039/ic-230301-p8y7.pdf

@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2022-10-24
+Sector: Central government
+Decision: FOI 44: Not upheld
+Abstract: The complainant asked HMRC a question about [name redacted]. The Commissioner’s decision is that HMRC was correct to rely on section 44(2) of FOIA and thereby neither confirm nor deny (NCND) whether HMRC holds information of the description specified in the request. The Commissioner does not require HMRC to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022373/ic-186753-t5h8.pdf

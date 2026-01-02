@@ -1,0 +1,6 @@
+Organisation: High Peak Borough Council
+Date: 2023-01-17
+Sector: Local government
+Decision: EIR 12(4)(e): Not upheld, EIR 12(5)(b): Not upheld, EIR 5: Not upheld
+Abstract: The complainant requested information about a complaint they submitted to the Council regarding a specific piece of land and copies of information referred to in the minutes of meetings concerning the land in question. High Peak Borough Council (the Council) provided some information and withheld other information under regulations 12(4)(e) (internal communications) and 12(5)(b) (course of justice). The Commissioner’s decision is that some of the information constitutes the complainant’s own personal data, and as such regulation 5(3) of the EIR applies. The Commissioner has also determined that the Council has correctly applied regulations 12(4)(e) and 12(5)(b) to the information it withheld. The Commissioner does not require any steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023606/ic-163515-d4q9.pdf

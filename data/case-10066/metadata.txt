@@ -1,0 +1,6 @@
+Organisation: Brighton and Hove City Council
+Date: 2020-12-15
+Sector: Local government
+Decision: FOI 10: Upheld, FOI 17: Upheld
+Abstract: The complainant has asked for email correspondence which concerns parking permits, which passed between Brighton and Hove City Council and the Information Commissioner’s Office between I October 2019 and 14 February 2020. The Council repeatedly failed to respond to the complainant’s request until it finally disclosed all of the information it holds which falls within the scope of the complainant’s request. The Council’s disclosures were not made via its FOI Disclosure Log. The Commissioner has decided that the information which the complainant has asked for is comprised of his own personal data. As such, the Commissioner’s decision is that the Council has breached section 17(1) of the FOIA by failing to give the complainant a refusal notice which cited section 40(1) of the Act and an explanation of why that exemption applies. No such refusal notice was given within the twenty working days compliance period provided by section 10 of the FOIA. The Commissioner has therefore decided that the Council has also breached section 10.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2618980/ic-40950-w6n8.pdf

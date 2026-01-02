@@ -1,0 +1,6 @@
+Organisation: Information Commissioner's Office
+Date: 2020-01-10
+Sector: Other
+Decision: FOI 17: Upheld, FOI 43: Not upheld
+Abstract: The complainant has requested information on the costs to the ICO of the provision of legal services by outside bodies.  The ICO has withheld the information it holds under section 40(2) (personal data) and 43 of the FOIA (commercial interests) and considers the public interest favours maintaining the section 43 exemption.  Regarding section 43, the complainant considers that there is greater public interest in releasing the information he has requested, than in withholding it.  The Commissioner’s decision is as follows: The withheld information engages the exemption under section 43(2) of the FOIA and, in line with section 2(2)(b), the public interest favours withholding the requested information under this exemption. The ICO breached section 17(1) as it did not refuse the request within the required timescale of 20 working days. The Commissioner does not require the ICO to take any remedial steps. Information Tribunal appeal EA/2020/0019 allowed in part.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2616931/fs50856917.pdf

@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service
+Date: 2023-02-07
+Sector: Other
+Decision: FOI 10(1): Upheld, FOI 12(1): Not upheld, FOI 16: Not upheld
+Abstract: The complainant has requested information about service complaints raised with the Financial Ombudsman Service (“FOS”).The Commissioner’s decision is that the FOS was entitled to refuse to comply with the request in accordance with section 12(1). The Commissioner also finds that the FOS complied with its obligations under section 16 of FOIA to offer advice and assistance. However he finds that the request was not responded to within the statutory 20 working days’ time limit which is a breach of section 10(1) of FOIA. The Commissioner does not require any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024112/ic-192347-b5q6.pdf

@@ -1,0 +1,6 @@
+Organisation: Stockport Metropolitan Borough Council
+Date: 2025-10-16
+Sector: Local government
+Decision: EIR 6(1)(a): Not upheld
+Abstract: The complainant has requested a copy of a particular email, to be provided to him as a MIME (Multipurpose Internet Mail Extensions) attachment. Instead, Stockport Metropolitan Borough Council (SMBC) disclosed the email by copying and pasting it into a document. The Commissioner’s decision is that SMBC was entitled to rely on regulation 6(1)(a) of the EIR to refuse to disclose the information in the format specified by the applicant. 
+PDF URL: https://ico.org.uk/media2/ps1hvyc0/ic-371176-w6h7.pdf

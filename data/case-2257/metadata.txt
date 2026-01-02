@@ -1,0 +1,6 @@
+Organisation: Rural Payments Agency
+Date: 2024-10-07
+Sector: Central government
+Decision: EIR 12(5)(a): Not upheld, EIR 14(2)(1): Upheld
+Abstract: The complainant has requested information from the Rural Payments Agency (RPA) about named Common Agricultural Policy (CAP) claimants. The RPA initially refused to confirm or deny whether it held this information but ultimately refused to provide the information, citing Regulation 12(5)(a) of the EIR – public safety. The Commissioner’s decision is that the RPA cited Regulation 12(5)(a) correctly and that the public interest lies in withholding the requested information. However, he has decided that the RPA breached Regulation 14(2) of the EIR by failing to issue a refusal notice to the complainant within 20 working days of receipt of the request. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4031409/ic-316889-q3q3.pdf

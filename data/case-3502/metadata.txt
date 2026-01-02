@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2024-03-13
+Sector: Health
+Decision: FOI 1: Not upheld
+Abstract: The complainant has requested information about complaints “for the last 5 years” from NHS England (NHSE). NHSE originally withheld the information under section 21 and 22 of FOIA. This is because some of the information was already accessible to the complainant and because, at the time of the request, the remainder was intended for future publication. NHSE subsequently disclosed information relevant to the request. The complainant is dissatisfied because NHSE disclosed the information in financial years and the complainant considers it was clear that they wanted the information in calendar years. The Commissioner’s decision is that NHSE’s interpretation of the request as being for information in financial years was reasonable and that it complied with section 1(1) of FOIA. It’s not necessary for NHSE to take any corrective steps. Information Tribunal FT/EA/2024/0089 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028950/ic-270955-d4f7.pdf

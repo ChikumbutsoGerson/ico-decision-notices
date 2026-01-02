@@ -1,0 +1,6 @@
+Organisation: Black Country Integrated Care Board
+Date: 2023-11-13
+Sector: Health
+Decision: FOI 1: Not upheld, FOI 38: Not upheld
+Abstract: The complainant has requested review material in relation to Operation Satchel. The NHS Black Country Integrated Care Board “the public authority” refused to provide the requested information, citing section 38(1)(a) (health and safety) and section 40(2) (personal information) of FOIA. The Commissioner’s decision is that, on the balance of probabilities, the public authority has identified all of the information within the scope of the request. The information it does hold is exempt under section 38(1)(a). The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027435/ic-260356-d0h7.pdf

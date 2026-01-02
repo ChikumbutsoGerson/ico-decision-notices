@@ -1,0 +1,9 @@
+Organisation: Chief Constable Avon & Somerset Constabulary
+Date: 2025-07-23
+Sector: Police and criminal justice
+Decision: FOI 1: Upheld, FOI 10: Upheld
+Abstract: The complainant has requested information about its Reoffender data science model from Avon & Somerset Police. Avon & Somerset Police disclosed some information and advised some was not held, but its response was incomplete.  
+
+The Commissioner’s decision is that Avon & Somerset Police has breached sections 1(1) and 10(1) of FOIA by failing to respond to parts of the request. He requires Avon & Somerset Police to respond to the points raised by the complainant when requesting an internal review.
+
+PDF URL: https://ico.org.uk/media2/vzobfnow/ic-401478-v2x0.pdf

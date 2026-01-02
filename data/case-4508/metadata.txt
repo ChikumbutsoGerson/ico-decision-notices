@@ -1,0 +1,6 @@
+Organisation: Information Commissioner
+Date: 2023-10-03
+Sector: Other
+Decision: FOI 44: Not upheld
+Abstract: The Commissioner’s decision is that the ICO is entitled to withhold information associated with a complaint case under section 44(1) of FOIA as there’s a prohibition on its disclosure. It’s not necessary for the ICO to take any corrective steps. Information Tribunal EA/2023/0465 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4026992/ic-252382-d6q7.pdf

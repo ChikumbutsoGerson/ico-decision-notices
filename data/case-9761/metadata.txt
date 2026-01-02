@@ -1,0 +1,6 @@
+Organisation: Cormac Solutions Limited
+Date: 2021-03-29
+Sector: Private companies
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested information from Cormac Solutions Limited (“Cormac”), a wholly-owned company serving Cornwall Council, about employees’ bonuses for 2017/2018. Cormac provided some information, but withheld the total amount of the bonuses under section 43(2) of the FOIA – commercial interests. Subsequently, Cormac additionally asserted that the information comprised third party personal data and was exempt under section 40(2). The Commissioner’s decision is that the requested information comprises the personal data of individuals and disclosure would not be lawful, and therefore Cormac correctly withheld the information under section 40(2) of the FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619600/ic-48021-y7j9.pdf

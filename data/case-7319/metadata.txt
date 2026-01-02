@@ -1,0 +1,6 @@
+Organisation: Sussex Police
+Date: 2022-10-14
+Sector: Police and criminal justice
+Decision: FOI 10: Upheld, FOI 30(1): Not upheld
+Abstract: The complainant requested copies of emails relating to a specific email account of a senior officer containing the words “drone”, “Gatwick”, and “witness” between certain dates. Sussex Police refused the request citing that the information would be withheld citing section 30 (1) (a) (investigations and proceedings) and section 40(2) (personal information) of FOIA. The Commissioner has upheld the exemption of the information under section 30 of FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022176/ic-160903-l3l5.pdf

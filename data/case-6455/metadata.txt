@@ -1,0 +1,6 @@
+Organisation: UK Space Agency
+Date: 2023-01-03
+Sector: Other
+Decision: FOI 43: Partly upheld
+Abstract: The complainant has requested information relating to the SABRE (Synergetic Air Breathing Rocket Engine) project. The UK Space Agency (UKSA) disclosed information but withheld some under section 43(1) (trade secrets) and 43(2) (commercial interests). The Commissioner has decided that aspects of the withheld information engage section 43(1) (trade secrets) and the withheld information in it’s entirety engages section 43(2). The Commissioner has also decided that the public interest lies in maintaining the exemption for the majority of the information but favours disclosure for milestone description headings and associated Government Financing Activity (‘GFA’) information. The Commissioner requires the public authority to take the following steps to ensure compliance with the legislation:Disclose schedule 4, as marked up by the Commissioner in the confidential annex, to the complainant.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023683/ic-182325-j3l0.pdf

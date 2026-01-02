@@ -1,0 +1,11 @@
+Organisation: Information Commissioner
+Date: 2022-11-05
+Sector: Other
+Decision: FOI 31: Not upheld
+Abstract: The complainant has requested a list of all the fields in a casework database. The above public authority relied on section 31 of FOIA (law enforcement) to withhold the information. The Commissioner’s decision is that section 31 of FOIA is engaged and the balance of the public interest favours maintaining this exemption. The Commissioner does not require further steps.
+
+
+
+
+Keywords: database, hackers, system architecture
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022703/ic-156894-m1j3.pdf

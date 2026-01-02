@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2023-07-13
+Sector: Health
+Decision: FOI 44(1)(a): Not upheld
+Abstract: The complainant has requested information from NHS England in relation to the Data Security &amp; Protection toolkit submitted for 2021/2022. NHS England refused to provide the information, citing section 44(1)(a) of FOIA – prohibitions on disclosure. The Commissioner’s decision is that NHS England was entitled to rely on section 44(1)(a) of FOIA. The Commissioner does not require the public authority to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025920/ic-235423-h2g0.pdf

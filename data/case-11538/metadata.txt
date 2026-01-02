@@ -1,0 +1,6 @@
+Organisation: Sheffield City Council
+Date: 2019-09-17
+Sector: Local government
+Decision: FOI 43: Not upheld
+Abstract: The complainant has requested copies of correspondence between Uber taxis and Sheffield City Council (the “Council”). The Council disclosed some information but withheld the remainder citing the exemptions at sections 41(1) (information provided in confidence) and 43(2) (commercial interests) of the FOIA. The Commissioner’s decision is that section 43(2) is properly engaged and the public interest in maintaining the exemption exceeds that in disclosure of the requested information. The Council was therefore correct to rely on section 43(2) to withhold the remaining information. No steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2615864/fs50824718.pdf

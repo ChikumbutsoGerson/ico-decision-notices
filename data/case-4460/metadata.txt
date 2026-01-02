@@ -1,0 +1,6 @@
+Organisation: HM Treasury
+Date: 2023-10-12
+Sector: Central government
+Decision: FOI 35: Not upheld, FOI 43: Not upheld
+Abstract: The complainant made a request to HM Treasury (“HMT”) for information relating to meetings between HMT and Binance. HMT refused to provide some of the requested information, citing sections 35(1)(a) (formulation and development of government policy, 40(2) (personal data of third parties) and 43(2) (commercial interests) of FOIA. The Commissioner’s decision is that HMT has correctly relied on sections 35(1)(a) and 43(2) of FOIA. The Commissioner does not require any steps to be taken. Information Tribunal FTT EA/2023/0444 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027066/ic-236010-d4d5.pdf

@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2021-02-12
+Sector: Other
+Decision: FOI 40: Upheld, FOI 43: Upheld
+Abstract: The complainant requested information from the BBC about how much it had spent in defending an equal pay claim brought by the journalist Samira Ahmed. The BBC withheld the information, citing the exemption at section 43(2) of the FOIA: prejudicial to commercial interests. Belatedly, it stated that it also considered that part of the requested information comprised the personal data of external legal counsel and was additionally exempt under section 40(2) of the FOIA: third party personal data. The Commissioner’s decision is that, while the exemption at section 43(2) of the FOIA is narrowly engaged, the public interest favours disclosure of the information. She has also decided that the exemption at section 40(2) is not engaged in respect of Counsel’s fees, since it would be lawful, fair and transparent to disclose it. The Commissioner requires the BBC to take the following step to ensure compliance with the legislation: disclose the requested information to the complainant.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619306/ic-38737-g2c0.pdf

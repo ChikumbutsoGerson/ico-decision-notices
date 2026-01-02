@@ -1,0 +1,6 @@
+Organisation: Civil Aviation Authority
+Date: 2023-12-04
+Sector: Other
+Decision: FOI 10: Upheld, FOI 3: Not upheld
+Abstract: The Commissioner’s decision is that under section 3(2) of FOIA the Civil Aviation Authority (CAA) doesn’t hold particular written assurances that the Secretary of State gave, which the complainant has requested. This is because the CAA holds the information on behalf of the Air Travel Trust (ATT) and the ATT isn’t a public authority under FOIA. It’s not necessary for the CAA to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027693/ic-268851-x5c1.pdf

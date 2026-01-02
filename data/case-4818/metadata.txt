@@ -1,0 +1,6 @@
+Organisation: Bristol City Council
+Date: 2023-08-10
+Sector: Local government
+Decision: EIR 12(4)(e): Not upheld, EIR 5(2): Upheld
+Abstract: The complainant requested various information in respect of a members briefing held on 17 August 2022 by Bristol City Council (the ‘Council’). The Council provided some information, but refused to provide the video of the briefing, originally relying on section 40(2) of the FOIA (personal information) to withhold the information. During the course of the Commissioner’s investigation the Council amended its position and reconsidered the request under the EIR. It continued to withhold the video recording on the basis that it contained personal information (regulation 13) but also cited regulation 12(4)(e) (internal communications) as a further exception to the whole of the recording. The Commissioner’s decision is that the Council was entitled to rely on regulation 12(4)(e) to withhold the video recording. However, the Commissioner has also recorded a breach of regulation 5(2) as the Council failed to respond to the request within the required timescales.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4026169/ic-212507-q9y6.pdf

@@ -1,0 +1,6 @@
+Organisation: South Gloucestershire Council
+Date: 2024-06-03
+Sector: Local government
+Decision: EIR 13(1): Not upheld, EIR 14(1): Upheld
+Abstract: The complainant has requested information about a particular planning application. South Gloucestershire Council (SGC) disclosed some information which fell outside of the scope of the request. At internal review, SGC said it held no other recorded information about the application. However, during the Commissioner’s investigation it located information falling within the scope of the request, which it refused to disclose, citing regulations 12(5)(f) (Interests of information provider) and 13(1) (Personal data) of the EIR. The Commissioner’s decision is that regulation 13(1) was properly engaged. However, by initially handling a request for environmental information under FOIA, SGC breached regulation 14(1) of the EIR.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4029941/ic-277857-m9k8.pdf

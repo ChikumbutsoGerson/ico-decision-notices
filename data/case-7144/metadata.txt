@@ -1,0 +1,6 @@
+Organisation: Care Quality Commission
+Date: 2022-10-31
+Sector: Health
+Decision: FOI 10: Upheld, FOI 31(1)(g): Not upheld
+Abstract: The complainant has requested the Care Quality Commission (CQC) to disclose the information it holds regarding the CQC’s investigation and subsequent outcomes in respect of the protected disclosure information they supplied. The CQC refused to disclose the requested information citing section 31(1)(g) by virtue of 31(2)(c) of FOIA (law enforcement). The Commissioner’s decision is that the CQC is entitled to refuse to disclose the requested information in accordance with regulation 31(1)(g), by virtue of 31(2)(c) of FOIA. The CQC however breached section 10 by failing to respond to the complainant’s request within 20 working days of receipt. The Commissioner does not require any further action to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022441/ic-154399-s4k4.pdf

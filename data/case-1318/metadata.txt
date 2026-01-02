@@ -1,0 +1,6 @@
+Organisation: Secretary of State for Defence (Ministry of Defence)
+Date: 2025-03-28
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 23: Not upheld, FOI 26: Not upheld
+Abstract: The complainant submitted a request to the Ministry of Defence (MOD) seeking a copy of the 2017 version of ‘JSP 398 - UK Rules of Engagement’. The MOD provided the complainant with a redacted version of this with the material being withheld on the basis of sections 23(1) (security bodies), 24(1) (national security), 26(1)(a) and (b) (defence), 27(1)(a) and (b) (international relations), and 40(2) (personal data) of FOIA. The Commissioner’s decision is that the redacted material information is exempt from disclosure on the basis of section 23(1) and sections 26(1)(a) and (b) of FOIA. However, the MOD breached sections 10(1) and 17(1) by failing to respond to the request within 20 working days.
+PDF URL: https://ico.org.uk/media2/nopjstwt/ic-346415-k1q7.pdf

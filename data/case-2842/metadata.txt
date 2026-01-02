@@ -1,0 +1,6 @@
+Organisation: Ysgol Friars
+Date: 2024-06-27
+Sector: Education
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested copies of the minutes of the Governing Body at Ysgol Friars (the School) which dealt specifically with two employment tribunal cases. The School provided copies of the minutes in question, subject to some information being redacted under section 40(2) (personal information) and section 44 (prohibitions on disclosure). During the course of the Commissioner’s investigation the School withdrew its reliance on section 44 of the FOIA but maintained the section 40(2) applied to the request. The School stated that it also considered some of the withheld information to be exempt under section 41 (information provided in confidence) and section 42 (legal professional privilege). The Commissioner’s decision is that the School has correctly applied section 40(2) to all of the withheld information. He does not require any steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4030191/ic-282267-k6p5.pdf

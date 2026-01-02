@@ -1,0 +1,6 @@
+Organisation: Information Commissioner's Office
+Date: 2025-11-19
+Sector: Other, Regulators
+Decision: FOI 31(1)(g): Not upheld, FOI 44(1)(a): Not upheld
+Abstract: The complainant has requested information associated with an investigation into data loss by South Yorkshire Police. The ICO’s final position was to disclose some information due to the passage of time, and to withhold the remainder under sections 31(1)(g) and 44(1) of FOIA. These exemptions concern law enforcement and prohibitions on disclosure, respectively. The Commissioner’s decision is that sections 31(1)(g) and 44(1)(a) are engaged and he doesn’t require further steps.
+PDF URL: https://ico.org.uk/media2/vztdjpj5/ic-385275-p6r3.pdf

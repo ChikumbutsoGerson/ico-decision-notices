@@ -1,0 +1,6 @@
+Organisation: Financial Conduct Authority
+Date: 2022-01-20
+Sector: Other
+Decision: FOI 12: Not upheld, FOI 40: Not upheld, FOI 44: Not upheld
+Abstract: The complainant has requested information relating to guidelines for strong customer authorisation (SCA). The FCA provided some information but refused to disclose some of the requested information under 40(2), 43(2) and 44(1)(a) FOIA. It refused to comply with part 2 of the request under section 12 FOIA. The Commissioner’s decision is that section 40(2) and 44(1)(a) FOIA were applied correctly to the withheld information (section 43(2) FOIA was applied to the same information that the Commissioner found section 44(1)(a) FOIA to apply to and so section 43(2) was not considered any further). The FCA was also correct to refuse to comply with part of the request under section 12 FOIA. The Commissioner requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019465/ic-97291-n2d4.pdf

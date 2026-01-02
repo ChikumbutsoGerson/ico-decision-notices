@@ -1,0 +1,6 @@
+Organisation: Charity Commission
+Date: 2023-01-06
+Sector: Local government
+Decision: FOI 38: Upheld, FOI 40: Not upheld
+Abstract: The Commissioner’s decision is that the Charity Commission is entitled to withhold the name of the corporate trustee of a specific charity under section 38 and section 40(2) FOIA, which concern health and safety and personal data respectively. Information Tribunal appeal EA/2023/0052 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023717/ic-172290-v3r4.pdf

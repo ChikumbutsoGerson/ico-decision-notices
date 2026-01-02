@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2025-05-15
+Sector: Health
+Decision: FOI 1(1): Upheld, FOI 10(1): Upheld, FOI 31(1)(g): Not upheld, FOI 17(1): Upheld
+Abstract: The Commissioner’s decision is that NHS England (NHSE) is entitled to withhold information about enforcement undertakings in relation to  the Countess of Chester NHS Foundation Trust under section 31(1)(g) of FOIA. This exemption concerns law enforcement. NHSE’s handling of the request didn’t comply with sections 1(1), 10(1) and 17(1) of FOIA. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/4fnpvyxy/ic-351751-n1j8.pdf

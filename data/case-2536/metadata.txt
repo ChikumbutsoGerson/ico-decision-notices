@@ -1,0 +1,6 @@
+Organisation: National Archives
+Date: 2024-08-13
+Sector: Central government
+Decision: FOI 37: Not upheld
+Abstract: The complainant has requested copies of four closed files that relate to the late Rudolph Hess. The National Archives (‘TNA’) relied on section 37(1)(a) of FOIA (communications with the Sovereign and the awarding of honours) to withhold three of the files and advised that it was withholding the fourth file under section 40(2) of FOIA (third party personal information). TNA later withdrew its reliance on section 40(2) and disclosed the fourth file to the complainant. The Commissioner’s decision is that TNA was entitled to rely on section 37(1)(a) of FOIA to withhold the remaining three files. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4030726/ic-303257-g0j6.pdf

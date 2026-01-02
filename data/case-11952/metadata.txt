@@ -1,0 +1,6 @@
+Organisation: National Archives
+Date: 2019-06-10
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 41: Not upheld
+Abstract: The complainant has requested information about a closed file. The National Archives (TNA) refused to disclose the information citing the exemptions in sections 41(1) and 40(2) of the FOIA. The Information Commissioner’s decision is that TNA has correctly applied section 41(1) - provided in confidence to the withheld information. The Commissioner found that TNA breached section 10. The Commissioner does not require the public authority to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2615132/fs50796993.pdf

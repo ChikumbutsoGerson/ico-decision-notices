@@ -1,0 +1,6 @@
+Organisation: Transport for Greater Manchester
+Date: 2022-12-02
+Sector: Other
+Decision: EIR 12(4)(d): Not upheld, EIR 13: Not upheld
+Abstract: The complainant requested copies of proposal documents and correspondence relating to a proposed Active Neighbourhood Scheme. Transport for Greater Manchester (TfGM) disclosed reports and correspondence with redactions for personal data under regulation 13(1) and withheld draft plans, including drawings and maps under regulation 12(4)(d) of the EIR. The Commissioner’s decision is that TfGM has correctly applied the regulation 13 exception to withhold the personal data from the information disclosed and has also correctly engaged regulation 12(4)(d) to the draft plans and the balance of the public interest favours maintaining the exception.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023228/ic-154458-r2t6.pdf

@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2021-08-18
+Sector: Other
+Decision: FOI 11: Upheld
+Abstract: The complainant requested data, relating to iPlayer usage, in a machine-readable format. The BBC provided this data, but not in a machine-readable format. The Commissioner’s decision is that the BBC has failed to comply with its obligations under section 11 of the FOIA. The Commissioner requires the BBC to take the following steps to ensure compliance with the legislation: provide the complainant with a copy of the requested information in a machine-readable format.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4017930/ic-90942-k0x5.pdf

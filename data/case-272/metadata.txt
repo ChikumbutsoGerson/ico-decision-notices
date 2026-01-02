@@ -1,0 +1,8 @@
+Organisation: NHS England
+Date: 2025-10-16
+Sector: Health
+Decision: FOI 21: Upheld, FOI 40(2): Upheld
+Abstract: The complainant has requested information from NHS Commissioning Board (“NHS England”) about the Independent Review of Gender Identity Service for children and young people including the terms of appointment for the Chair of the review. NHS England refused to comply with the request citing section 21 (information already reasonably accessible) and section 40(2) (Personal Information) of FOIA.
+The Commissioner’s decision is that NHS England correctly relied on sections 21 and 40(2) to withhold the information.
+The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/5nncpl0s/ic-368836-d4c9.pdf

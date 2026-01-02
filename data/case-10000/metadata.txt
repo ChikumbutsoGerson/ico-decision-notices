@@ -1,0 +1,6 @@
+Organisation: Information Commissioner's Office
+Date: 2021-01-13
+Sector: Other
+Decision: FOI 44: Not upheld
+Abstract: The complainant has requested a copy of the Register of Relevant Digital Service Providers. The Information Commissioner’s Officer withheld the information, relying on section 44(1) of the FOIA to do so, because it believed that disclosure would breach the Data Protection Act. The Commissioner’s decision is that disclosure of the information would breach the Data Protection Act and therefore the ICO has correctly relied on section 44(1) of the FOIA to withhold it. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619121/ic-40162-k2s5.pdf

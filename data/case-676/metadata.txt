@@ -1,0 +1,6 @@
+Organisation: Information Commissioner's Office
+Date: 2025-07-28
+Sector: Other
+Decision: FOI 44: Not upheld
+Abstract: The Commissioner’s decision is that the ICO is entitled to withhold correspondence between the ICO and the Metropolitan Police (the MPS), relating to the Pimeyes facial recognition search engine, under section 44(1) of FOIA as there’s a prohibition on its disclosure. It’s not necessary for the ICO to take any corrective steps. 
+PDF URL: https://ico.org.uk/media2/rkyb5xui/ic-360765-f3z4.pdf

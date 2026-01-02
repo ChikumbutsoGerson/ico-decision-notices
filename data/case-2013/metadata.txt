@@ -1,0 +1,7 @@
+Organisation: Transport for London
+Date: 2024-11-13
+Sector: Other
+Decision: EIR 12(4)(a): Not upheld, EIR 14(2): Upheld
+Abstract: The complainant has requested information from Transport for London (TfL) about ULEZ cameras. TfL provided explanation as to the technology it uses and ultimately confirmed that it did not hold the information. Though not specified by TfL, this falls under regulation 12(4)(a) of the EIR – information not held. The Commissioner’s decision is that TfL, on the balance of probabilities, does not hold the requested information. However, the Commissioner finds that TfL breached regulation 14(2) of the EIR by failing to issue a refusal notice within the statutory timescale. The Commissioner does not require further steps. Information Tribunal FT/EA/2024/0459 under appeal.
+
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4031854/ic-316125-k1b7.pdf

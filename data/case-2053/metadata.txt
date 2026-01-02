@@ -1,0 +1,6 @@
+Organisation: British Broadcasting Corporation (BBC)
+Date: 2024-11-07
+Sector: Central government
+Decision: FOI 3: Not upheld
+Abstract: The complainant submitted an information request to the BBC for a specific email sent from Laura Kuenssberg to Boris Johnson. The BBC responded that the requested information, if held, would be covered by the derogation and excluded from FOIA. The Commissioner’s decision is that this information, if held at all, is held by the BBC for the purposes of journalism, art or literature, so is not covered by FOIA. He therefore upholds the BBC’s position. The Commissioner does not require further steps, as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4031741/ic-339818-d4l2.pdf

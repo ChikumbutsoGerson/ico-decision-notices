@@ -1,0 +1,6 @@
+Organisation: Medicines and Healthcare Products Regulatory Agency
+Date: 2023-08-10
+Sector: Health
+Decision: FOI 38: Not upheld, FOI 40: Not upheld
+Abstract: The Commissioner’s decision is that the name that the complainant has requested is exempt from disclosure under section 38(1)(a) and section 40(2) of FOIA. This is because disclosure would be likely to endanger another’s mental and physical health and the information is personal data which it would be unlawful to disclose. It isn’t necessary for Medicines and Healthcare products Regulatory Agency to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4026173/ic-237681-b5h2.pdf

@@ -1,0 +1,6 @@
+Organisation: Ministry of Defence
+Date: 2022-05-30
+Sector: Central government
+Decision: FOI 35: Not upheld, FOI 42: Not upheld
+Abstract: The complainant requested legal advice which supported a statement made that the UK’s nuclear deterrent and an increase in its stockpile ceiling is consistent with the UK’s international legal obligations. The Ministry of Defence (MOD) confirmed that it held information falling within the scope of the request but that it considered this to be exempt from disclosure on the basis of sections 24 (national security), 26 (defence), 35 (Law Officers’ advice) and 42 (legal professional privilege) of FOIA. The Commissioner’s decision is that the MOD was entitled to rely on the exemption at section 42(1) in respect of all of the withheld information, and section 35(1)(c) in respect of some of the withheld information. The Commissioner does not require the MOD to take any further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022029/ic-127535-c6s1.pdf

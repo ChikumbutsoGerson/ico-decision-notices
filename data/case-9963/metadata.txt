@@ -1,0 +1,6 @@
+Organisation: London Borough of Waltham Forest
+Date: 2021-01-27
+Sector: Local government
+Decision: FOI 40: Not upheld, FOI 43: Partly upheld
+Abstract: The complainant asked the public authority for a copy of any correspondence relating to an information technology company called AnyVision. The public authority withheld all of the information held relying on the exemption at section 43(2) FOIA (prejudice to commercial interests) and some of the information held relying on the exemption at section 40(2) FOIA (personal data). The Commissioner concluded that the public was entitled to withhold some of the information held on the basis of section 43(2) and was entitled to rely on section 40(2) as the basis for withholding personal data.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619191/ic-49783-p1s4.pdf

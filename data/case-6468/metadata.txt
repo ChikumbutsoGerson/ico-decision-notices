@@ -1,0 +1,6 @@
+Organisation: Leeds City Council
+Date: 2022-12-22
+Sector: Local government
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 31: Not upheld
+Abstract: The complainant requested various information about CCTV cameras installed within the Leeds area. Leeds City Council (the Council) provided some information but withheld the specific location of cameras under section 31(1)(a) (Law enforcement). The Commissioner’s decision is that the Council correctly applied section 31(1)(a) to the request. However, in failing to respond to the request within 20 working days, the Commissioner finds that the Council breached sections 10 and 17 of the FOIA. The Commissioner does not require any steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023670/ic-184503-q0c5.pdf

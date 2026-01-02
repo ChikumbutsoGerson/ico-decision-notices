@@ -1,0 +1,9 @@
+Organisation: Secretary of State for the Home Department (Home Office)
+Date: 2025-05-29
+Sector: Central government
+Decision: FOI 40(2): Not upheld
+Abstract: The complainant requested information about immigration raids carried out in specific postcode areas of Kent between 2022 to 2024. The Home Office provided information in scope of the request but explained that the information with five or fewer results was being withheld as it related to third party individuals under section 40(2) – personal information. 
+The Commissioner’s decision is that the Home Office was entitled to rely on  section 40(2) of FOIA to withhold information in scope of the request in this case. 
+The Commissioner does not require any steps as a result of this decision.  
+
+PDF URL: https://ico.org.uk/media2/lhnpiudg/ic-348550-b0p4.pdf

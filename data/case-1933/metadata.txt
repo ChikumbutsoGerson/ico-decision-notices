@@ -1,0 +1,6 @@
+Organisation: Stafford Borough Council
+Date: 2024-11-27
+Sector: Local government
+Decision: EIR 12(5)(b): Not upheld, EIR 14(2)(1): Upheld, EIR 5(2): Upheld
+Abstract: The complainant has requested information relating to a planning enforcement complaint she had made. Stafford Borough Council (“the Council”) disclosed some information but withheld other information under section 42 of FOIA (the exemption for legal professional privilege). During the Commissioner’s investigation, the Council reconsidered the request under the EIR and confirmed that some information which comprised legal advice was being withheld under regulation 12(5)(b) (the exception for the course of justice). The Commissioner’s decision is that the Council was entitled to rely on regulation 12(5)(b) of the EIR to withhold the information. However, it failed to provide a response and a refusal notice within the time for compliance, which breached regulation 5(2) and regulation 14(2) of the EIR.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4032009/ic-312693-k3v8.pdf

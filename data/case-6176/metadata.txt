@@ -1,0 +1,6 @@
+Organisation: Environment Agency
+Date: 2023-02-01
+Sector: Central government
+Decision: EIR 12(4)(b): Not upheld, EIR 14(2)(1): Upheld
+Abstract: The complainant requested information from the Environment Agency (EA) relating to salmon stock exploitation rates. EA refused the request under regulation 12(4)(b) as manifestly unreasonable. The Commissioner’s decision is that EA is entitled to rely on regulation 12(4)(b) of the EIR to refuse to comply with the request and that the public interest favours maintaining the exception. However, EA breached regulation 14(2) of the EIR by not issuing a refusal notice stating that it was relying on an exception within the statutory timeframe. The Commissioner does not require any steps. First-tier tribunal (General Regulatory chamber) information rights appeal EA/2023/0111 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023972/ic-201267-m3x2.pdf

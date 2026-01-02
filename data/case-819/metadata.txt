@@ -1,0 +1,12 @@
+Organisation: London Borough of Bromley
+Date: 2025-07-04
+Sector: Local government
+Decision: FOI 1: Not upheld, FOI 40(2): Not upheld
+Abstract: The complainant submitted a four-part request, requesting information associated with a fixed penalty notice (FPN) they received in 2024 and later appealed.
+London Borough of Bromley (the ‘Council’) provided information in response to part one, two and four. It stated it did not hold any further information within scope of the request. 
+In response to part three the Council withheld information under section 40(2) of FOIA, as it considered this to be personal data.
+The Commissioner’s decision is that, on the balance of probabilities, the Council does not hold any further information, other than that which has already been disclosed. 
+The Council is also entitled to withhold the roles and names of Council officer(s) under section 40(2) of FOIA as it is the personal data of another individual and disclosure would be unlawful.
+The Commissioner does not require further steps. 
+
+PDF URL: https://ico.org.uk/media2/j0dfmap4/ic-353508-v1j3.pdf

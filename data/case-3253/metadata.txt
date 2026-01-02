@@ -1,0 +1,6 @@
+Organisation: Financial Conduct Authority
+Date: 2024-04-24
+Sector: Other
+Decision: FOI 31: Not upheld, FOI 44: Not upheld
+Abstract: The complainant has requested correspondence relating to a Financial Conduct Authority (“FCA”) investigation. The FCA disclosed some information, but it refused to disclose the remainder, citing sections 31(1)(g) (Law enforcement), 40 (Personal data) and 44(1)(a) (Prohibitions on disclosure) of FOIA. The Commissioner’s decision is that the FCA was entitled to rely on sections 31(1)(g) and 44(1)(a) to withhold the remaining information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4029472/ic-264803-b9p5.pdf

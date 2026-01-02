@@ -1,0 +1,6 @@
+Organisation: Network Rail
+Date: 2023-07-28
+Sector: Other
+Decision: EIR 12(5)(b): Not upheld, EIR 9: Not upheld
+Abstract: The complainant has requested signalling diagrams. Network Rail (‘NR’) withheld the requested information, citing regulation 12(5)(b) (manifestly unreasonable) of the EIR. The Commissioner’s decision is that to comply with the request would impose a grossly oppressive burden on NR and it’s entitled to refuse the request under regulation 12(5)(b). The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4026061/ic-235699-g8f5.pdf

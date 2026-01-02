@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service
+Date: 2023-01-24
+Sector: Other
+Decision: FOI 40(1): Upheld
+Abstract: The complainant has requested correspondences between the Financial Ombudsman Service (the FOS) and Halifax regarding a complaint. FOS relied on section 40(1) of FOIA to withhold the information for it would be the complainant’s own personal data. The Commissioner’s decision is that FOS was entitled to rely on section 40(1) to withhold the requested information. The Commissioner does not require any further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023779/ic-174023-g7r2.pdf

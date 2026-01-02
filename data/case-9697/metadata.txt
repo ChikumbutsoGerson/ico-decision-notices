@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2021-04-20
+Sector: Other
+Decision: FOI 10: Upheld
+Abstract: The complainant requested information from the BBC about taxi bookings which were made through the BBC's central booking system and their overall costs. The Commissioner’s decision is that the BBC has breached section 10(1) of the FOIA in that it failed to provide a valid response to the request within the statutory time frame of 20 working days. The Commissioner requires the BBC to respond to the complainant’s request in accordance with the FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619695/ic-91242-q6s5.pdf

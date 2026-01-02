@@ -1,0 +1,6 @@
+Organisation: Liverpool University Hospitals NHS Foundation Trust
+Date: 2022-10-20
+Sector: Health
+Decision: EIR 12(5)(b): Not upheld, EIR 14: Upheld
+Abstract: The complainant has requested structural surveys of a building. Liverpool University Hospitals NHS Foundation Trust relied on section 42 of FOIA (Legal Professional Privilege) to withhold the requested information. The Commissioner’s decision is that the Trust should have dealt with the request under the EIR, however he also finds that regulation 12(5)(b) is engaged in respect of the withheld information and that the balance of the public interest favours maintaining the exception. As the Trust failed to rely on an EIR exception within 20 working days, it breached Regulation 14 of the EIR. The Commissioner does not require further steps. Information Tribunal FTT EA/2022/0331 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022328/ic-147660-q5x2.pdf

@@ -1,0 +1,6 @@
+Organisation: Leicestershire County Council
+Date: 2022-09-08
+Sector: Local government
+Decision: EIR 12(5)(b): Not upheld
+Abstract: The complainant requested information relating to defects in a specific road. Leicestershire County Council (the “council”) disclosed some information but withheld other information under the exceptions for the course of justice (regulation 12(5)(b)), internal communications (regulation 12(4)(e)) and personal data (regulation 13). The Commissioner’s decision is that the council correctly withheld the information under regulation 12(5)(b). The Commissioner does not require the council to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4021700/ic-146983-h7b8.pdf

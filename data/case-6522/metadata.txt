@@ -1,0 +1,6 @@
+Organisation: Ministry of Justice
+Date: 2022-12-19
+Sector: Central government
+Decision: FOI 31(1)(a): Not upheld
+Abstract: The complainant has requested information about attempts to access banned websites on the MoJ’s systems. The MoJ refused to comply with the request, citing section 31(1)(a) (law enforcement). The Commissioner’s decision is that the information engages section 31(1)(a) and the public interest lies in maintaining the exemption. The Commissioner does not require the public authority to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023452/ic-193427-z2z0.pdf

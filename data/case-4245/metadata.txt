@@ -1,0 +1,6 @@
+Organisation: Ofgem
+Date: 2023-11-20
+Sector: Other
+Decision: FOI 44: Not upheld
+Abstract: The Commissioner’s decision is that Ofgem is entitled to withhold information about an application for an Independent Distribution Network Operators licence under section 44(1) of FOIA as there’s a prohibition on its disclosure. It’s not necessary for Ofgem to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027521/ic-255419-n3j5.pdf

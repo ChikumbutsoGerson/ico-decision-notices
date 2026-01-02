@@ -1,0 +1,6 @@
+Organisation: UK Health Security Agency
+Date: 2022-11-03
+Sector: Central government
+Decision: FOI 1(1)(a): Not upheld, FOI 10(1): Upheld
+Abstract: The complainant has requested information from the United Kingdom Health Security Agency (“UKHSA”), in relation to detailed age brackets for SARS-CoV-2 variants of concern and variants under investigation in England. UKHSA advised that it does not hold the information specified, in accordance with section 1(1)(a) of FOIA. The Commissioner’s decision is that, on the balance of probabilities, UKHSA does not hold the requested information. However, he has decided that UKHSA did not comply with the requirements of section 10(1) of FOIA, as it did not respond to the request within 20 working days. The Commissioner does not require the UKHSA to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022667/ic-159204-t4m1.pdf

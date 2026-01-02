@@ -1,0 +1,6 @@
+Organisation: Information Commissioner
+Date: 2022-11-30
+Sector: Other
+Decision: FOI 1: Not upheld
+Abstract: The complainant requested information from the Information Commissioner (ICO) about a named individual’s involvement in a data breach at the university. The ICO explained that it did not hold information in scope of the request.The Commissioner’s decision is that, on the balance of probabilities, the ICO does not hold the requested information. The Commissioner does not require the ICO to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023182/ic-184484-f2p8.pdf

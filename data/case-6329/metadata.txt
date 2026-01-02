@@ -1,0 +1,10 @@
+Organisation: Carmarthenshire County Council
+Date: 2023-01-18
+Sector: Local government
+Decision: FOI 10: Upheld, FOI 41: Not upheld
+Abstract: The complainant requested disclosure of a safeguarding report by Carmarthenshire County Council (the council).
+The council explained that no safeguarding report had been produced but instead disclosed a draft safeguarding response to the complainant containing redactions relying on section 40(2) of FOIA (personal data).
+The Commissioner’s decision is that the council should have relied on section 41 of FOIA (information provided in confidence) to withhold the information.
+The Commissioner’s decision is that the council breached section 10(1) of FOIA by failing to provide a valid response to the request within the statutory time frame of 20 working days.
+No steps are required. Information Tribunal FTT EA/2023/0343 appeal withdrawn.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023628/ic-170941-l3y4.pdf

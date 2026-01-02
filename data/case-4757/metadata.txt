@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2023-08-21
+Sector: Central government
+Decision: FOI 43: Not upheld
+Abstract: The complainant requested inspection reports of the working conditions of migrant farm workers. The Home Office disclosed the reports, with information which identified the farms and all individuals, redacted under sections 40 (Personal information) and 43 (Commercial interests). The complainant maintained that the farm names and addresses should be disclosed. The Commissioner’s decision is that the Home Office was entitled to rely on section 43 of FOIA to withhold the farm names and addresses.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4026261/ic-228099-h3v5.pdf

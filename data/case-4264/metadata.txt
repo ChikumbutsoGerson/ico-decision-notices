@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2023-11-16
+Sector: Central government
+Decision: FOI 44(1)(a): Not upheld
+Abstract: The complainant has requested information from HM Revenue and Customs (HMRC) regarding the names of registered childcare providers and payments made in relation to each, over three financial years. The Commissioner’s decision is that HMRC was entitled to rely on section 44(1)(a) of FOIA (the prohibitions on disclosure exemption) to refuse to disclose the requested information. The Commissioner does not require HMRC to take any further steps. Information Tribunal FTT appeal EA/2023/0492 withdrawn.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027466/ic-248397-f2g2.pdf

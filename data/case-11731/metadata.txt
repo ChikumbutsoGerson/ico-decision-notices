@@ -1,0 +1,6 @@
+Organisation: Cabinet Office
+Date: 2019-07-30
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 31: Not upheld
+Abstract: The complainant has requested certain PREM files (Prime Ministerial correspondence files) relating to the Lockerbie bombing. The Cabinet Office, after some delay, refused to provide this information citing the exemptions at section 23 (security bodies), section 24 (national security), section 27 (international relations) and section 31 (law enforcement) as its basis for doing so. It upheld this at internal review. The Commissioner’s decision is that the Cabinet Office is entitled to rely on section 31 as its basis for withholding the requested information. In failing to provide a timely response, the Cabinet Office contravened its obligation under section 1 and section 10 of the FOIA. No steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2615533/fs50784346.pdf

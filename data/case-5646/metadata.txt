@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2023-03-27
+Sector: Other
+Decision: FOI 12: Not upheld, FOI 16: Upheld, FOI 17: Upheld
+Abstract: The complainant has requested information about complaints made against John Peel (aka John Robert Parker Ravenscroft) between 1 January 1967 and 25 October 2004. The BBC confirmed under section 1(1)(a) FOIA that on the balance of probabilities it did not hold the requested information. However in the internal review the BBC did explain the limitations of the searches it had conducted but confirmed to conduct further searches would exceed the cost limit under section 12 FOIA. The Commissioner’s decision is that section 12 FOIA would be applicable in this case as it would exceed the cost limit for the BBC to determine whether or not information is held falling within the scope of the request. However the BBC breached section 16 and 17(5) FOIA in the handling of this request. The Commissioner requires the BBC to comply with its obligations under section 16 FOIA in relation to this request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025102/ic-217319-p9t8.pdf

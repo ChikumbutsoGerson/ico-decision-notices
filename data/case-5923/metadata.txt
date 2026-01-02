@@ -1,0 +1,6 @@
+Organisation: London Borough of Lewisham
+Date: 2023-02-27
+Sector: Local government
+Decision: EIR 12(5)(b): Not upheld, EIR 14(1): Upheld, EIR 5(2): Upheld
+Abstract: The complainant requested legal advice relating to an application for the designation of a Neighbourhood Area and Neighbourhood Forum in the Bell Green area. The London Borough of Lewisham (the “council”) disclosed some information and withheld legal advice under the exemption for legal professional privilege (section 42 of the FOIA). The council subsequently reconsidered the request under the EIR and withheld the information under the exception for the course of justice (regulation 12(5)(b)). The Commissioner’s decision is that the council wrongly handled the request under the FOIA and breached regulation 5(2) and regulation 14(1) but that it is entitled to rely on regulation 12(5)(b) of the EIR to refuse to provide the requested information. The Commissioner does not require the council to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024445/ic-212505-k1k9.pdf

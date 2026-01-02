@@ -1,0 +1,6 @@
+Organisation: Royal Berkshire NHS Foundation Trust
+Date: 2022-06-01
+Sector: Health
+Decision: FOI 1: Not upheld, FOI 10: Upheld
+Abstract: The complainant requested serious incident reports into Covid-19 outbreaks. The Royal Berkshire NHS Foundation Trust initially relied on section 40(2) – personal data – and section 41 of FOIA – actionable breach of confidence – to withhold the information, but disclosed a redacted version during the course of the investigation. The Commissioner’s decision is that the Trust has now disclosed all the information it holds within the scope of the request. However, the Trust failed to identify all the information that it held within the scope of the request within 20 working days and therefore breached section 10 of FOIA. The Commissioner does not require further steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022092/ic-118976-b3m6.pdf

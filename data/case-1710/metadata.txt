@@ -1,0 +1,7 @@
+Organisation: British Film Institute
+Date: 2025-01-10
+Sector: Other
+Decision: FOI 1(1): Not upheld, FOI 40(2): Not upheld
+Abstract: The complainant requested information about particular funding applications. The British Film Institute (BFI) disclosed relevant information, withholding some under sections 40(2), 41(1) and 43(2) of FOIA. These exemptions concern personal data, information provided in confidence and commercially sensitive information, respectively. The Commissioner’s decision is that BFI complied with section 1(1) of FOIA and holds no other information within scope of the complainant’s request. BFI was also entitled to withhold personal data from information it disclosed, under section 40(2). The Commissioner does not require further steps. Information Tribunal FT/EA/2025/0049 under appeal.
+
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4032417/ic-323217-t5z9.pdf

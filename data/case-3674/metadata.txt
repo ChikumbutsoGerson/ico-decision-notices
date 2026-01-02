@@ -1,0 +1,6 @@
+Organisation: Cabinet Office
+Date: 2024-02-15
+Sector: Central government
+Decision: FOI 1: Upheld, FOI 40: Not upheld
+Abstract: The complainant submitted a request to the Cabinet Office seeking information it held relating to a visit to the University of Southampton in March 2018 concerning the diaries and letters of the 1st Earl and Countess Mountbatten. The Cabinet Office disclosed some information to the complainant but sought to withhold additional information on the basis of sections 40(2) (personal data) and 41(1) (information provided in confidence) of FOIA. The complaiant challenged the Cabinet Office’s decision to withhold information and argued that additional information was likely to be held falling within the scope of his request. During the course of the Commissioner’s investigation the Cabinet Office withdrew its reliance on section 41(1) and located additional information falling within the scope of the request. The Commissioner’s decision is that, on the balance of probabilities, the Cabinet Office has now located all of the information falling within the scope of the request. The Commissioner has also concluded that the information withheld on the basis of section 40(2) is exempt from disclosure on the basis of this provision of FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028475/ic-208105-g1h9.pdf

@@ -1,0 +1,6 @@
+Organisation: West of England Combined Authority
+Date: 2022-10-05
+Sector: Local government
+Decision: FOI 17: Upheld, FOI 40(2): Not upheld
+Abstract: The complainant has requested information from the West of England Combined Authority (“WECA”) regarding expenses claims and full copies of declarations/registers of interests for WECA Mayor Dan Morris. WECA provided the complainant with some information, however it redacted the remainder, advising that it is the Mayor’s address and therefore is personal data. The Commissioner’s decision is that WECA was correct to withhold the requested information, as it is personal data. However, it should have cited section 40(2) of FOIA. As it did not cite which exemption of FOIA it was relying on, WECA has breached section 17 of FOIA as the refusal notice was not issued correctly. The Commissioner does not requires the public authority to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4021984/ic-167256-v2d6.pdf

@@ -1,0 +1,6 @@
+Organisation: Bicester Town Council
+Date: 2022-05-20
+Sector: Local government
+Decision: FOI 40(2): Partly upheld
+Abstract: The complainant requested information from Bicester Town Council (“the Council”) relating to the minutes of Personnel Committee Meetings the Council have held in the past five years. The Council withheld the requested information under section 40(5B)(a)(i) (neither confirm nor deny) of FOIA. During the course of the Commissioner’s investigation, the Council revised its position, and cited section 40(2) (personal information) of FOIA to withhold personal information contained within the minutes, and committed to publishing the redacted minutes of future meetings on its website. The Commissioner’s decision is that some of the requested information is the personal data of third parties and is exempt under section 40(2) (personal information) of FOIA. However, some of the information appears to be information that should be published on the Council’s website but is not. The Commissioner requires the Council to take the following step to ensure compliance with the legislation: Disclose, the Personnel Committee meeting minutes for the past five years, that should be visible on the Council’s website, with appropriate redactions for personal data.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4020522/ic-123778-x5y4.pdf

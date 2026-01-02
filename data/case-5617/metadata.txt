@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2023-03-30
+Sector: Health
+Decision: FOI 10: Upheld, FOI 40(2): Not upheld, FOI 41(1): Not upheld
+Abstract: The complainant has requested the number of maternity incidents meeting the threshold for a HSIB (Healthcare Safety Investigation Branch) investigation. NHS England relied on section 40(2) (third party personal data) and section 41 (breach of confidence) to withhold some information where the number of individuals is equal to or fewer than five. The Commissioner’s decision is that NHS England is entitled to rely on section 40(2) and section 41 to withhold the redacted information. However, the Commissioner has recorded a procedural breach of section 10(1) (time for compliance) of FOIA. The Commissioner does not require NHS England to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024848/ic-193264-j6l1.pdf

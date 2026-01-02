@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service
+Date: 2024-02-26
+Sector: Other
+Decision: FOI 17: Upheld, FOI 21: Not upheld, FOI 40(1): Not upheld, FOI 40(2): Not upheld
+Abstract: The complainant has requested information relating to a complaint. The Financial Ombudsman Service (“the public authority”) handled the request as a subject access request (‘SAR’). The Commissioner’s decision is that the public authority was correct to handle the request as a SAR and any other information is exempt under section 21 (information reasonably accessible to applicant via other means) or section 40(2) (personal information). The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028736/ic-289764-s0t5.pdf

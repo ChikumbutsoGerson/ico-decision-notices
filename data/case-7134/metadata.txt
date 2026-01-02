@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2022-10-31
+Sector: Central government
+Decision: FOI 44: Not upheld
+Abstract: The complainant has requested information in respect of UK exporters fined for unlicenced strategic exports between March and November 2021. HMRC relied on section 44(1) of FOIA (statutory prohibition on disclosure) to withhold the information. The Commissioner’s decision is that HMRC correctly relied upon section 44 of FOIA. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022451/ic-159085-t2z0.pdf

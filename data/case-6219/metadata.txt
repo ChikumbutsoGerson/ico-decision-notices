@@ -1,0 +1,6 @@
+Organisation: Driver and Vehicle Licensing Agency
+Date: 2023-01-28
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 31: Not upheld
+Abstract: The Commissioner’s decision is that the Driver and Vehicle Licensing Agency (DVLA) has correctly applied section 31 of FOIA (law enforcement) to a request for blank letter templates. DVLA now intends to disclose one document it had previously withheld and so breached section 10(1) in that regard as it did not communicate this information within 20 working days of the request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023918/ic-203279-x8z1.pdf

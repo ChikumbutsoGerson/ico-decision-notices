@@ -1,0 +1,6 @@
+Organisation: Secretary of State for the Home Department (Home Office)
+Date: 2025-12-01
+Sector: Central government
+Decision: FOI 31: Not upheld
+Abstract: The complainant has requested information about its OPTICA workflow system from the Home Office. The Home Office advised that some of the information was not held, which was not disputed. It refused to provide the remainder citing sections 24(1) (National security), 31(1)(a) and (b) (Law enforcement) and 43(2) (Commercial interests) of FOIA. The Commissioner’s decision is that sections 31(1)(a) and (b) are properly engaged and that the public interest favours maintaining these exemptions. No steps are required.
+PDF URL: https://ico.org.uk/media2/mi2ib4xb/ic-370203-v2w8.pdf

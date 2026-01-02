@@ -1,0 +1,6 @@
+Organisation: Medical Practitioners Tribunal Service
+Date: 2025-09-04
+Sector: Regulators
+Decision: FOI 40(2): Not upheld
+Abstract: The complainant has requested information relating to a Medical Practitioners Tribunal Service (MPTS) hearing about a named doctor. The General Medical Council (GMC) withheld the requested information under section 40(2) of FOIA on the basis that the requested information is third party personal data, and its disclosure would breach data protection law. The Commissioner’s decision is that the GMC is entitled to withhold this information in accordance with section 40(2) of FOIA. The Commissioner does not require the public authority to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/fjgaijgc/ic-368261-g0t1.pdf

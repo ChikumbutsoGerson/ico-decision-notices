@@ -1,0 +1,6 @@
+Organisation: City of York Council
+Date: 2022-02-09
+Sector: Local government
+Decision: EIR 12(5)(a): Not upheld, EIR 14(2)(1): Upheld, EIR 5(2): Upheld
+Abstract: The complainant requested a copy of the HMO (House in Multiple Occupation) database held by City of York Council (the council) for the purposes of planning. Whilst the council provided some information to the complainant, it refused to provide details which would reveal the addresses of student occupied properties, citing regulation 12(5)(a) - public safety, and regulation 12(5)(b) - the course of justice. It then later advised that it was also relying on regulation 13 - personal data. The Commissioner’s decision is that the council is entitled to rely on regulation 12(5)(a), when withholding the street addresses of student HMO’s. However, as the council failed to provide some of the information, and also its refusal notice, within 20 working days, the Commissioner has found there to be a breach of regulation 5(2), and regulation 14(2), of the EIR. The Commissioner does not require the council to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019612/ic-81328-z8d0.pdf

@@ -1,0 +1,6 @@
+Organisation: National Archives
+Date: 2020-12-17
+Sector: Central government
+Decision: FOI 27: Not upheld, FOI 40(2): Not upheld
+Abstract: The complainant has requested information relating to the closed extract listed as “PREM 19/81/1” held by The National Archives (TNA). The withheld information consists of six sentences. TNA withheld two sentences under section 27 and withheld the remaining four sentences under section 40(2) and section 41(1) of the FOIA. The Commissioner’s decision is that TNA is entitled to rely on section 27(1)(a), (c) and (d) of the FOIA to withhold two sentences of the withheld information and in all the circumstances of the case the public interest favours maintaining this exemption. She also found that the TNA is entitled to withhold the remaining four sentences under section 40(2) of the FOIA. The Commissioner has not gone on to consider the application of section 41(1) of the FOIA in relation to those four sentences. However, the Commissioner has recorded a procedural breach of section 10 of the FOIA, as TNA failed to respond to the complainant’s request within the statutory time limits.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619000/ic-45489-f9g7.pdf

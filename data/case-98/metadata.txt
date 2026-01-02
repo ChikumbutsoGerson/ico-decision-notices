@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs (HMRC)
+Date: 2025-11-19
+Sector: Central government
+Decision: FOI 44: Not upheld
+Abstract: The complainant requested information relating to a settlement agreement between HM Revenue and Customs (HMRC) and Amazon. HMRC. HMRC refused to confirm or deny whether it held the requested information and cited section 44(2) (prohibitions on disclosure) of the FOIA. The Commissioner’s decision is that HMRC has correctly relied upon section 44(2) of FOIA to neither confirm nor deny holding the information. The Commissioner does not require any steps to be taken.
+PDF URL: https://ico.org.uk/media2/xxkm3auj/ic-383382-b2p0.pdf

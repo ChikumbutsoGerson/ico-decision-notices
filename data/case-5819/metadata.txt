@@ -1,0 +1,6 @@
+Organisation: Ministry of Justice
+Date: 2023-03-07
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 40: Not upheld
+Abstract: The complainant has requested information about a prisoner complaint he submitted. The Ministry of Justice (‘MoJ’) disclosed some information, but refused to disclose the name of the decision maker for the complaint, citing section 40(2) (Personal information) of FOIA. The Commissioner’s decision is that the MoJ was entitled to apply section 40(2) to refuse the request. However, it breached section 10(1) (Time for compliance) of FOIA in its handling of the request. The Commissioner requires no steps as a result of this decision. First-tier tribunal (General Regulatory chamber) information rights appeal EA/2023/0160 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024551/ic-200440-n0q3.pdf

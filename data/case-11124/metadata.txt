@@ -1,0 +1,6 @@
+Organisation: Historic England
+Date: 2019-12-18
+Sector: Other
+Decision: EIR 5(3): Not upheld
+Abstract: The complainant requested information from Historic England (HE) relating to a planning application. HE provided some information but withheld the rest under regulation 12(5)(b) of the EIR – adversely affect the course of justice. The Commissioner’s decision is that the information held by HE is environmental in nature. However, since the requested information relates to the complainant’s own property, the Commissioner pro-actively considered regulation 5(3) of the EIR. She determined that the withheld information is the personal data of the requester and, as such, under regulation 5(3), there is no duty to disclose the information under the EIR. The Commissioner does not require HE to take any steps. Information Tribunal appeal EA/2020/0022 dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2616835/fer0846299.pdf

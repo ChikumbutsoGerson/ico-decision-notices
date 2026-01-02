@@ -1,0 +1,6 @@
+Organisation: Rotherham Metropolitan Borough Council
+Date: 2022-04-25
+Sector: Local government
+Decision: EIR 13: Partly upheld, EIR 5(3): Not upheld
+Abstract: The complainant requested correspondence regarding the planning history at a specified address. Rotherham Metropolitan Borough Council relied on Regulation 13 (third party personal data), Regulation 5(3) (personal data of the requestor) and Regulation 12(4)(e) of the EIR (internal communications). The Commissioner’s decision is that some of the requested information is the requestor’s own personal data and is thus exempt under Regulation 5(3) of the EIR. The remaining information is the personal data of a third party and is mostly exempt under Regulation 13. However some of the information appears to be information that should be published on the Council’s planning portal, but isn’t. The Commissioner requires the Council to take the following steps to ensure compliance with the legislation. Disclose, to the complainant, any of the emails within the withheld information that should be visible on the Council’s planning portal, with appropriate redactions for personal data.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4020240/ic-109346-t8v9.pdf

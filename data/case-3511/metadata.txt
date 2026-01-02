@@ -1,0 +1,6 @@
+Organisation: Ministry of Defence
+Date: 2024-03-12
+Sector: Central government
+Decision: FOI 17: Upheld, FOI 26: Not upheld
+Abstract: The complainant submitted a request the Ministry of Defence (MOD) seeking a range of information about the Army Officer Selection Board (AOSB), including “detailed selection criteria and [the] pre-set standard” against which candidates are assessed. The MOD initially responded to this part of the request by stating that it did not hold any information in scope. At the internal review stage, it explained that it had identified a “framework” which it considered to fall within the scope of the request. However, the MOD withheld this on the basis of section 26(1)(b) (defence) of FOIA. The Commissioner’s decision is that the withheld information is exempt from disclosure on the basis of section 26(1)(b) of FOIA and that in all the circumstances of the request the public interest favours maintaining the exemption. However, it did breach section 17(1) of FOIA by failing to provide the complainant with a refusal citing section 26(1)(b) with 20 working days of the request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028942/ic-254887-t3n9.pdf

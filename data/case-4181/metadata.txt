@@ -1,0 +1,6 @@
+Organisation: The Crown Estate
+Date: 2023-11-30
+Sector: Other
+Decision: FOI 40: Not upheld
+Abstract: The complainant submitted a request for the addresses of the properties falling under section 5(5) of the Crown Estate Act 1961. The Crown Estate confirmed that it held such information but withheld it on the basis of sections 38(1)(a) and (b) (health and safety) and section 40(2) (personal data) of FOIA. The Commissioner’s decision is that the Crown Estate were correct to rely on section 40(2) to withhold the requested information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028487/ic-248854-h9n7.pdf

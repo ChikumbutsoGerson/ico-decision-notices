@@ -1,0 +1,6 @@
+Organisation: HM Treasury
+Date: 2023-05-09
+Sector: Central government
+Decision: FOI 35: Not upheld, FOI 42: Not upheld
+Abstract: The complainant has requested information about Public Funding and Business Interruption insurance claims. HM Treasury (“HMT”) refused to provide it citing exemptions at section 35 (formulation/development of government policy), section 42 (legal professional privilege) and section 43 (commercial interests) as its basis for doing so. It amended this position at internal review by disclosing some information and by withdrawing reliance on section 43. The Commissioner’s decision is that HMT is entitled to rely on section 35(1)(a) and section 42(1) as its basis for withholding the remainder of the requested information. The Commissioner does not require further steps. First-tier tribunal (General Regulatory chamber) information rights appeal EA/2023/0282 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025116/ic-171317-c0p3.pdf

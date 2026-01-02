@@ -1,0 +1,6 @@
+Organisation: Newcastle City Council
+Date: 2022-10-18
+Sector: Local government
+Decision: EIR 12(5)(e): Not upheld, EIR 13: Partly upheld
+Abstract: The complainant has requested information from Newcastle City Council regarding a selection process for a preferred partner for the development of the Stephenson Quarter. The Commissioner determined that the request should have been considered under the EIR. Having considered the application of regulation 12(5)(e) – adverse effect on the confidentiality of commercial interests – which has similarities to section 43(2) FOIA, he is satisfied that the information was withheld correctly. The Commissioner also considered the application of regulation 13 (personal data) rather than section 40 FOIA. He has decided the council is entitled to rely on regulation 13 in respect of the personal data of individuals who are not employed by the council. However the names of council officers should be disclosed due to their positions as senior decision makers. The Commissioner requires the public authority to take the following step to ensure compliance with the legislation. Disclose the withheld information in paragraph 3.2 of the Stage 2 Report, where it is indicated to be the names of the employees of Newcastle City Council.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022277/ic-130209-n0m5.pdf

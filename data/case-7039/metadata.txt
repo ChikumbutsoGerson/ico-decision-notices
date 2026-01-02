@@ -1,0 +1,6 @@
+Organisation: House of Commons
+Date: 2022-11-07
+Sector: Central government
+Decision: FOI 31(1)(a): Not upheld
+Abstract: The complainant requested from the House of Commons (HoC) information relating to blocked website categories accessible in the HoC. The HoC provided information to some parts of the request but withheld information to the remaining parts and cited section 31(1)(a) (law enforcement) and section 24(1) (national security) of FOIA. The Commissioner’s decision is that the HoC was entitled to withhold the information to request 1 under section 31(1)(a) of FOIA. Also, the public interest in maintaining the exception outweighs the public interest in disclosure. The Commissioner does not require the HoC to take any steps as a result of this decision.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022720/ic-178149-y4b0.pdf

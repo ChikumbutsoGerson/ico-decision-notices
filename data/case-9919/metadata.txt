@@ -1,0 +1,6 @@
+Organisation: Information Commissioner's Office
+Date: 2021-02-05
+Sector: Other
+Decision: FOI 40: Not upheld, FOI 44: Not upheld
+Abstract: The complainant has requested communications between the ICO and NHS Improvement about a FOI complaint the ICO considered under reference FS50800552. The ICO released some information and withheld some under section 40(2) of the FOIA (personal data) and section 44(1)(prohibitions on disclosure). The Commissioner’s decision is as follows: The ICO is entitled to withhold some information the complainant has requested under section 40(2) and section 44(1) of the FOIA. The Commissioner does not require the ICO to take any remedial steps. Information Tribunal appeal EA/2021/0055 appeal allowed in part.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619271/ic-39489-s9k3.pdf

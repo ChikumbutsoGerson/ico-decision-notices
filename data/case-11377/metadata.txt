@@ -1,0 +1,6 @@
+Organisation: National Archives
+Date: 2019-10-18
+Sector: Central government
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested the documents contained within a specific archived file. The National Archives withheld the requested information as it claimed that the information was the personal data of a third party and that disclosure would contravene the General Data Protection Regulation principles. The Commissioner’s decision is that TNA has correctly applied section 40(2) of the FOIA to withhold the information. The Commissioner does not require any further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2616115/fs50870731.pdf

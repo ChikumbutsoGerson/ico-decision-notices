@@ -1,0 +1,8 @@
+Organisation: NHS Property Services Limited
+Date: 2025-09-11
+Sector: Health, Other
+Decision: FOI 1: Not upheld, FOI 10: Upheld
+Abstract: The complainant has requested information about a specific supplier. NHS Property Services Limited (‘the public authority’) disclosed information but denied holding the remainder. 
+The Commissioner’s decision is that, on the balance of probabilities, the public authority has disclosed all of the information it holds and has complied with its section 1 (general right of access to information) of FOIA obligations. However, it breached section 10 (timescale for compliance) of FOIA.  The Commissioner does not require further steps.
+
+PDF URL: https://ico.org.uk/media2/olfdqadv/ic-371942-z3h4.pdf

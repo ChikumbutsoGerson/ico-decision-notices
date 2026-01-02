@@ -1,0 +1,6 @@
+Organisation: Durham County Council
+Date: 2021-11-23
+Sector: Local government
+Decision: FOI 42: Not upheld
+Abstract: The complainant requested information from Durham County Council (“the Council”) comprising the legal advice given to a councillor on whether they should declare a disclosable pecuniary interest (DPI) at a meeting of Great Aycliffe Town Council. The Council withheld the information under section 42(1) of the FOIA: legal professional privilege. The Commissioner’s decision is that the exemption at section 42(1) of the FOIA is engaged, and that balance of the public interests favours the information being withheld under the exemption. The Commissioner does not require the Council to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019124/ic-81057-x7q2.pdf

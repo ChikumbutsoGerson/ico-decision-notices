@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service
+Date: 2023-03-13
+Sector: Other
+Decision: FOI 10: Upheld, FOI 17: Upheld
+Abstract: The complainant requested minutes of particular Committee meetings. The Commissioner’s decision is that the Financial Ombudsman Service breached sections 10(1) and 17(1) of FOIA as it did not communicate all the non-exempt information or issue a refusal notice within 20-working days of the request. It is not necessary for the Financial Ombudsman Service to take any remedial steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024688/ic-200873-m9v3.pdf

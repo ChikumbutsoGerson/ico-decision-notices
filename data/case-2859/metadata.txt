@@ -1,0 +1,6 @@
+Organisation: Information Commissioner's Office
+Date: 2024-06-25
+Sector: Other
+Decision: FOI 44: Not upheld
+Abstract: The Commissioner’s decision is that, under section 44(1) of FOIA, the ICO is entitled to withhold information it received from the Department for Work and Pensions as there’s a prohibition on its disclosure. It’s not necessary for the ICO to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4030190/ic-292802-f3x8.pdf

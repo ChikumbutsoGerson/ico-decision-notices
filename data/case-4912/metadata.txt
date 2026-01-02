@@ -1,0 +1,6 @@
+Organisation: HM Treasury
+Date: 2023-07-21
+Sector: Central government
+Decision: EIR 14: Upheld, FOI 35: Not upheld
+Abstract: The complainant has requested information about a proposed NFT scheme being considered by the United Kingdom Government. The Commissioner’s decision is that the public authority was entitled to rely on section 35 to withhold some of the requested information. The Commissioner has also decided that the public authority should have dealt with part of the request under the EIR. The public authority has breached regulation 14 of the EIR by failing to rely on an EIR exception within 20 working days of the request. The Commissioner requires the public authority to take the following steps to ensure compliance with the EIR . Confirm or deny whether it holds requested environmental information. If, and to the extent that it does hold such information, it must either disclose that information or issue a refusal notice that complies with regulation 14 of the EIR.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4026022/ic-187933-b5f0.pdf

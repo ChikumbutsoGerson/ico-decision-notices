@@ -1,0 +1,6 @@
+Organisation: UK Health Security Agency (UKHSA)
+Date: 2025-06-05
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 42: Not upheld
+Abstract: The Commissioner’s decision is that the requested legal advice about COVID-19 vaccine contracts that UK Health Security Agency (UKHSA) is withholding is exempt from disclosure under section 42(1) of FOIA. This exemption concerns legal professional privilege. The timeliness of UKHSA’s response didn’t comply with sections 10 and 17 of FOIA. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/3wvpukpx/ic-351952-h3h6.pdf

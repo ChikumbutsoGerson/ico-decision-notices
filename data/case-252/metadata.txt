@@ -1,0 +1,6 @@
+Organisation: London Borough of Brent
+Date: 2025-10-21
+Sector: Local government
+Decision: EIR 12(4)(a): Not upheld, EIR 14: Upheld, EIR 5(3): Not upheld
+Abstract: The Commissioner’s decision is that the information requested in parts 1 and 2 of the complainant’s request about a specific property is their own personal data and therefore excepted from disclosure under regulation 5(3) of the EIR. He’s also decided that Brent Council (‘the Council’) doesn’t hold the information requested in part 3 of the request and so regulation 12(4)(a) of the EIR is engaged in respect of that part. Finally, the Council’s response to the request didn’t comply with regulation 14, which concerns refusing a request. The Commissioner doesn’t require further steps.
+PDF URL: https://ico.org.uk/media2/bhsezui0/ic-370684-p6p3.pdf

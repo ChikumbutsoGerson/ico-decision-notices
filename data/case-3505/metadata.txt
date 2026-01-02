@@ -1,0 +1,6 @@
+Organisation: Cabinet Office
+Date: 2024-03-12
+Sector: Central government
+Decision: FOI 37: Not upheld
+Abstract: The complainant has requested information about the awarding of a peerage to Evgeny Lebedev. The Cabinet Office refused the request, citing section 37(1)(b) (The conferring by the Crown of any honour or dignity) of FOIA. The Commissioner’s decision is that section 37(1)(b) of FOIA was applied correctly to withhold the requested information. However, the Commissioner found that the Cabinet Office did not complete its deliberations on the balance of the public interest within a reasonable time, which was a breach of section 17(3) of FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028948/ic-179612-n5v5.pdf

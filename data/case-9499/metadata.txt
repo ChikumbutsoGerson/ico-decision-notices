@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2021-06-22
+Sector: Central government
+Decision: FOI 44: Not upheld
+Abstract: The complainant requested cost information relating to a specific employment tribunal case. HMRC refused to confirm or deny whether the information was held under section 44(2) (statutory prohibition) of the FOIA. The Commissioner’s decision is that HMRC was correct to rely on section 44(2) of the FOIA to neither confirm nor deny whether the information was held. The Commissioner does not require HMRC to carry out any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2620039/ic-40518-t5h7.pdf

@@ -1,0 +1,6 @@
+Organisation: Department for Transport
+Date: 2021-04-30
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 35: Upheld, FOI 36: Upheld, FOI 43: Upheld
+Abstract: The complainant requested details of meetings with Thomas Cook Group. The Department for Transport originally relied on section 22 of the FOIA (intended for publication) to withhold the requested information, before later relying on section 43 (commercial interests) and section 35 (formulation of government policy) or section 36 (effective conduct of public affairs) “in the alternative” to withhold information. The Commissioner’s decision is that the DfT has not demonstrated that section 43(2) of the FOIA is engaged and is therefore not entitled to rely on that exemption. Section 35 of the FOIA is engaged, but the public interest favours disclosure. As the withheld information engages section 35, the section 36 arguments fall away. Finally, as the DfT failed to respond to the request within 20 working days, it also breached section 10 of the FOIA. The Commissioner requires the DfT to take the following steps to ensure compliance with the legislation: disclose the withheld information in Annex B – with the exception of the personal data it has already identified to the Commissioner.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619755/ic-43187-s0x7.pdf

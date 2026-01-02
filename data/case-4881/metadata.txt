@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2023-07-27
+Sector: Other
+Decision: FOI 10: Upheld
+Abstract: The Commissioner’s decision is that the BBC breached section 10(1) of FOIA by failing to provide a valid response to the request within the statutory time frame of 20 working days. No steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4026052/ic-247515-g0v6.pdf

@@ -1,0 +1,6 @@
+Organisation: National Archives
+Date: 2023-11-27
+Sector: Central government
+Decision: FOI 40(2): Not upheld, FOI 41(1): Not upheld
+Abstract: The complainant has requested from The National Archives ‘closed’ information relating to the Elgin Marbles. TNA refused to provide this information, citing section 40(2)(personal information) and section 41(1)(information provided in confidence) of FOIA. The Commissioner’s decision is that TNA has correctly withheld the requested information under section 40(2) and 41(1) of FOIA. However, TNA breached section 17(1) of FOIA by providing its refusal notice late. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027616/ic-256386-w4x2.pdf

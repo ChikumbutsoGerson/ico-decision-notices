@@ -1,0 +1,6 @@
+Organisation: Rotherham Metropolitan Borough Council
+Date: 2022-10-12
+Sector: Local government
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested metadata relating to a previous request they made (see decision notice IC-149219-S0V3). Rotherham Metropolitan Borough Council (“RMBC”) provided some information, but withheld the remainder citing section 40(1) and 40(2) of FOIA (third party personal data) in order to do so. The Commissioner’s decision is that RMBC has correctly relied upon section 40 of FOIA to withhold the information. The Commissioner does not require any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025224/ic-150527-k1z4.pdf

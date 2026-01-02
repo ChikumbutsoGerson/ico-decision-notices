@@ -1,0 +1,6 @@
+Organisation: Secretary of State for Defence (Ministry of Defence)
+Date: 2025-07-28
+Sector: Central government
+Decision: FOI 26: Not upheld, FOI 40: Not upheld
+Abstract: The complainant submitted a request to the Ministry of Defence (MOD) seeking a copy of two reports completed following the ‘Astral Bend’ emergency exercise. The MOD initially withheld the reports in full on the basis of sections 24(1) (national security), and 26(1)(a) and (b) (defence). It subsequently disclosed redacted versions of the reports relying on the above exemptions and section 40(2) (personal data) to withhold information. The Commissioner’s decision is that the redacted information is exempt from disclosure on the basis of sections 26(1)(a) and (b), and section 40(2) of FOIA.
+PDF URL: https://ico.org.uk/media2/d1spir54/ic-362278-b2m4.pdf

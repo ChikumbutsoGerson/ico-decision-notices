@@ -1,0 +1,6 @@
+Organisation: University of Exeter
+Date: 2023-03-28
+Sector: Education
+Decision: FOI 1: Not upheld, FOI 43: Not upheld
+Abstract: The Commissioner’s decision is that, on the balance of probabilities, the University of Exeter (‘the University’) holds no further email correspondence about remuneration matters falling within scope of the request. As such, the University complied with section 1(1) of FOIA. The University was entitled to redact some information in the disclosed emails under section 43(2) as it is commercially sensitive information. It is not necessary for the University to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025109/ic-206663-j7c8.pdf

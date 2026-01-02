@@ -1,0 +1,6 @@
+Organisation: Manchester University NHS Foundation Trust
+Date: 2022-11-25
+Sector: Health
+Decision: EIR 12(5)(e): Upheld, EIR 14(3): Not upheld
+Abstract: The complainant has requested information relating to the sale of a decommissioned hospital site. The Trust withheld information under section 43(2) (commercial interests) of FOIA. It also confirmed that it held no further information relevant to the request. The Commissioner’s decision is as follows:The Trust should have handled the request under the Environmental Information Regulations (‘the EIR’) and therefore breached regulation 14(3) as it incorrectly issued its refusal under FOIA and not the EIR. The withheld information engages regulation 12(5)(e) (commercial or industrial information) and the public interest favours maintaining the exception.On the balance of probabilities, the Trust holds no further information relevant to the request.The Commissioner does not require the public authority to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023103/ic-186762-z9c3.pdf

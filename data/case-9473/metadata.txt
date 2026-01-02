@@ -1,0 +1,6 @@
+Organisation: Frimley Health NHS Foundation Trust
+Date: 2021-06-25
+Sector: Health
+Decision: FOI 43: Upheld
+Abstract: The complainant has requested information relating to Frimley Health NHS Foundation Trust (“the Trust)’s interactions with React Specialist Cleaning LTD, including any invoices. The Trust provided invoices but redacted some information from the invoices on the basis of section 43(2) of the FOIA. The Commissioner’s decision is that Trust has failed to demonstrate that the exemption as set out in section 43(2) of FOIA is engaged in relation to the information that has been redacted. The Commissioner requires the public authority to disclose unredacted copies of the invoices.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2620178/ic-43687-t8l6.pdf

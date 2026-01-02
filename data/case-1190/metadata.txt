@@ -1,0 +1,6 @@
+Organisation: British Broadcasting Corporation (BBC)
+Date: 2025-04-22
+Sector: Central government
+Decision: FOI 17: Upheld, FOI 40: Not upheld
+Abstract: The complainant has requested the dates of any complaints made about Gregg Wallace since 2000. The BBC withheld the information under section 40(2) of FOIA, which concerns personal data. The Commissioner has decided that the BBC correctly applied section 40(2) of FOIA, but the timeliness of its refusal didn’t comply with section 17(1). He doesn’t require any further steps.
+PDF URL: https://ico.org.uk/media2/xoriv2og/ic-362773-g0m3.pdf

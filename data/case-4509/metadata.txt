@@ -1,0 +1,6 @@
+Organisation: Rural Payments Agency
+Date: 2023-10-03
+Sector: Central government
+Decision: EIR 12(3): Not upheld
+Abstract: The complainant has requested information relating to grazing rights and new common land applications. The Rural Payments Agency (“RPA”) disclosed some information but withheld other information, citing regulation 12(3) (personal information) of the EIR. The Commissioner’s decision is that the withheld information engages regulation 12(3) of the EIR and to disclose it would breach the data protection principles. The Commissioner does not require further steps. Information Tribunal EA/2023/0455 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4026991/ic-250917-d7g7.pdf

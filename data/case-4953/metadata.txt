@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2023-07-13
+Sector: Central government
+Decision: FOI 10(1): Upheld, FOI 17: Upheld
+Abstract: The complainant requested meta-data associated with an earlier information request of theirs to HM Revenue and Customs (HMRC). The Commissioner’s decision is that HMRC breached sections 10(1) and 17(1) of FOIA, because it failed to disclose information and issue its refusal for the withheld information within 20 working days of receiving the request. The Commissioner does not require any further steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025925/ic-235940-g3h0.pdf

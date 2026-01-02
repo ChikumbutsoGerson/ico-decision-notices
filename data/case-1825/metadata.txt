@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2024-12-16
+Sector: Central government
+Decision: FOI 1: Not upheld
+Abstract: The complainant requested information relating to section 684 of the Income Tax (PAYE) Regulations (ITEPA). HM Revenue and Customs (HMRC) provided some information in response to the request but said that there is no right to invoke gross pay under section 684 ITEPA 2003.The Commissioner’s decision is that on the balance of probabilities HMRC does not hold further information within the scope of the request and has therefore complied with section 1(1) of FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4032218/ic-310688-v9k4.pdf

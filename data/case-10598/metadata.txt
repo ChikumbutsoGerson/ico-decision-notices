@@ -1,0 +1,6 @@
+Organisation: Metropolitan Police Service
+Date: 2020-06-23
+Sector: Police and criminal justice
+Decision: FOI 30: Upheld, FOI 31: Upheld, FOI 40: Upheld
+Abstract: The complainant has requested information from some withheld chapters of a partly published report from the Metropolitan Police Service (the ‘MPS’). The MPS would neither confirm nor deny (‘NCND’) whether the requested information is held, citing the exemptions at sections 31(3) (law enforcement,) 40(5) (personal information) and 44(2) (statutory prohibition) of the FOIA. During the Commissioner’s investigation, it added reliance on section 30(3) (investigations and proceedings) of the FOIA. The Commissioner’s decision is that sections 31(3), 40(5) and 44(2) are not engaged. Section 30(3) is engaged but the public interest favours providing a confirmation or denial as to whether the information is held. The Commissioner requires the MPS issue a fresh response, which must confirm or deny whether the information is held, and either disclose the requested information or issue a valid refusal notice compliant with section 17 of the FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2617923/fs50909321.pdf

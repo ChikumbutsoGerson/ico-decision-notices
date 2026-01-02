@@ -1,0 +1,6 @@
+Organisation: UK Health Security Agency
+Date: 2022-12-09
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 24: Not upheld
+Abstract: The complainant has requested information relating to COVID-19. The UKHSA refused to provide the requested information, citing section 24(1) (national security) of FOIA. The Commissioner’s decision is that the withheld information engages section 24(1) and the public interest favours maintaining the exemption. The UKHSA breached section 10 (time for compliance with request) in failing to provide its refusal notice within twenty working days of receipt of the request. The Commissioner does not require the public authority to take any steps. First-tier tribunal (General Regulatory chamber) information rights appeal EA/2022/0424 appeal withdrawn.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023337/ic-168787-r6l2.pdf

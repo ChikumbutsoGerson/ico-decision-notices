@@ -1,0 +1,6 @@
+Organisation: Kent County Council
+Date: 2022-04-01
+Sector: Local government
+Decision: EIR 12(4)(e): Not upheld, EIR 14(1): Upheld, EIR 5(1): Upheld
+Abstract: The complainant requested information relating to statutory transfers of land in respect of schools.  Kent County Council (the “council”) refused the request, initially withholding the information under exemptions in the FOIA.  It subsequently reconsidered the request under the EIR, withholding the information under the exceptions for internal communications (regulation 12(4)(e)) and commercial confidentiality (regulation 12(5)(e)).  The Commissioner’s decision is that the council wrongly handled the request under the FOIA and breached regulation 5(1) and 14(1) of the EIR but that it correctly withheld the requested information under regulation 12(4)(e). First-tier tribunal (General Regulatory chamber) information rights appeal EA/2022/0101 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4020090/ic-81180-s6y2.pdf

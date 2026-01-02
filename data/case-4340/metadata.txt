@@ -1,0 +1,6 @@
+Organisation: Parliamentary and Health Service Ombudsman
+Date: 2023-11-02
+Sector: Other
+Decision: FOI 44(1)(a): Not upheld
+Abstract: The complainant has requested a report into a maladministration case. The PHSO refused to provide the requested information, citing section 44(1)(a) (prohibitions on disclosure). The Commissioner’s decision is that the requested information is exempt under section 44(1)(a). The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027301/ic-256162-x7j7.pdf

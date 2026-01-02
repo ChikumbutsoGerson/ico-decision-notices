@@ -1,0 +1,6 @@
+Organisation: Ministry of Defence
+Date: 2023-01-09
+Sector: Central government
+Decision: FOI 26: Upheld, FOI 40(5B): Upheld
+Abstract: The complainant requested information relating to a near miss incident involving a Royal Navy submarine and a ferry in 2018. The Ministry of Defence (MOD) confirmed that it held information falling within the scope of the request but that it considered this to be exempt from disclosure on the basis of sections 24 (national security), 26(1)(b) (defence), and 44(1)(a) (statutory prohibitions on disclosure) of FOIA. The MOD also refused to confirm or deny whether it held information in respect of one part of the request, in reliance on section 40(5B) (third party personal data). The Commissioner’s decision is that the MOD was entitled to rely on section 26(1)(b) in respect of the withheld information, and section 40(5B) in respect of the refusal to confirm or deny that information was held. The Commissioner does not require the MOD to take any further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023733/ic-132778-r1c0.pdf

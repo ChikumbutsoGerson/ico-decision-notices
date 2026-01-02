@@ -1,0 +1,6 @@
+Organisation: Charity Commission for England and Wales
+Date: 2023-01-19
+Sector: Other
+Decision: FOI 10: Upheld, FOI 31(1): Not upheld
+Abstract: The complainant made a request to the Charity Commission for information relating to its investigation into Central Mosque Northampton. The Charity Commission withheld the requested information, relying on the exemptions under sections 31(1) (law enforcement) and 40(2) (personal information) of FOIA. The Commissioner’s decision is that the Charity Commission was entitled to rely on section 31(1)(g) of FOIA to withhold the requested information. However, he has recorded a procedural breach of section 10 of FOIA, as the Charity Commission failed to respond to the complainant’s request within 20 working days of receipt. The Commissioner does not require the Charity Commission to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023649/ic-181436-f1d8.pdf

@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2024-06-24
+Sector: Health
+Decision: FOI 1(1)(a): Not upheld, FOI 10(1): Not upheld
+Abstract: The Commissioner’s decision is that, on the balance of probabilities, NHS England (NHSE) doesn’t hold the requested information about Droxidopa and has complied with section 1(1)(a) and 10(1) of FOIA. It’s not necessary for NHSE to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4030166/ic-295124-f3f3.pdf

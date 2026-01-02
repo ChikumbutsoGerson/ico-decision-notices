@@ -1,0 +1,6 @@
+Organisation: Rotherham Metropolitan Borough Council
+Date: 2022-08-24
+Sector: Local government
+Decision: FOI 40(2): Not upheld
+Abstract: The complainant requested from Rotherham Council (“the council”) unredacted copies of attachments to emails related to a previous case he took to the First-tier Tribunal. The documents were disclosed, however the council made redactions to exclude the identities and contact details of some individuals under Section 40(2) of FOIA. The Commissioner’s decision is that the council was correct to apply section 40(2) to withhold the information from disclosure. The Commissioner does not require the council to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4021524/ic-124772-m0z6.pdf

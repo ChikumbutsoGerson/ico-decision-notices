@@ -1,0 +1,6 @@
+Organisation: Ministry of Defence
+Date: 2020-02-26
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 23: Not upheld, FOI 26: Not upheld, FOI 40: Not upheld
+Abstract: The complainant submitted a request to Ministry of Defence (MOD) for a copy of the second edition of the ‘JSP900: UK Targeting Policy’. The MOD withheld the document on the basis of sections 24(1) (national security), 26(1)(b) (defence), 27(1)(a) (international relations) of FOIA in its entirety. During the course of the Commissioner’s investigation it provided the complainant with a redacted version of the document. It explained that the remaining withheld information was exempt from disclosure on the basis of the exemptions previously cited, but also on the basis sections 23(1) (security bodies) and 40(2) (personal data). The Commissioner has concluded that the remaining withheld information is exempt from disclosure on the basis of sections 26(1)(b), 23(1) and 40(2) of FOIA. However, she has concluded that the MOD breached section 10(1) and section 17(1) of FOIA in the manner in which it handed this request. Information Tribunal appeal EA/2020/0125 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/1s4hiu3h/fs50838374.pdf

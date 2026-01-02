@@ -1,0 +1,6 @@
+Organisation: Financial Conduct Authority
+Date: 2020-06-04
+Sector: Other
+Decision: FOI 17: Upheld
+Abstract: The complainant requested a copy of the notes of an interview with an outgoing Chief Executive. The Financial Conduct Authority initially withheld the requested information, citing sections 40(2) and 44 of the FOIA, before latterly noting that some of the information was already in the public domain. The Commissioner’s decision is that the FCA failed to issue, within 20 working days, a refusal notice specifying all the exemptions on which it eventually came to rely. She therefore finds that the FCA breached section 17 of the FOIA in responding to the request. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2617819/fs50889693.pdf

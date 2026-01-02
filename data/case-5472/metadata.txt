@@ -1,0 +1,6 @@
+Organisation: Companies House
+Date: 2023-04-25
+Sector: Central government
+Decision: FOI 40: Not upheld
+Abstract: Summary wording for website: The complainant has requested information about the payments of Late Filing Penalties for a specific business. Companies House provided some information withinscope of the request, however refused to provide the remainder citing section 40(2) as a basis for doing so. The Commissioner’s decision is that Companies House is entitled to rely on section 40(2) to withhold the requested information. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025032/ic-224650-v3h3.pdf

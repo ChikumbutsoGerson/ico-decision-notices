@@ -1,0 +1,6 @@
+Organisation: Ofgem
+Date: 2019-12-19
+Sector: Other
+Decision: FOI 14: Upheld
+Abstract: The complainant submitted two requests to Ofgem for emails received by the Chief Executive and the Director of Conduct and Enforcement during a specific time period in February 2019. Ofgem refused the requests citing section 14(1) of the FOIA (vexatious requests) as its basis for doing so. Ofgem claimed that section 14(1) applied because compliance with each request would constitute a grossly oppressive burden. The Commissioner’s decision is that Ofgem was not entitled to rely on section 14(1) of the FOIA to refuse the requests. The Commissioner requires Ofgem to issue fresh responses to the requests which do not rely on section 14(1) of the FOIA. Information Tribunal appeal EA/2020/0036 dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2616853/fs50846693.pdf

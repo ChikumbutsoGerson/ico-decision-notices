@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2024-05-16
+Sector: Central government
+Decision: FOI 12(1): Not upheld, FOI 16: Not upheld
+Abstract: The complainant has requested information relating to HMRC’s loan charge and specifically for updates to information contained in a particular report. The Commissioner’s decision is that HMRC was entitled to refuse to comply with the request, citing section 12(1) (cost of compliance exceeds appropriate limit) of FOIA. The Commissioner is also satisfied that there has been no breach under section 16 (advice and assistance) of FOIA. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4029641/ic-271974-g7x1.pdf

@@ -1,0 +1,6 @@
+Organisation: Metropolitan Police Service
+Date: 2022-03-02
+Sector: Police and criminal justice
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested information from the Metropolitan Police Service (the “MPS”) about a certain criminal threshold and why an action taken by a named individual did not meet that threshold. The MPS refused to confirm or deny whether it held information regarding this, citing the exemptions at sections 40(5) (Personal information), 30(3) (Investigations and proceedings) of FOIA. The Commissioner’s decision is that the MPS was entitled to rely on section 40(5) of the FOIA to issue a neither confirm nor deny response. Therefore he did not consider the MPS’ application of section 30(3) of FOIA to the requested information. No steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019771/ic-47322-j8d7.pdf

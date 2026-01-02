@@ -1,0 +1,6 @@
+Organisation: MHRA
+Date: 2023-04-18
+Sector: Health
+Decision: FOI 14: Not upheld, FOI 17: Upheld
+Abstract: The complainant has requested information relating to the covid-19 vaccines. The MHRA refused to comply with the request, citing section 14(1) (vexatious requests). The Commissioner’s decision is that the request was vexatious, in that to deal with the request would cause the MHRA a grossly oppressive burden. However, the MHRA breached section 17 (refusal of request). The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024980/ic-218885-p4x8.pdf

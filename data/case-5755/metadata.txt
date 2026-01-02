@@ -1,0 +1,6 @@
+Organisation: Breckland District Council
+Date: 2023-03-13
+Sector: Local government
+Decision: EIR 12(5)(e): Not upheld
+Abstract: The complainant requested information from Breckland District Council (“the Council”) about grounds maintenance contracts for the Thetford area, specifically a copy of the relevant contract(s). The Council disclosed part of the relevant contract but withheld further information within the contract and the related GIS shapefiles under the confidentiality of commercial information exception under regulation 12(5)(e) of the EIR.The Commissioner’s decision is that the Council was entitled to rely on regulation 12(5)(e) of the EIR to refuse to provide the withheld information. The Commissioner does not require the Council to take any steps. Information Tribunal appeal EA/2023/0198 appeal withdrawn.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024699/ic-155305-b7k0.pdf

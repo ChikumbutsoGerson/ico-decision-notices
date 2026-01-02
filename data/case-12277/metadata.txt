@@ -1,0 +1,6 @@
+Organisation: Sunderland City Council
+Date: 2019-03-08
+Sector: Local government
+Decision: FOI 31(1): Not upheld, FOI 40(2): Not upheld
+Abstract: The complainant has requested information relating to vehicles licensed, or formerly licensed, as hackney carriage licences or Private Hire Vehicles (PHV’s). The council provided the requested information other than the vehicle recognition marks/licence plate numbers (VRM’s). It withheld these on the basis that section 40(2) (personal data) and section 31(1)(a) (prevention and detection of crime) applied. The Commissioner’s decision is that the council was correct to apply section 40(2) to the information. She has also decided that the council was correct to apply section 31(1)(a) to the information. The Commissioner does not require the council to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2614512/fs50793373.pdf

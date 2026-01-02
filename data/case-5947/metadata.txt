@@ -1,0 +1,6 @@
+Organisation: NHS Digital
+Date: 2023-02-22
+Sector: Health
+Decision: FOI 1: Not upheld, FOI 40: Not upheld
+Abstract: The complainant has made a “meta request” for correspondence showing how a previous request was dealt with. The above public authority provided some information and relied on sections 40(1) and 40(2) of FOIA (personal data of the requester and personal data of third parties respectively) to withhold information. The Commissioner’s decision is that the public authority has correctly relied upon sections 40(1) and 40(2) of FOIA in respect of element [1]. In respect of both elements, it has provided the information that fell within the scope of the request. The Commissioner does not require further steps to be taken. First-tier tribunal (General Regulatory chamber) information rights appeal EA/2023/0112 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024405/ic-206289-j5y7.pdf

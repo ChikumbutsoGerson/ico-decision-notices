@@ -1,0 +1,6 @@
+Organisation: Ministry of Justice
+Date: 2022-12-13
+Sector: Central government
+Decision: FOI 1: Not upheld, FOI 10: Not upheld
+Abstract: The complainant requested information about the selection process for jury service. The Ministry of Justice (the ‘MOJ’) initially refused the request citing section 31(1)(c) of FOIA (the exemption for the administration of justice). However, it subsequently issued a revised response in which it explained that the requested information was not held at the time of the request, and was created from staff knowledge on receipt of the request. Whilst the MOJ maintained that that document would remain exempt under section 31(1)(c), the Commissioner must consider the MOJ’s revised position. FOIA does not require public authorities to create recorded information in order to respond to requests. The Commissioner’s decision is that, on the balance of probabilities, the MOJ did not hold the requested information at the time of the request. No steps are required as a result of this notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023440/ic-195684-j8w9.pdf

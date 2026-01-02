@@ -1,0 +1,6 @@
+Organisation: Companies House
+Date: 2025-01-21
+Sector: Central government
+Decision: FOI 41: Not upheld
+Abstract: The complainant submitted a request to Companies House for a copy of an email it had received from a named party. Companies House withheld the information on the basis of sections 40(2) (third party personal data) and 41(1) (information provided in confidence) of FOIA. The Commissioner’s decision is that the requested information is exempt from disclosure on the basis of section 41(1) of FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4032461/ic-322117-y4q4.pdf

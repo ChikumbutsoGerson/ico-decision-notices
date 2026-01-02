@@ -1,0 +1,6 @@
+Organisation: Transport for London
+Date: 2024-02-28
+Sector: Other
+Decision: EIR 12(5)(b): Not upheld
+Abstract: The complainant has requested information relating to damaged ULEZ cameras. Transport for London (“the public authority”) refused the request, citing regulation 12(5)(b). The Commissioner’s decision is that the requested information is exempt from disclosure under regulation 12(5)(b). The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028754/ic-271220-r9q1.pdf

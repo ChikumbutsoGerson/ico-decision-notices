@@ -1,0 +1,6 @@
+Organisation: London Borough of Waltham Forest
+Date: 2023-03-07
+Sector: Local government
+Decision: EIR 5(1): Not upheld, EIR 9: Upheld
+Abstract: The complainant has requested statistical information about the operation of electronic passport gates (“eGates”) at Heathrow Airport. The Home Office said that it did not hold the requested information. The Commissioner’s decision is that the Home Office has not interpreted the request correctly and that, on the balance of probabilities, it holds information falling within the scope of the request. The Commissioner does not require any steps as a result of this decision as the complainant has since pursued the same information under a new, reworded request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024568/ic-204323-y3f3.pdf

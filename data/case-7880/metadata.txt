@@ -1,0 +1,6 @@
+Organisation: Ministry of Justice
+Date: 2022-07-12
+Sector: Central government
+Decision: FOI 21: Not upheld, FOI 40(5B): Not upheld
+Abstract: The complainant has requested information from the Legal Aid Agency (LAA) relating to the qualifications of a specific individual. The Legal Aid Agency is an executive agency of the Ministry of Justice (MOJ). The Commissioner’s decision is that MOJ correctly applied section 40(5B) FOIA in its initial response to neither confirm nor deny (NCND) that it held information within the scope of the request. He also finds MOJ was entitled to rely on section 21. However, the Commissioner finds MOJ breached section 17(1) FOIA as it took longer than 20 working days to inform the complainant that it was relying on an exemption. As a substantive response has now been provided the Commissioner does not require the public authority to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4021137/ic-137233-z1t8.pdf

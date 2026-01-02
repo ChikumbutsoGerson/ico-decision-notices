@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2024-05-29
+Sector: Central government
+Decision: FOI 17(5): Upheld
+Abstract: The complainant requested from HM Revenue and Customs (HMRC) information relating to the raw data and calculation logic that underpins its guidance. The Commissioner’s decision is that HMRC failed to issue a refusal notice within the statutory timeframe and therefore, HMRC breached section 17(5) (refusing a request) of FOIA. The Commissioner does not require further steps as a result of this decision.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4029861/ic-289403-g9j2.pdf

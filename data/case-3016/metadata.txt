@@ -1,0 +1,6 @@
+Organisation: HM Treasury
+Date: 2024-05-30
+Sector: Central government
+Decision: FOI 37: Not upheld, FOI 40: Not upheld, FOI 41: Not upheld
+Abstract: The complainant has requested a file about Parliamentary annuities to the Royal Family listed at The National Archives but retained by HM Treasury (“HMT”). HMT refused to provide it citing sections 40(2) (personal data), section 41(1) (information provided in confidence) and section 37(1)(ac) (communications with members of the Royal Family). It upheld this at internal review. The Commissioner’s decision is that HMT is entitled to rely on section 40(2), section 41(1) and section 37(1)(ac) as its basis for withholding the requested information. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/ehqjuhwt/ic-258888-s5l9.pdf

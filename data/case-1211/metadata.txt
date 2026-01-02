@@ -1,0 +1,6 @@
+Organisation: The National Archives
+Date: 2025-04-15
+Sector: Central government
+Decision: FOI 10(1): Upheld, FOI 17: Upheld, FOI 41: Not upheld
+Abstract: The complainant has requested a copy of their late father’s service record. The National Archives (‘TNA’) disclosed most of the record but relied on section 41(1) of FOIA to redact information relating to medical records. The Commissioner’s decision is that TNA is entitled to rely on section 41(1) of FOIA to withhold the redacted information. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/dmdlexdz/ic-339197-h5n9.pdf

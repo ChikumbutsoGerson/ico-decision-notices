@@ -1,0 +1,6 @@
+Organisation: National Archives
+Date: 2023-12-04
+Sector: Central government
+Decision: FOI 17: Upheld, FOI 27: Not upheld
+Abstract: The Commissioner’s decision is that the National Archives is entitled to withhold information in ‘FCO 40/3624/1 - Closed extracts: Folios 5, 8 and attachments From the open parent piece FCO 40/3624: Sino-British Joint Declaration on Hong Kong’, under section 27(1)(a) of FOIA. This is because disclosing it would prejudice relations between the UK and other States. The National Archives breached section 17(1) of FOIA as it didn’t provide a refusal notice within the required timescale. It’s not necessary for the National Archives to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027694/ic-268575-l1s0.pdf

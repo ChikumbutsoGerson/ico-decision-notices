@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2023-07-19
+Sector: Central government
+Decision: FOI 12: Not upheld, FOI 16: Upheld
+Abstract: Summary wording for website: The complainant requested information about processing timelines for visa extensions. The Home Office relied on section 12 (cost of compliance) of FOIA to refuse the request. The Commissioner’s decision is that the Home Office has properly relied on section 12(1). However, he finds a breach of section 16 (advice and assistance) of FOIA. The Commissioner requires the Home Office take the following step to ensure compliance with the legislation: provide the complainant with advice and assistance, as far as it is reasonable to do so, in accordance with section 16 of FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025960/ic-218195-z8g4.pdf

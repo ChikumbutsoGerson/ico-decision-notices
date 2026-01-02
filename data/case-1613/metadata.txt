@@ -1,0 +1,6 @@
+Organisation: The Clerk of The House - House of Commons
+Date: 2025-02-04
+Sector: The Clerk of The House - House of Commons
+Decision: FOI 24: Not upheld, FOI 40: Not upheld
+Abstract: The complainant submitted two requests to the House of Commons (HoC) seeking details of how reported incidents of stolen/lost IT equipment had been handled. The HoC disclosed some information in response to the request but withheld further information on the basis of sections 24(1) (national security), 31(1) (law enforcement) and 40(2) (personal data). The Commissioner’s decision is that withheld information is exempt from disclosure on the basis of sections 24(1) and 40(2) of FOIA.
+PDF URL: https://ico.org.uk/media2/wx3gsb0k/ic-328102-w4t3.pdf

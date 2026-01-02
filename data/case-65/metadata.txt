@@ -1,0 +1,9 @@
+Organisation: Department for Work and Pensions (DWP)
+Date: 2025-11-25
+Sector: Central government
+Decision: FOI 40(5): Not upheld
+Abstract: The complainant has requested their personal information. The Department for Work and Pensions (“the DWP”) refused to disclose the requested information under section 40(1) of FOIA on the basis that it is the complainant’s own personal data. 
+The Commissioner’s decision is that DWP should have relied on section 40(5)(b) to neither confirm nor deny holding the requested information.
+The Commissioner does not require further steps.
+
+PDF URL: https://ico.org.uk/media2/5w1mdvn5/ic-370571-v6n6.pdf

@@ -1,0 +1,6 @@
+Organisation: Bath and North East Somerset Council
+Date: 2023-10-05
+Sector: Local government
+Decision: EIR 11(4): Partly upheld, EIR 5(2): Partly upheld
+Abstract: The complainant asked for a copy of a noise report and correspondence between named individuals regarding the report. During the Commissioner’s investigation, Bath and North East Somerset Council (the Council) published the noise report. Regarding the requested correspondence, it has disclosed information, but withheld other information under the exception for third party personal information. The complainant is unhappy about the time taken by the Council to provide an internal review. They also consider that further correspondence is held in scope of the request. The Commissioner’s decision is that, on the balance of probabilities, the Council holds no further information in scope of the request. However, he finds that the Council breached regulation 11(4) of the EIR as it did not provide its internal review outcome within 40 working days; and breached regulation 5(2) in respect of an email chain that was disclosed late, during the Commissioner’s investigation. The Commissioner does not require the Council to take any steps as a result of this decision.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027044/ic-227869-r2r1.pdf

@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2022-12-02
+Sector: Health
+Decision: FOI 41: Not upheld
+Abstract: The complainant has requested information relating to the proposed formation of a wholly-owned subsidiary company by South Warwickshire Foundation Trust. NHS England (NHSE) provided some redacted information but withheld the documents making up the business case on the basis of section 41 of the FOIA. The Commissioner’s decision is that NHSE has correctly applied the exemption and the public interest lies in withholding the information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023270/ic-158722-h9w1.pdf

@@ -1,0 +1,6 @@
+Organisation: Swansea Council
+Date: 2022-10-19
+Sector: Local government
+Decision: FOI 1(1): Not upheld, FOI 10(1): Upheld
+Abstract: The complainant has requested information from Swansea Council (“the Council”) regarding personal data breaches since the UK General Data Protection Regulation (UK GDPR) came into force. The Council provided the information that it holds, however, the complainant was not satisfied with some of the information, as they felt it was incorrect. The Council failed to complete an internal review response until the Commissioner explained it needed to be carried out. The Commissioner’s decision is that, on the balance of probabilities, the Council has provided the complainant with the information it holds in relation to the request. The Commissioner cannot consider the accuracy of the information provided. The Commissioner does not require the public authority to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022311/ic-149000-p7f7.pdf

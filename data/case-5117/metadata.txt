@@ -1,0 +1,6 @@
+Organisation: Northumbria Police
+Date: 2023-06-20
+Sector: Police and criminal justice
+Decision: FOI 17: Upheld, FOI 30: Not upheld
+Abstract: The Commissioner’s decision is that Northumbria Police is correct to rely on section 30(3) of FOIA to neither confirm nor deny it holds specific roster records as the information, if held, would be exempt from disclosure under section 30(1), which concerns investigations and proceedings. Northumbria Police did not comply with section 17(1) of FOIA as it did not issue a refusal notice within the required timescale of 20 working days. It is not necessary for Northumbria Police to take any corrective steps. First-tier tribunal (General Regulatory chamber) information rights appeal EA/2023/0333 appeal allowed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025640/ic-229050-p9f0.pdf

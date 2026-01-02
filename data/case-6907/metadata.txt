@@ -1,0 +1,6 @@
+Organisation: Information Commissioner's Office
+Date: 2022-11-15
+Sector: Other
+Decision: FOI 44: Not upheld
+Abstract: The complainant has requested the ICO to disclose information relating to a personal data breach incident which was reported to the ICO by Transform Hospital Group Ltd on 17 December 2020. The ICO refused to disclose the requested information citing section 44 of FOIA. At internal review the ICO also applied section 31(1)(g). The Commissioner’s decision is that the ICO is entitled to refuse to disclose the requested information in accordance with section 44 of FOIA. He therefore does not require any further action to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022861/ic-185589-s7y7.pdf

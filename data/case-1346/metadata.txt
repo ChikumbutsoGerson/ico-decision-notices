@@ -1,0 +1,9 @@
+Organisation: HM Revenue and Customs (HMRC)
+Date: 2025-03-25
+Sector: Central government
+Decision: FOI 44(2): Not upheld
+Abstract: The complainant has requested correspondence provided to HM Revenue & Customs (HMRC) in relation to a specific case. HMRC refused to confirm or deny whether it held the requested information and cited section 44(2) (prohibitions on disclosure) of FOIA.
+The Commissioner’s decision is that HMRC has correctly relied upon section 44(2) of FOIA to neither confirm nor deny holding the information. 
+The Commissioner does not require further steps.
+
+PDF URL: https://ico.org.uk/media2/dlxlm2lf/ic-335372-m3g5.pdf

@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2019-10-03
+Sector: Central government
+Decision: FOI 43: Upheld
+Abstract: The complainant requested performance reports relating to the delivery and performance management of asylum accommodation. The Home Office ultimately provided some relevant information, but refused to provide the remainder citing sections 40(2) (personal information) and 43(2) (commercial interests) of the FOIA. The Commissioner has considered whether the request was interpreted correctly. She has also considered the Home Office’s application of section 43(2). The Commissioner’s decision is that while the request was interpreted correctly, the Home Office applied the exemption provided by section 43(2) incorrectly. The Commissioner requires the Home Office to take the following step to ensure compliance with the legislation: disclose the withheld information, a copy of which was provided to the Commissioner during the course of her investigation, (with appropriate redactions for personal data).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2615935/fs50800153.pdf

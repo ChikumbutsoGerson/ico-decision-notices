@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service
+Date: 2021-02-25
+Sector: Other
+Decision: FOI 12: Not upheld
+Abstract: The complainant requested copies of notifications provided to the Financial Conduct Authority. The Financial Ombudsman Service refused the request as it estimated that the cost of complying would exceed the appropriate limit. The Commissioner’s decision is that the FOS has reasonably estimated that the cost of complying with the request would exceed the appropriate limit and it was therefore entitled to rely on section 12(1) of the FOIA to refuse the request. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619397/ic-60248-p5m1.pdf

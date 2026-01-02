@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2022-09-22
+Sector: Health
+Decision: FOI 36: Upheld
+Abstract: The complainant has requested a report into the National Genomics Informatics System. NHS England relied on section 36 of FOIA to withhold the requested information. The Commissioner’s decision is that NHS England has correctly engaged section 36(2)(c) of FOIA, but that the public interest favours disclosure. The Commissioner requires NHS England to take the following steps to ensure compliance with the legislation: disclose an unredacted copy of the report to the complainant. NHS England may redact contact details and names of junior staff members.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4021977/ic-160709-w2n4.pdf

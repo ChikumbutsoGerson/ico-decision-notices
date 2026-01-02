@@ -1,0 +1,11 @@
+Organisation: Pensions Ombudsman
+Date: 2019-04-29
+Sector: Central government
+Decision: FOI 12: Upheld, FOI 14: Upheld, FOI 21: Upheld, FOI 31(1): Not upheld, FOI 40(2): Not upheld
+Abstract: The complainant has requested information about the AEA Technology pension scheme (“AEAT Scheme”) and the transfer of public sector benefits into that scheme. The Pensions Ombudsman (TPO) refused to comply with the request citing section 12, section 40(2) and section 21 of the FOIA as its reasons for withholding the requested information. Whilst still relying on these exemptions, the TPO later cited section 14, section 41 and section 31(1)(c). The Commissioner’s decision is that TPO correctly applied section 40(2) and section 31(1)(c) to the requested information. However, she is not persuaded that TPO cited section 14 appropriately. The Commissioner does not accept that section 12 applies to part three of the request or that section 21 was correctly applied. The Commissioner requires the public authority to take the following steps to ensure compliance with the legislation:
+
+
+
+
+   Disclose any information TPO holds within the scope of parts one, two and three of the request that has been withheld under section 21. For the avoidance of doubt, this means non personal information concerning the AEAT Scheme and the transfer of public sector benefits, particularly those from UKAEA, that are referred to as “general documents” by the public authority (such as leaflets, booklets, deeds of amendment etc).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2614897/fs50788690.pdf

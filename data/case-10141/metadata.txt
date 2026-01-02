@@ -1,0 +1,6 @@
+Organisation: Sussex Police
+Date: 2020-11-23
+Sector: Police and criminal justice
+Decision: FOI 1: Not upheld
+Abstract: The complainant has requested details about an event involving an MP from Sussex Police (SP). Having initially refused the request citing sections 30(1) (Investigations and proceedings) and 40(2) (Personal information), SP subsequently disclosed the requested information with redactions for personal information under section 40(2) of the FOIA. The complainant did not dispute the redactions, but he believed further information was held. The Commissioner’s decision is that, on the civil standard of the balance of probabilities, no further information is held. No steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2618712/ic-40217-w3r9.pdf

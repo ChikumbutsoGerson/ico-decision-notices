@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2022-03-01
+Sector: Central government
+Decision: FOI 31: Not upheld, FOI 43: Not upheld
+Abstract: The complainant has requested, from the Home Office, information about aerial surveillance of migrants. The Home Office provided a copy of a contact, withholding some content under sections 40(2) (Personal information) and 43(2) (Commercial interests) of FOIA. At a late stage, it added reliance in sections 31(1)(a) (Prejudice to prevention or detection of crime) and section 31(1)(e) (Prejudice to operation of the immigration controls) of FOIA.The Commissioner’s decision is that a late disclosure of information satisfied section 40 so this was not considered. He also found that the Home Office was entitled to rely on sections 43(2) and 31(1)(a) and (e) to withhold the remaining information. The Commissioner does not require the Home Office to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019739/ic-81555-f6y6.pdf

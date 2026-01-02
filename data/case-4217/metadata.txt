@@ -1,0 +1,6 @@
+Organisation: South West Ambulance Service NHS Foundation Trust
+Date: 2023-11-23
+Sector: Health
+Decision: FOI 1: Not upheld, FOI 10(1): Upheld, FOI 40(2): Not upheld
+Abstract: The complainant has requested information from the South Western Ambulance Service Trust (“SWAST”) in relation to a specific review. SWAST has provided some information but says that no further information is held in relation to the request. The Commissioner’s decision is that on the balance of probabilities, SWAST does not hold any further information within the scope of the request. It was also correct to withhold some personal data under section 40(2) of FOIA. However, SWAST failed to provide a response within 20 working days and as such, it has breached section 10(1) of FOIA. The Commissioner does not require any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027547/ic-248229-p4j2.pdf

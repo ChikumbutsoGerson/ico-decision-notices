@@ -1,0 +1,6 @@
+Organisation: Ofgem
+Date: 2022-02-09
+Sector: Other
+Decision: FOI 1: Not upheld, FOI 21: Not upheld
+Abstract: The complainant requested information about the use of “PACE powers.” The Office of Gas and Electricity Markets relied on section 21 of FOIA to withhold the requested information as it was already reasonably accessible to the requestor. The Commissioner’s decision is that Ofgem is entitled to rely on section 21 of FOIA to withhold the requested information and, on the balance of probabilities, holds no further information within the scope of the request. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019640/ic-123392-q7k6.pdf

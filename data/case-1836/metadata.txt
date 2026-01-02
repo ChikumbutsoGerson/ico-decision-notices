@@ -1,0 +1,6 @@
+Organisation: Oxford University Hospitals NHS Foundation Trust
+Date: 2024-12-13
+Sector: Health
+Decision: FOI 10: Upheld
+Abstract: A public authority will breach section 10 of FOIA if it fails to respond to a request within 20 working days. Based on evidence available to the Commissioner, the public authority did not provide a valid response within the statutory time frame. Therefore the Commissioner finds a breach of section 10.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4032103/ic-350123-w7p9.pdf

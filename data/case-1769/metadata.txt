@@ -1,0 +1,6 @@
+Organisation: East Hampshire District Council
+Date: 2024-12-19
+Sector: Local government
+Decision: FOI 1: Not upheld, FOI 40(2): Not upheld
+Abstract: The complainant has requested information relating to their business. East Hampshire District Council disclosed some information (being the number of formal complaints made to it) but withheld the remainder on the basis that it represented the personal data of third parties and was therefore exempt from disclosure under section 40(2) (Personal information) of FOIA. The Commissioner’s decision is that the Council has disclosed the number of formal complaints, and has correctly withheld the remaining information under section 40(2). The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4032252/ic-317814-p4w9.pdf

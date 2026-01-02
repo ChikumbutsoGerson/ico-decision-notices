@@ -1,0 +1,6 @@
+Organisation: United Utilities PLC
+Date: 2024-06-27
+Sector: Private companies
+Decision: EIR 12(4)(b): Upheld, EIR 12(5)(b): Upheld, EIR 2(1): Upheld
+Abstract: The complainant has requested telemetry alarm signalling data. United Utilities Water Limited (‘the public authority’) refused the request for several reasons. The Commissioner’s decision is that: the requested information is environmental information under regulation 2(1) and so the public authority was obliged to deal with the request, the request is not manifestly unreasonable and so the public authority isn’t entitled to rely upon regulation 12(4)(b) to refuse it and the requested information doesn’t engage regulation 12(5)(b) and so the public authority cannot withhold the requested information under the exception. The Commissioner requires the public authority to take the following steps to ensure compliance with the legislation: disclose the requested information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4030170/ic-300509-b8g8.pdf

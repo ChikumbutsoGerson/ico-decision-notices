@@ -1,0 +1,6 @@
+Organisation: Belfast Health & Social Care Trust
+Date: 2025-07-03
+Sector: Health
+Decision: FOI 40(2): Upheld
+Abstract: The Commissioner’s decision is that Belfast Health and Social Care Trust (‘the Trust’) isn’t entitled to withhold the requested numerical data about cervical screening under section 40(2) of FOIA. This is because Commissioner hasn’t been persuaded that the withheld data can be categorised as personal data. The Commissioner requires the Trust to take the following steps to ensure compliance with the legislation: Disclose the numerical data that the complainant has requested; that is, without the initials or personnel information about some screeners. The Commissioner expects the Trust to take appropriate precautions when disclosing information in a spreadsheet or similar format, in line with the Commissioner’s advisory note on information held in spreadsheets.
+PDF URL: https://ico.org.uk/media2/xndklneg/ic-356653-c6l6.pdf

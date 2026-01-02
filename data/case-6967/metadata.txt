@@ -1,0 +1,6 @@
+Organisation: London Borough of Hackney
+Date: 2022-11-10
+Sector: Local government
+Decision: FOI 31(1)(a): Not upheld
+Abstract: The complainant submitted an information request to the London Borough of Hackney (“the Council”) relating to the cyber-attack of October 2020. The Commissioner’s decision is that the Council was entitled to rely on section 31(1)(a) of FOIA to withhold the requested information. As the Commissioner considers this applies to all of the requested information, he has not gone on to consider the Council’s application of section 31(1)(g) by virtue of section 31(2)(i). The Commissioner does not require the Council to take any further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022792/ic-159622-l8q4.pdf

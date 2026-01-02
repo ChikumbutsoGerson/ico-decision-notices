@@ -1,0 +1,6 @@
+Organisation: London Ambulance Service NHS Trust
+Date: 2022-03-07
+Sector: Health
+Decision: FOI 1: Not upheld, FOI 10: Upheld
+Abstract: The complainant requested information relating to dealings with the London Borough of Enfield. The London Ambulance Service NHS Trust originally provided some information and said that some was not held. However, LAS subsequently identified some additional information which it provided to the complainant. The Commissioner’s decision is that LAS has, on the balance of probabilities, disclosed, to the complainant, all the information it holds within the scope of the request. However, as LAS failed to identify all the information it held or provide it to the complainant within 20 working days, it breached section 10(1) of FOIA. The Commissioner does not require any further steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019784/ic-113532-p5s4.pdf

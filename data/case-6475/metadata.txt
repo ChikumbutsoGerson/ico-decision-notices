@@ -1,0 +1,7 @@
+Organisation: Wiltshire Council
+Date: 2022-12-22
+Sector: Local government
+Decision: EIR 13: Not upheld, EIR 5(1): Not upheld, EIR 5(3): Not upheld
+Abstract: The complainant requested information relating to Town and Village Green applications. Wiltshire Council (the “council”) disclosed some information and withheld personal data under regulation 5(3) and regulation 13(3). The Commissioner’s decision is that the council correctly applied regulation 5(3) and regulation 13(3) to withhold the personal data of the complainant and a third party and that, in relation to information identified as falling out of the scope of the request, it complied with regulation 5(1).The Commissioner does not require the council to take any steps.  First-tier Tribunal (General Regulatory Chamber) Information Rights appeal EA/2023/0023 appeal dismissed.
+
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023491/ic-203475-k8w6.pdf

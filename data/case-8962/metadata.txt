@@ -1,0 +1,6 @@
+Organisation: Chief Constable of West Yorkshire Police
+Date: 2021-10-25
+Sector: Police and criminal justice
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested information, including information relating to entries on a spreadsheet which had been supplied to him in response to a previous request for information. West Yorkshire Police provided some information within the scope of the request but refused to confirm or deny holding the remaining requested information, citing section 40(5) (personal information) of FOIA. The Commissioner’s decision is that West Yorkshire Police was entitled, by virtue of section 40(5A) of FOIA, to neither confirm nor deny holding the requested information relating to the spreadsheet entries. The Commissioner requires no steps to be taken as a result of this decision.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4018960/ic-86730-d0t5.pdf

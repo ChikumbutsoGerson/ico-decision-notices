@@ -1,0 +1,6 @@
+Organisation: University of Birmingham
+Date: 2021-09-07
+Sector: Education
+Decision: FOI 17: Upheld, FOI 40(1): Upheld, FOI 42: Not upheld
+Abstract: The complainant requested a copy of legal advice sought in relation to disciplinary regulations. The Council of the University of Birmingham relied on section 40(1) of the FOIA (personal data of the requestor) to withhold the information, before later arguing that it was also exempt under section 42 of the FOIA (Legal Professional Privilege). The Commissioner’s decision is that the University was only entitled to rely on section 40(1) of the FOIA to withhold some of the requested information. However, the remaining information engages section 42 and the public interest favours maintaining the exemption. As the University failed to respond to elements of the request, that were not seeking personal data, under FOIA within 20 working days, it therefore breached section 17 of the FOIA. The Commissioner does not require further steps. First-tier tribunal (General Regulatory chamber) information rights appeal EA/2021/0288 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4018315/ic-86739-n5n2.pdf

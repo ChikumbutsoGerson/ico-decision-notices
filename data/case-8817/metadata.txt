@@ -1,0 +1,6 @@
+Organisation: Ministry of Defence
+Date: 2021-11-29
+Sector: Central government
+Decision: FOI 22: Not upheld, FOI 40: Not upheld
+Abstract: The complainant submitted a request to the Ministry of Defence (MOD) seeking disclosure of UFO reports. The MOD confirmed that it held information falling within the scope of the request, namely information about requests for UFO information processed under FOIA. However, the MOD explained that it considered this information to be exempt from disclosure on the basis of sections 22(1) (information intended for future publication) and 40(2) (personal data) of FOIA. The Commissioner’s decision is that the MOD can rely on both exemptions to withhold the information falling within the scope of the request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019177/ic-72441-k6y2.pdf

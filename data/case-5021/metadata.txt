@@ -1,0 +1,6 @@
+Organisation: Liverpool University Hospitals NHS Foundation Trust
+Date: 2023-07-05
+Sector: Health
+Decision: EIR 12(5)(b): Not upheld, EIR 13: Not upheld
+Abstract: The complainant has requested minutes of New Hospital Committee Meetings from Liverpool University Hospitals NHS Foundation Trust (the Trust). The Trust redacted some of the information contained within the minutes, citing regulation 12(5)(b) (disclosure would adversely affect the course of justice) and regulation 13 (personal data) of the EIR. The Commissioner’s decision is that the Trust is entitled to withhold the redacted information under regulations 12(5)(b) and 13 of the EIR. The Commissioner does not require the Trust to take further steps in relation to this request. First-tier tribunal (General Regulatory chamber) information rights appeal EA/2023/0324 under appeal.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025804/ic-209259-h3m2.pdf

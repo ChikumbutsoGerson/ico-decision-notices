@@ -1,0 +1,6 @@
+Organisation: Information Commissioner's Office
+Date: 2024-03-07
+Sector: Other
+Decision: FOI 21: Not upheld, FOI 42: Not upheld
+Abstract: The complainant has requested information about ICO case logs and meetings minutes related to the Facewatch decision making process as well as copies of ICO policy and performance management documents. The Information Commissioner’s Office (‘the ICO’) relied on section 21 of FOIA (information accessible by other means) for the part of the request concerning ICO policy and performance management documents and section 42 of FOIA (legal professional privilege) to withhold the remainder of the requested information. The Commissioner’s decision is that the ICO is entitled to rely on sections 21 and 42 of FOIA to withhold the requested information. The Commissioner does not require further steps. Information Tribunal FT/EA/2024/0086 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028910/ic-269736-g3p8.pdf

@@ -1,0 +1,6 @@
+Organisation: Care Quality Commission
+Date: 2023-01-27
+Sector: Health
+Decision: FOI 10: Upheld, FOI 31: Not upheld, FOI 40: Not upheld
+Abstract: The complainant has requested the Care Quality Commission (CQC) to disclose information relating to Mental Health Act complaints and an inspection of an NHS Trust’s Mental Health Services. The CQC refused to disclose the inspection information citing section 31(1)(g) by virtue of 31(2)(c) of FOIA (law enforcement), section 40, section 41 and section 44 of FOIA. For the complaints information the CQC refused to disclose on the basis of the same exemptions. The Commissioner’s decision is that the CQC is entitled to refuse to disclose the inspection information in accordance with section 31(1)(g), by virtue of 31(2)(c) of FOIA and for the complaints information the CQC is entitled to refuse the request on the basis of section 40(2). The CQC however breached section 10 of FOIA by failing to respond to the complainant’s request within 20 working days of receipt.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023840/ic-193752-y3g3.pdf

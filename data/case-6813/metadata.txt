@@ -1,0 +1,6 @@
+Organisation: East Suffolk Council
+Date: 2022-11-23
+Sector: Local government
+Decision: FOI 31(1)(a): Not upheld
+Abstract: The complainant requested information about business rates. East Suffolk Council (the “council”) refused the request citing the exemptions for personal data (section 40) and information provided in confidence (section 41). During the Commissioner’s investigation the council confirmed that it was also relying on the exemption for law enforcement to withhold the information (section 31(1)(a)). The Commissioner’s decision is that the council correctly withheld the information under section 31(1)(a) of the FOIA and that the public interest favours maintaining the exemption. The Commissioner does not require the council to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022981/ic-171054-h6z6.pdf

@@ -1,0 +1,6 @@
+Organisation: Kent County Council
+Date: 2025-01-24
+Sector: Local government
+Decision: FOI 1: Not upheld, FOI 3: Not upheld, FOI 40(2): Not upheld
+Abstract: The complainant has requested information relating to their property, including that deriving from a named councillor. Kent County Council disclosed some information, and withheld some on the basis that it represented the personal data of third parties and was therefore exempt from disclosure under section 40(2) (Personal information) of FOIA. It also stated that any correspondence deriving from the named councillor was not held for the purposes of FOIA. The Commissioner’s decision is that the Council has correctly withheld the information under section 40(2) and has otherwise disclosed all information that is held for the purposes of FOIA. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4032477/ic-322977-r2c0.pdf

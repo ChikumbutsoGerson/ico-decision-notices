@@ -1,0 +1,6 @@
+Organisation: Health and Social Care Board
+Date: 2021-08-02
+Sector: Education
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested information relating to an investigation into a named doctor. The Health and Social Care Board in Northern Ireland (the ‘HSCB’) provided some of the requested information but refused to provide the remainder, citing section 40(2) (personal information) of FOIA. During the course of the Commissioner’s investigation, the HSCB revised its position and said it should have neither confirmed nor denied (‘NCND’) whether it held the requested information in response to the initial request. It now cited section 40(5B), the ‘neither confirm nor deny’ provision for personal information on the basis that, if held, the information would constitute the personal data of a third party. The Commissioner’s decision is that the HSCB was correct to rely on section 40(5B) of FOIA. She does not require the HSCB to take any steps as a result of this notice. Information Tribunal appeal EA/2021/0231 withdrawn.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4017789/ic-57814-z6s0.pdf

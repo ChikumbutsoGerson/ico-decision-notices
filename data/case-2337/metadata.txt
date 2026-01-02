@@ -1,0 +1,6 @@
+Organisation: Ofcom
+Date: 2024-09-20
+Sector: Central government
+Decision: EIR 12(5)(a): Not upheld, EIR 12(5)(e): Not upheld
+Abstract: The complainant has requested the proposed locations for Mobile Network Operators’ masts in Scotland. Ofcom has withheld the information under regulations 12(5)(a) and 12(5)(e) of the EIR, which concern national security and commercial interests.The Commissioner’s decision is that Ofcom is entitled to rely on both of these exceptions to withhold the requested information. It’s not necessary for Ofcom to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4031121/ic-309616-d0j8.pdf

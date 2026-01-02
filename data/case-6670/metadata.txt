@@ -1,0 +1,6 @@
+Organisation: Charity Commission
+Date: 2022-12-05
+Sector: Local government
+Decision: FOI 10: Upheld, FOI 31(1)(g): Upheld, FOI 31(3): Not upheld
+Abstract: The complainant has requested the Charity Commission (the CC) to disclose information relating to complaints he submitted to them about the National Trust. The CC confirmed that some of the information is not held. It refused to disclose some under section 31(1)(g) by virtue of section 31(2)(c) and refused to confirm or deny whether the remainder was held in accordance with section 31(3) of FOIA. The Commissioner’s decision is that the CC does not hold some of the requested information. In relation to the application of sections 31(1)(g) by virtue of section 31(2)(c) and 31(3) of FOIA, the Commissioner is satisfied that the CC has applied these correctly. He has however recorded a breach of section 10 of FOIA, as the CC failed to respond to the complainant’s request within 20 working days of receipt. The Commissioner does not require any further action to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023277/ic-159027-j2n5.pdf

@@ -1,0 +1,6 @@
+Organisation: Crown Prosecution Service
+Date: 2024-02-21
+Sector: Police and criminal justice
+Decision: FOI 1: Not upheld, FOI 40: Not upheld
+Abstract: The complainant has asked the Crown Prosecution Service (‘the CPS’) for information about the salary of the Independent Assessor of Complaints (‘the IAC’). The CPS refused to disclose some information, citing section 40(2) (Personal information) of FOIA. During the Commissioner’s investigation, it said it did not hold other information specified in the request. The Commissioner’s decision is that section 40(2) was correctly engaged and that, on the balance of probabilities, the CPS does not hold the other information. However, by failing to tell the complainant in its refusal notice that it did not hold the other information, it breached section 1(1)(a) of FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028687/ic-259477-r0r0.pdf

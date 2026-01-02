@@ -1,0 +1,6 @@
+Organisation: Norwich City Council
+Date: 2022-11-22
+Sector: Local government
+Decision: EIR 12(5)(e): Not upheld
+Abstract: The complainant requested a range of geographic information system (GIS) information. Norwich City Council (the “council”) refused to provide the information citing the exceptions for commercial confidentiality (regulation 12(5)(e)) and intellectual property (regulation 12(5)(c). The Commissioner’s decision is that the council was entitled to rely on regulation 12(5)(e) to refuse the request. The Commissioner requires no steps to be taken as a result of this decision.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022971/ic-168884-h4j3.pdf

@@ -1,0 +1,11 @@
+Organisation: Tunbridge Wells Borough Council
+Date: 2021-10-25
+Sector: Local government
+Decision: EIR 5(1): Not upheld, EIR 5(2): Upheld
+Abstract: The complainants have requested information about a Tree Preservation Order (“TPO”), from Tunbridge Wells Borough Council (the “Council”). The Council disclosed information it held within the scope of the request, but withheld some citing the exceptions at sections 13 (Personal data) and 12(5)(b) (Course of justice) of the EIR. The Council later revised its position and no longer relied on either of these exceptions instead saying that it had incorrectly interpreted the request and that no information was held.
+
+
+
+
+The Commissioner’s decision is that the Council’s response did not comply with EIR regulation 5(2) as it was not provided to the complainants within 20 working days of their request. She also finds that, on the civil standard of the balance of probabilities, the Council does not hold any information so it complied with EIR regulation 5(1). No steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4018954/ic-83769-k9g2.pdf

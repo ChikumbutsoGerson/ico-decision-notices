@@ -1,0 +1,6 @@
+Organisation: Information Commissioner
+Date: 2024-02-05
+Sector: Other
+Decision: FOI 1: Not upheld, FOI 10: Not upheld
+Abstract: The Commissioner’s decision is that, on the balance of probabilities, the ICO doesn’t hold information within scope of the complainant’s request for correspondence with the National Police Chief’s Council about data sharing. The ICO has complied with section 1(1)(a) and 10(1) of FOIA and it’s not necessary for the ICO to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028382/ic-265733-y3j5.pdf

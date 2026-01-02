@@ -1,0 +1,6 @@
+Organisation: HM Treasury
+Date: 2019-05-28
+Sector: Central government
+Decision: FOI 35(1)(a): Not upheld
+Abstract: The complainant requested a copy of all responses submitted to the public authority further to a consultation on how to tackle non-compliance with the off-payroll working rules (known as IR35) in the private sector. The public authority withheld the information it held within the scope of the request relying on the exemptions at sections 35(1)(a), 40(2) and 43(2) FOIA. The Commissioner concluded that the public authority was entitled to rely on the exemption at section 35(1)(a) FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2615093/fs50804407.pdf

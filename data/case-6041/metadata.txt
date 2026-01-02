@@ -1,0 +1,6 @@
+Organisation: Medicines and Healthcare Products Regulatory Agency
+Date: 2023-02-13
+Sector: Health
+Decision: FOI 14: Not upheld
+Abstract: The Commissioner’s decision is that section 14(1) of FOIA is engaged in respect of two requests the complainant submitted to the Medicines and Healthcare products Regulatory Agency (MHRA) for correspondence about COVID-19 vaccine developers. That requests can be categorised as vexatious due to the disproportionate burden that complying with them would cause to MHRA. It is not necessary for MHRA to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024206/ic-173212-y6g1.pdf

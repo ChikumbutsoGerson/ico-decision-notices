@@ -1,0 +1,6 @@
+Organisation: Lewisham London Borough Council
+Date: 2019-10-14
+Sector: Local government
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 38: Not upheld
+Abstract: The complainant submitted a request to the London Borough of Lewisham (the Council) seeking a copy of a report concerning the security of a particular site. The Council disclosed a redacted version of the report withholding parts of it on the basis of sections 38(1)(a) and (b) (health and safety) and section 42(1) (legal professional privilege), albeit that it subsequently disclosed the information which it had sought to withhold on basis of the latter exemption. The Commissioner has concluded that the remaining withheld information is exempt from disclosure on the basis of sections 38(1)(a) and (b) (health and safety) of FOIA. However, the Commissioner has concluded that the Council breached sections 10(1) and 17(1) by failing to respond to the request within 20 working days.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2616100/fs50833190.pdf

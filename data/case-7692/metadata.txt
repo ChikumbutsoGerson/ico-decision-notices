@@ -1,0 +1,6 @@
+Organisation: Care Quality Commission
+Date: 2022-08-16
+Sector: Health
+Decision: FOI 40(5B): Not upheld
+Abstract: The complainant has requested information about a property that he owns, but does not occupy. The Care Quality Commission refused to confirm or deny holding information within the scope of the request and relied on section 40(5B) of FOIA (third party personal data) in order to do so. The Commissioner’s decision is that the CQC is entitled to rely on section 40(5B) of FOIA to neither confirm nor deny that it holds any information relevant to the request. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4021484/ic-150030-r6f3.pdf

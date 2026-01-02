@@ -1,0 +1,6 @@
+Organisation: Cabinet Office
+Date: 2019-11-01
+Sector: Central government
+Decision: FOI 37: Not upheld
+Abstract: The complainant submitted a request to the Cabinet Office seeking information regarding David Bowie and any honours nominations that he received. The Cabinet Office provided some details regarding the nomination for a CBE that Mr Bowie received in 2000, but withheld the remainder of the information falling within the scope of the request on the basis of sections 37(1)(b) (honours), 40(2) (personal data) and 41(1) (information provided in confidence) of FOIA. The Commissioner has concluded that the withheld information is exempt from disclosure on the basis of section 37(1)(b) and that in all the circumstances of the case the public interest favours maintaining the exemption.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2616244/fs50837172.pdf

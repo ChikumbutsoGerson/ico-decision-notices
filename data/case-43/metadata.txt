@@ -1,0 +1,6 @@
+Organisation: British Business Bank
+Date: 2025-12-01
+Sector: Other
+Decision: FOI 21: Upheld, FOI 43(2): Not upheld
+Abstract: The complainant has requested information about enterprise capital funds. The British Business Bank (‘the Bank’) provided some information but relied on section 43 of FOIA (commercial interests), section 41 of FOIA (provided in confidence) and section 21 of FOIA (information accessible by other means) to withhold the remaining information. The Commissioner’s decision is that the Bank was entitled to rely on section 43 of FOIA to withhold some of the requested information. However, it was not entitled to rely on section 21 of FOIA to withhold the remaining information and it has since provided this to the complainant. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/xkecbmza/ic-374531-z7k8.pdf

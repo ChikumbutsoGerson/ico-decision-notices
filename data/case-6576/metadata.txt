@@ -1,0 +1,6 @@
+Organisation: South Yorkshire Police
+Date: 2022-12-13
+Sector: Police and criminal justice
+Decision: FOI 24(2): Not upheld
+Abstract: The complainant has requested information relating to South Yorkshire Police’s relationship with the company ‘Dataminr’ (a real time AI platform that detects the earliest signals of high-impact events emerging risks from within publicly available data.) The Commissioner’s decision is that the Home Office was entitled to refuse to comply with the request in accordance with section 24(2). No steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023393/ic-174461-k9p2.pdf

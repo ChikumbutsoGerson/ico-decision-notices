@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2025-09-09
+Sector: Health
+Decision: FOI 41(1): Not upheld
+Abstract: The complainant has requested information about the Chimeric Antigen Receptors T-cell Therapy tariff. NHS England disclosed some information and withheld the remainder under section 41(1) of FOIA, which concerns information provided in confidence. The Commissioner’s decision is that section 41(1) has been correctly applied and he doesn’t require any further steps.
+PDF URL: https://ico.org.uk/media2/xldfavj5/ic-371005-h0q5.pdf

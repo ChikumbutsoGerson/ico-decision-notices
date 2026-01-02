@@ -1,0 +1,6 @@
+Organisation: Metropolitan Police Service
+Date: 2023-07-27
+Sector: Police and criminal justice
+Decision: FOI 23: Not upheld
+Abstract: The complainant has requested a specified file from the Metropolitan Police Service (‘MPS’). MPS had previously disclosed some information from the file to the complainant, however it refused to disclose the remainder, citing sections 23(1) and 31(1)(a) of FOIA as a basis for non-disclosure.The Commissioner’s decision is that MPS has correctly applied section 23(1) to the complainant’s request. As he is satisfied that this applies in full, he has not considered MPS’ application of section 31(1)(a).Therefore the Commissioner requires no steps to be taken by MPS.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4026047/ic-247453-r5l5.pdf

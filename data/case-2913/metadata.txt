@@ -1,0 +1,6 @@
+Organisation: ACAS (Advisory Conciliation and Arbitration Service)
+Date: 2024-06-18
+Sector: Central government
+Decision: FOI 40(2): Not upheld
+Abstract: The Commissioner’s decision is that, at the time of the request, Acas correctly applied section 40(2) of FOIA to requested information about a job evaluation and grading support exercise. The information is personal data, and it would have been unlawful to disclose it. Acas doesn’t need to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4030094/ic-290534-x8q2.pdf

@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2025-07-04
+Sector: Health
+Decision: FOI 12(1): Not upheld, FOI 16(1): Not upheld
+Abstract: The Commissioner’s decision is that NHS England (NHSE) is entitled to refuse the complainant’s request for information about COVID-19 vaccination payments under section 12(1) of FOIA. This exemption concerns the cost of complying with a request. NHSE complied with its duty under section 16(1) to offer advice and assistance. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/o21gtlsn/ic-357611-l3y2.pdf

@@ -1,0 +1,6 @@
+Organisation: House of Lords Appointments Commission
+Date: 2024-03-06
+Sector: Central government
+Decision: FOI 37: Not upheld
+Abstract: The complainant submitted a request to The House of Lords Appointments Commission (HOLAC) seeking information it held relating to Ross Kempsell and Charlotte Owen both of whom received peerages in Boris Johnson’s resignation honours list. HOLAC confirmed it held information falling within the scope of the request but withheld this on the basis of sections 37(1)(b) (honours), 41(1) (information provided in confidence) and 40(2) (personal data) of FOIA. The Commissioner’s decision is that the withheld information is exempt from disclosure on the basis of section 37(1)(b) and that in all the circumstances of the case the public interest favours maintaining the exemption. Information Tribunal FT/EA/2024/0108 appeal part allowed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028903/ic-267640-h9w6.pdf

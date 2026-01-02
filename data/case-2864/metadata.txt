@@ -1,0 +1,6 @@
+Organisation: Legal Services Board
+Date: 2024-06-25
+Sector: Police and criminal justice
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested specified email addresses and related information from the Legal Services Board (the ‘LSB’). In response, the LSB provided weblinks to publicly available contact information but refused to provide the remaining requested information, citing section 40(2) – the FOIA exemption for personal information. The Commissioner’s decision is that the LSB has properly relied on section 40(2) of FOIA to withhold the remaining requested information. The Commissioner does not require any steps as a result of this decision.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4030171/ic-283519-c3t6.pdf

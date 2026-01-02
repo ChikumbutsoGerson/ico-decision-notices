@@ -1,0 +1,6 @@
+Organisation: University College London Hospital NHS Foundation Trust
+Date: 2023-01-20
+Sector: Health
+Decision: FOI 40: Not upheld
+Abstract: The Commissioner’s decision is that University College London Hospitals NHS Foundation Trust is entitled to rely on section 40(2) of FOIA to withhold the requested information about job applicants as it is the special category personal data of third parties and disclosure would be unlawful.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023653/ic-199646-t8x0.pdf

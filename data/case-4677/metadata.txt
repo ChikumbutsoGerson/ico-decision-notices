@@ -1,0 +1,6 @@
+Organisation: Weardale Practice
+Date: 2023-09-05
+Sector: Health
+Decision: FOI 10: Upheld, FOI 40(2): Not upheld
+Abstract: The complainant has requested information relating to complaints about GPs. The Practice withheld the requested information under section 40(2) (personal information). The Commissioner’s decision is that the requested information engages section 40(2) as to disclose it would breach the data protection principles. However, in disclosing information outside of the statutory timeframe, the Practice breached section 10 (time limits for compliance) of FOIA. The Commissioner doesn’t require the Practice to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4026410/ic-237372-x5g1.pdf

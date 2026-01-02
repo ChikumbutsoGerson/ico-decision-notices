@@ -1,0 +1,6 @@
+Organisation: Student Loans Company Ltd
+Date: 2021-07-14
+Sector: Education
+Decision: FOI 21: Not upheld, FOI 31: Not upheld
+Abstract: The complainant has requested a copy of the student loan records of a deceased named individual held by Student Loans Company Limited (SLC). SLC relied on sections 21, 31 and 40(2) of the FOIA to withhold the information. The Commissioner’s decision is that SLC was entitled to rely on section 21 of the FOIA to withhold the information relating to the deceased individual’s date of birth, address, place/course/year(s) of study, parents’ names, names of sibling(s), amounts/dates of some student loan payments and bank details. She has also decided that the remaining withheld information engages the exemption under section 31(1)(c) of the FOIA, and that the public interest favours maintaining the exemption. She is therefore satisfied that SLC is entitled to withhold this information. The Commissioner does not require any further steps to be taken as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2620303/ic-44507-z6l4.pdf

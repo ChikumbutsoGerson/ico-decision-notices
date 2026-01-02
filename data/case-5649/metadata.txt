@@ -1,0 +1,6 @@
+Organisation: Sheffield City Council
+Date: 2023-03-27
+Sector: Local government
+Decision: FOI 36: Upheld, FOI 40: Not upheld, FOI 42: Upheld, FOI 43: Upheld
+Abstract: The complainant requested emails from Sheffield City Council (the Council) relating to the ‘NUM building’. The Council provided some information but withheld the remainder citing sections 36(2) (prejudice to effective conduct of public affairs), 40(2) (personal information), 42 (legal professional privilege) and 43(2) (commercial interests) of FOIA. The Commissioner has investigated its application of sections 36, 42 and 43. The Commissioner’s decision is that the Council has failed to provide sufficient evidence to support the engagement of those exemptions. The Commissioner requires the Council to take the following step to ensure compliance with the legislation: disclose the withheld information to the requester, redacted to avoid disclosure of personal information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025097/ic-146219-d3z0.pdf

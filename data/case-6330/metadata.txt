@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2023-01-18
+Sector: Central government
+Decision: FOI 31: Not upheld
+Abstract: The complainant requested information with regards to Research and development (R&amp;D) tax credit claims. HM Revenue and Customs (HMRC) refused to provide the information under section 31(1)(d) (prejudice to tax collection) of the FOIA as it determined that releasing the information would prejudice the assessment and payment of tax credits. The Commissioner’s decision is that section 31(1)(d) of the FOIA is engaged and the public interest test favours maintaining the exemption. The Commissioner does not require any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023627/ic-164726-h8fs.pdf

@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2019-06-24
+Sector: Health
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested information relating to an NHS patient survey for out of hour’s dental treatment. NHS England disclosed the requested information but redacted the ‘free text’ boxes under section 40(2) FOIA. The Commissioner considers that NHS England incorrectly applied section 40(2) FOIA to some of the withheld information. The Commissioner requires the public authority to disclose the information identified in the Confidential Annex attached to this Notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2615252/fs50836153.pdf

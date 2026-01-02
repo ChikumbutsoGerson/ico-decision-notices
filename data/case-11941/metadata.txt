@@ -1,0 +1,6 @@
+Organisation: Information Commissioner's Office
+Date: 2019-06-11
+Sector: Other
+Decision: FOI 31: Not upheld
+Abstract: The complainant has requested information associated with Eunoia Technologies; a company referred to in a monetary penalty notice the ICO issued to Facebook.  The ICO has withheld the information under section 31(1)(g) of the FOIA (law enforcement). The Commissioner’s decision is that the ICO can rely on section 31(1)(g) to withhold the requested information and the public interest favours maintaining the exemption. The Commissioner does not require the ICO to take any remedial steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2615143/fs50808172.pdf

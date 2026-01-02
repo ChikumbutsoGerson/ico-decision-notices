@@ -1,0 +1,6 @@
+Organisation: Business Services Organisation
+Date: 2023-01-11
+Sector: Other
+Decision: FOI 1(1): Not upheld, FOI 40(2): Not upheld
+Abstract: The complainant has requested information from the Business Services Organisation (“BSO”) regarding how much a specific barrister and a specific solicitor have been paid for representing a particular Trust. BSO advised that some information is not held, and that the remaining information is being withheld under section 40(2) of FOIA – personal information. The Commissioner’s decision is that the BSO is entitled to rely on section 40(2) (personal information) of FOIA to refuse to provide the requested information. He also finds that on the balance of probabilities, BSO does not hold the remaining information within the scope of the request. The Commissioner does not require the BSO to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025634/ic-202129-c6f2.pdf

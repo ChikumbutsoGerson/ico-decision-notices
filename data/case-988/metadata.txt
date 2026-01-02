@@ -1,0 +1,6 @@
+Organisation: Driver and Vehicle Licensing Agency (DVLA)
+Date: 2025-06-03
+Sector: Central government
+Decision: FOI 17: Upheld, FOI 31(3): Not upheld
+Abstract: The complainant has requested from DVLA information about a vehicle they own, namely whether its vehicle identification number (VIN) and engine number match any of four specified vehicle records listed in their request. DVLA gave a ‘neither confirm nor deny’ (NCND) response to the complainant, on the basis of sections 40(5A) and 41(2) of FOIA (NCND provisions in the exemptions for personal information and information provided in confidence). During the Commissioner’s investigation, DVLA relied on two additional NCND provisions – sections 31(3) and 40(5B) of FOIA (law enforcement and personal information). The Commissioner finds that DVLA is correct to rely on section 31(3) to NCND whether it holds the requested information; and that DVLA has breached section 17(1)(b), because its refusal notice failed to specify its reliance on section 31(3). The Commissioner doesn’t require any steps.
+PDF URL: https://ico.org.uk/media2/iqib2nxi/ic-350607-s6g9.pdf

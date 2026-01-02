@@ -1,0 +1,6 @@
+Organisation: Financial Conduct Authority
+Date: 2023-01-23
+Sector: Other
+Decision: FOI 12: Not upheld
+Abstract: The complainant requested information from the Financial Conduct Authority (“FCA”) relating to the number of case files/call audits carried out by the FCA in respect of not-for-profit debt advice providers over a specified period. The FCA refused to comply with the request citing section 12 (cost limit) of FOIA in respect of the requested information.The Commissioner’s decision is that the FCA was entitled to refuse to comply with the entirety of the request in accordance with section 12(1). The Commissioner also finds that the FCA complied with its obligations under section 16 of FOIA to offer advice and assistance.The Commissioner does not require the FCA to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023768/ic-169603-q4n7.pdf

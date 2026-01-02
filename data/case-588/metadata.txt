@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2025-08-13
+Sector: Health
+Decision: FOI 1: Not upheld, FOI 43(2): Not upheld
+Abstract: The complainant has requested information relating to agency staff and costs. NHSE England (‘NHSE’) denied holding some information and refused to disclose the information it did hold under section 43(2) (commercial interests). The Commissioner’s decision is that, on the balance of probabilities, NHSE doesn’t hold all of the part 2 and 4 information. All of the information it does hold is exempt under section 43(2) (commercial interests) of FOIA. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/w30dtfrg/ic-352450-y5k5.pdf

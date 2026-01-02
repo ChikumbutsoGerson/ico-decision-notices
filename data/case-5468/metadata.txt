@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2023-04-25
+Sector: Central government
+Decision: FOI 31: Not upheld, FOI 44: Not upheld
+Abstract: The complainant has requested information relating to Research &amp; Development (R&amp;D) tax relief claims. HM Revenue and Customs (HMRC) refused to comply with the request by virtue of section 31(1)(d) (the assessment or collection of any tax or duty) and section 44(1)(a) (prohibitions on disclosure) of FOIA.The Commissioner’s decision is that HMRC was entitled to rely on section 31(1)(d) and section 44(1)(a) to refuse to disclose the requested information.The Commissioner does not require HMRC to take any further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025036/ic-217771-p2p7.pdf

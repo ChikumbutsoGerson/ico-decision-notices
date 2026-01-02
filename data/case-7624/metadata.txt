@@ -1,0 +1,6 @@
+Organisation: University of Suffolk
+Date: 2022-08-30
+Sector: Education
+Decision: FOI 1: Not upheld, FOI 10: Upheld, FOI 17: Upheld, FOI 43: Upheld
+Abstract: The complainant requested parts of a parking contract and details of the tendering exercise. The Board of the University of Suffolk provided some information but relied on section 43(2) of FOIA (commercial interests) in order to withhold the remainder. The Commissioner’s decision is that the University has failed to demonstrate that section 43(2) of FOIA is engaged and is therefore not entitled to rely on this exemption to withhold information from the contract. He also considers that the University holds no information about the tendering exercise. The University breached section 10 and section 17 of FOIA in responding to the request. The Commissioner requires the University to take the following steps to ensure compliance with the legislation: disclose an unredacted copy of section 7 of the contract to the complainant.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4021548/ic-140678-r3d7.pdf

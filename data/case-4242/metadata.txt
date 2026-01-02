@@ -1,0 +1,6 @@
+Organisation: North West Anglia NHS Foundation Trust
+Date: 2023-11-20
+Sector: Health
+Decision: FOI 41: Upheld
+Abstract: The complainant has requested copies of any reviews undertaken by an external consultant on behalf of North West Anglia NHS Foundation Trust (the Trust). The Trust identified one report in scope of the request but considered it exempt under section 41 of FOIA – that the information was provided in confidence. The Commissioner’s decision is that the Trust has failed to demonstrate the section 41 exemption is engaged. The Commissioner requires the Trust to disclose the information in scope of the request – the document entitled “Leadership and Culture”.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027524/ic-245797-g5z1.pdf

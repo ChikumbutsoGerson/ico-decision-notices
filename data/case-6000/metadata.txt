@@ -1,0 +1,6 @@
+Organisation: Wigan Metropolitan Borough Council
+Date: 2023-02-16
+Sector: Local government
+Decision: EIR 12(5)(e): Upheld, EIR 12(5)(f): Not upheld
+Abstract: The complainant requested company accounts submitted with a planning application. Wigan Metropolitan Borough Council (the “council”) refused the request, citing the exceptions for commercial confidentiality (regulation 12(5)(e)) and the interests of the information provider (regulation 12(5)(f)). The Commissioner’s decision is that the council failed to demonstrate the exception in regulation 12(5)(e) was engaged but that it correctly withheld the information under regulation 12(5)(f). The Commissioner does not required the council to take any steps. First-tier tribunal (General Regulatory chamber) information rights appeal EA/2023/0137 appeal allowed in part.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024244/ic-211087-c6c4.pdf

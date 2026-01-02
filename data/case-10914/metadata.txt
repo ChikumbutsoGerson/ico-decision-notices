@@ -1,0 +1,6 @@
+Organisation: General Medical Council
+Date: 2020-02-20
+Sector: Health
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested the qualifications of a specific individual.  The General Medical Council (the GMC) has refused to confirm or deny it holds this information, under section 40(5B)(a)(i) of the FOIA (personal data) as to do so would disclose two individuals’ personal data. The Commissioner’s decision is as follows:  The GMC can rely on section 40(5B)(a)(i) of the FOIA to refuse to confirm or deny it holds the requested information as to do so would contravene data protection legislation.  Confirmation or denial would release the personal data of one of the two individuals above. The Commissioner does not require the GMC to take any remedial steps. Information Tribunal appeal EA/2020/0150 dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2617253/fs50838516.pdf

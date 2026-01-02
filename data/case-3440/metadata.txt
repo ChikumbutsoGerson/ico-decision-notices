@@ -1,0 +1,6 @@
+Organisation: Carmarthenshire County Council
+Date: 2024-03-21
+Sector: Local government
+Decision: EIR 12(4)(a): Not upheld, EIR 5(1): Partly upheld, EIR 5(2): Upheld
+Abstract: The complainant requested various information in respect of high hedgesfrom Carmarthenshire County Council (‘the Council’), and its GIS(Geographic Information System). The Council provided some informationand informed the complainant that it did not hold relevant information inrespect of other items of their request. The Commissioner’s decision is thatthe Council does not hold information in respect of updates to its GISsystem (item 5). However, he has also concluded that it does holdinformation regarding the accuracy of the system (item 4). TheCommissioner is also satisfied that it has now provided all information itholds in respect of planning enforcement site visits in relation to highhedges, (item 8 ). However, in failing to provide the full breakdownrequested in item 8 of the request within the required timescales forcompliance, the Commissioner has recorded a breach of regulation 5(2) ofthe EIR.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4029725/ic-252883-k5t6.pdf

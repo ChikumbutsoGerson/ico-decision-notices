@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2023-02-09
+Sector: Central government
+Decision: FOI 36: Not upheld
+Abstract: The complainant submitted a request to HM Revenue &amp; Customs (HMRC) seeking information about a number of Anti Avoidance Board meetings. HMRC disclosed some of the information falling within the scope of the request but sought to withhold the remaining information on the basis of sections 36(2)(b)(i), (ii) and 36(2)(c) (effective conduct of public affairs), 40(2) (personal data) and 44(1) (prohibition on disclosure) of FOIA. The complainant sought to challenge the application of the section 36 exemptions. The Commissioner’s decision is that HMRC is correct to rely on sections 36(2)(b)(i), (ii) and 36(2)(c) and that in all the circumstances of the case the public interest favours maintaining these exemptions. Information Tribunal appeal EA/2023/0081 dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024158/ic-171520-z4s4.pdf

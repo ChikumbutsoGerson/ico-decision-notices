@@ -1,0 +1,6 @@
+Organisation: Office of Gas and Electricity Markets (Ofgem)
+Date: 2024-06-07
+Sector: Other
+Decision: FOI 44: Not upheld
+Abstract: The complainant has requested information about an application for an Independent Distribution Network Operator's Licence (IDNO). Ofgem refused the request, citing section 44(1) (prohibitions on disclosure). The Commissioner’s decision is that Ofgem was correct to refuse the request under section 44(1). The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4029923/ic-295463-d7y2.pdf

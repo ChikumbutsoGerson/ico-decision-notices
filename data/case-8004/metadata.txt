@@ -1,0 +1,6 @@
+Organisation: Health and Safety Executive for Northern Ireland
+Date: 2022-06-16
+Sector: Other
+Decision: FOI 31: Not upheld, FOI 40(2): Not upheld
+Abstract: The complainant has requested information relating to non-compliance with the Supply of Machinery (Safety) Regulations 2008. The Health and Safety Executive for Northern Ireland (HSENI) refused to disclose the information, citing section 31(1)(g) (law enforcement) and section 40(2) (personal information) of FOIA. The Commissioner’s decision is that the withheld information engages section 31(1)(g) and the public interest lies in maintaining the exemption. The Commissioner has also decided that HSENI is entitled to withhold the personal information requested under section 40(2). The Commissioner does not require the public authority to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022598/ic-112205-s1k9.pdf

@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2022-10-06
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 12: Not upheld, FOI 16: Upheld
+Abstract: The complainant requested information from the Home Office information about Afghan evacuees. The Home Office refused to confirm or deny whether it held information within the scope of the request, citing section 12(2) (cost of compliance exceeds appropriate limit) of FOIA. The Commissioner’s decision is that the Home Office was entitled to apply section 12(2) of FOIA and is satisfied that the Home Office met its obligation under section 16 to offer advice and assistance. He finds that the FCA breached section 10(1) FOIA by failing to respond to the request within the statutory time for compliance. The Commissioner does not require the Home Office to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4021999/ic-153052-c8l7.pdf

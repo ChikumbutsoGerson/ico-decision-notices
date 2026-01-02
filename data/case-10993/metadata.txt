@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2020-01-30
+Sector: Central government
+Decision: FOI 35(1)(a): Not upheld
+Abstract: The complainant requested information in relation to the methodology used to calculate the estimated annual yield from a measure on protecting certain taxes in insolvency. The public authority withheld the information held within the scope of the request relying on section 35(1)(a) FOIA. The Commissioner concluded that the public authority was entitled to rely on the exemption at section 35(1)(a) FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2617147/fs50850981.pdf

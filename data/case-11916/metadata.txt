@@ -1,0 +1,6 @@
+Organisation: Translink
+Date: 2019-06-17
+Sector: Other
+Decision: FOI 42: Not upheld, FOI 43: Not upheld
+Abstract: The complainant has requested information from Translink in relation to the impact on Translink services of the UK’s decision to leave the European Union (‘Brexit’).  Translink disclosed some information within the scope of the request to the complainant, however it withheld the remainder, citing the exemptions at sections 42(1) and 43(2) of the FOIA as a basis for non-disclosure.  The Commissioner’s decision is that Translink has correctly applied sections 42(1) and 43(2) of the FOIA to the withheld information, therefore the Commissioner requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2615201/fs50739085.pdf

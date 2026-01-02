@@ -1,0 +1,6 @@
+Organisation: Devon County Council
+Date: 2021-10-28
+Sector: Local government
+Decision: EIR 5(2): Upheld, FOI 40(5): Not upheld
+Abstract: The complainant requested information from Devon County Council relating to any allegations made against a business that they are associated with. The Council refused to confirm or deny if information was held under section 40(5B) (third party personal information) of the FOIA. The Commissioner’s decision is that any information held by the Council that fell within the scope of the request would be the complainant’s personal data. The Council was therefore correct to neither confirm nor deny whether the requested information was held, but should have applied section 40(5A) (personal information of the requestor). The Commissioner does not require the Council to take any steps as a result of this decision notice. First-tier Tribunal (General Regulatory Chamber) Information Rights appeal EA/2021/0349 under appeal.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4018971/ic-89838-x9n2.pdf

@@ -1,0 +1,6 @@
+Organisation: Department for Education
+Date: 2024-11-22
+Sector: Central government
+Decision: FOI 17: Upheld, FOI 36: Upheld, FOI 40: Upheld, FOI 41: Upheld
+Abstract: The complainant has requested a copy of the minutes of a particular meeting. The above public authority disclosed a heavily redacted version of the minutes and relied on section 36 (prejudice to the effective conduct of public affairs) 40 (personal information) and 41 of FOIA (breach of confidence) to withhold the remainder. The Commissioner’s decision is that section 36 of FOIA is engaged but the balance of the public interest favours disclosure. Neither section 41 nor section 40(2) of FOIA is engaged. The public authority also breached section 17 of FOIA because it failed to issue a refusal notice within 20 working days. The Commissioner requires the public authority to take the following steps to ensure compliance with the legislation: Disclose an unredacted copy of the minutes.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4031919/ic-318948-t4t9.pdf

@@ -1,0 +1,6 @@
+Organisation: Charity Commission
+Date: 2022-02-09
+Sector: Local government
+Decision: FOI 10: Upheld, FOI 40(2): Not upheld
+Abstract: The complainant has requested information about Watton Sports and Recreation Centre (‘the Charity’). The Charity Commission disclosed some information in response to the request but withheld the remainder, citing several exemptions under FOIA including section 40(2) (personal information). The Commissioner’s decision is that the Charity Commission has correctly withheld information under section 40(2). However, the Commissioner also finds that the Charity Commission has breached section 10 of FOIA. The Commissioner does not require the Charity Commission to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019639/ic-115104-z3y3.pdf

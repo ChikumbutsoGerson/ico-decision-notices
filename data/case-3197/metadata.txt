@@ -1,0 +1,6 @@
+Organisation: Information Commissioner's Office
+Date: 2024-05-02
+Sector: Other
+Decision: FOI 1: Not upheld
+Abstract: The complainant requested information about the Commissioner’s decision to stop issuing certain fines on public bodies. The ICO advised that some relevant information is already published and that it didn’t hold some information. It disclosed other information with some redactions under section 31 of FOIA (law enforcement). The complainant considers the ICO didn’t set out clearly whether it held the specific information they requested and is dissatisfied with an aspect of its handling of the request. The Commissioner’s decision is that, on the balance of probabilities, the ICO holds no further information within scope of the request and complied with section 1(1) of FOIA. It’s not necessary for the ICO to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4029571/ic-278616-v4r9.pdf

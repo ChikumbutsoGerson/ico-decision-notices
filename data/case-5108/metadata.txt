@@ -1,0 +1,6 @@
+Organisation: Lincolnshire County Council
+Date: 2023-06-21
+Sector: Local government
+Decision: EIR 12(4)(d): Upheld, EIR 12(4)(e): Upheld, EIR 13: Not upheld
+Abstract: The complainant has requested information about the Louth Active Travel Scheme. Lincolnshire County Council disclosed some information and withheld the remainder under regulation 12(4)(d) (Material still in the course of completion, etc.), regulation 12(4)(e) (Internal communications), and regulation 13 (Personal data). The Commissioner’s decision is that the Council is entitled to withhold which it withheld under regulation 13, but is not entitled to withhold information under regulation 12(4)(d) and regulation 12(4)(e). The Commissioner requires the Council to take the following steps to ensure compliance with the legislation: Disclose that information withheld under regulation 12(4)(d) and regulation 12(4)(e), ensuring that any personal data is redacted where necessary.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025647/ic-213318-y9r1.pdf

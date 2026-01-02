@@ -1,0 +1,6 @@
+Organisation: Nottinghamshire County Council
+Date: 2023-02-09
+Sector: Local government
+Decision: FOI 24: Not upheld, FOI 40(2): Not upheld
+Abstract: The complainant submitted a multipart request to Nottinghamshire County Council (the Council) seeking information about reports made under the ‘Lorry Watch’ scheme. The Council provided information falling within the scope of the request but explained that it was seeking to withhold some information on the basis of sections 24(1) (national security) and 40(2) (personal data) of FOIA. The information in question explained why reports made under the scheme were not fully processed for certain periods of time. The Commissioner’s decision is that the Council is entitled to apply these exemptions in the manner in which it has. First-tier tribunal (General Regulatory chamber) information rights appeal EA/2023/0104 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024153/ic-189617-r8d6.pdf

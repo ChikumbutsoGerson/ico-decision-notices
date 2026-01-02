@@ -1,0 +1,7 @@
+Organisation: Cabinet Office
+Date: 2023-06-30
+Sector: Central government
+Decision: FOI 17: Upheld, FOI 36(2): Upheld
+Abstract: The complainant has requested that the Cabinet Office provide copies of documents containing their personal data. The Cabinet Office had already provided the complainant’s personal information under the Data Protection Act 2018 (the DPA). It further provided some information to the complainant under FOIA and relied on section 36(2) (prejudice to the effective conduct of public affairs) and section 40(2) to withhold the remainder. 
+The Commissioner’s decision is that the exemptions at section 36(2)(b)(ii) and (ii) are engaged. However he finds that the public interest in maintaining these exemptions does not outweigh the public interest in disclosure. The Commissioner finds that the exemption at section 36(2)(c) is not engaged. The Commissioner also finds that the Cabinet Office failed to comply with section 17(1) of FOIA in that it issued a refusal notice outside the statutory time for compliance.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025855/ic-133476-g6t0.pdf

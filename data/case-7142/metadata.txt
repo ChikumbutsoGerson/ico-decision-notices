@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2022-10-31
+Sector: Health
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 41: Not upheld
+Abstract: The complainant has requested information relating to an investigation. The above public authority (the public authority) relied on section 41 of FOIA (actionable breach of confidence) in order to withhold the requested information.The Commissioner’s decision is that the public authority has correctly applied section 41 of FOIA to the withheld information. However, the public authority breached sections 10 and 17 of FOIA in responding to the request. The Commissioner does not require further steps. Information Tribunal EA/2022/0345 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022443/ic-151376-p4l0.pdf

@@ -1,0 +1,6 @@
+Organisation: Gloucestershire Hospitals NHS Foundation Trust
+Date: 2020-09-17
+Sector: Health
+Decision: FOI 1: Not upheld, FOI 40: Not upheld
+Abstract: The complainant has requested information relating to complaints about a named doctor and deaths statistics on a ward the named doctor was associated with. The Trust refused to confirm or deny whether some of the requested information was held, it withheld some of the requested information under section 40(2) FOIA and confirmed that it did not hold some of the requested information under section 1(1)(a) FOIA. The Commissioner considers that the Trust correctly applied the exemptions at section 40(2) and 40(5) FOIA and that on the balance of probabilities, the remaining information requested is not held by the Trust under section 1(1)(a) FOIA. The Commissioner requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2618321/ic-46406-s9q6.pdf

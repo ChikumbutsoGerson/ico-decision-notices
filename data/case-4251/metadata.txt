@@ -1,0 +1,6 @@
+Organisation: National Archives
+Date: 2023-11-20
+Sector: Central government
+Decision: FOI 37: Not upheld
+Abstract: The Commissioner’s decision is that none of the withheld information in parent file ‘PREM 15/1179 — Prime Minister's Office: Audiences with The Queen’ is environmental information and that the information’s exempt from disclosure under section 37(1)(a) of FOIA. This exemption concerns communications with the Sovereign. It’s not necessary for the National Archives to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027514/ic-255031-g6f4.pdf

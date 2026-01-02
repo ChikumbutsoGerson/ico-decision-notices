@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service
+Date: 2023-03-31
+Sector: Other
+Decision: FOI 14: Upheld
+Abstract: The complainant has requested Financial Ombudsman Service (FOS) to disclose 93 items from its Discovery database. FOS refused to comply with the request, citing section 14 of FOIA. The Commissioner’s decision is that FOS is not entitled to rely on section 14 of FOIA in this case. The Commissioner requires FOS to issue a fresh response to the complainant which does not rely on section 14 of FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024880/ic-188876-g6x4.pdf

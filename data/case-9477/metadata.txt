@@ -1,0 +1,6 @@
+Organisation: Transport for London
+Date: 2021-06-24
+Sector: Other
+Decision: FOI 31: Not upheld
+Abstract: The complainant has requested information relating to bus lane convictions, specifically the location and number of penalty charge notices (PCN) issued by the five traffic enforcement cameras that generate the most PCNs. Transport for London (TfL) has withheld the requested information, citing section 31(1)(b) and 31(1)(g) (law enforcement) of the FOIA. The Commissioner’s decision is that the subsections are properly engaged and the public interest favours maintaining the exemption. The Commissioner does not require TfL to take any steps in relation to this notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2620057/ic-69434-n9n7.pdf

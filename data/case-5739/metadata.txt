@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2023-03-14
+Sector: Central government
+Decision: FOI 44: Not upheld
+Abstract: The complainant requested information about the highest value Independent Savings Account (ISA) in the UK. HM Revenue &amp; Customs (HMRC) relied on section 44(1) of the FOIA (statutory prohibition on disclosure) to withhold the information. The Commissioner’s decision is that the public authority has correctly relied upon section 44 of the FOIA. The Commissioner does not require any steps to be taken. First-tier tribunal (General Regulatory chamber) information rights appeal EA/2023/0164 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024706/ic-208169-p5h2.pdf

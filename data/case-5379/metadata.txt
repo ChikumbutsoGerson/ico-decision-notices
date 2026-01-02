@@ -1,0 +1,6 @@
+Organisation: Liverpool City Council
+Date: 2023-05-10
+Sector: Local government
+Decision: FOI 10(1): Upheld, FOI 40(2): Not upheld
+Abstract: The complainant requested information relating to a specific employee. Liverpool City Council (the “council”) refused the request under the exemption for personal data – section 40(2) of the FOIA. The Commissioner’s decision is that the council did not respond to the request in time and breached section 10(1) but that it is entitled to rely on section 40(2) of FOIA to withhold the requested information as it is the personal data of a third party and disclosure would be unlawful. The council is not required to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025137/ic-226530-b3b1.pdf

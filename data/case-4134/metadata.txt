@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2023-12-11
+Sector: Central government
+Decision: FOI 42(1): Not upheld
+Abstract: The complainant requested information from HM Revenue and Customs (“HMRC”) relating to legal advice sought by HMRC. The Commissioner’s decision is that HMRC is entitled to rely on section 42(1) (legal professional privilege) of FOIA to withhold the requested information. There are no steps are required. Information Tribunal FTT EA/2024/0005 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027777/ic-252633-h2f6.pdf

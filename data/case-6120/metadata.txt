@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2023-02-06
+Sector: Health
+Decision: FOI 10: Upheld, FOI 14: Not upheld
+Abstract: The complainant has requested NHS England (NHSE) to disclose all the emails in a particular employee’s account for the year 2021 with the term ‘EDI Glossary’ mentioned. NHSE refused to comply with the request, citing section 14(1) of FOIA on the basis of time and resources to redact the information. The Commissioner’s decision is that NHSE is entitled to refuse to comply with the request in accordance with section 14(1) of FOIA. He has however recorded a breach of section 10 of FOIA. The Commissioner does not require any further action to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024108/ic-189709-n2g5.pdf

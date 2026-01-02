@@ -1,0 +1,6 @@
+Organisation: Forestry Commission England
+Date: 2023-12-11
+Sector: Central government
+Decision: EIR 13: Not upheld
+Abstract: The Commissioner’s decision is that, under regulation 13 of the EIR, the Forestry Commissioner is entitled to withhold information it redacted from disclosed communications about Wych Lodge, Somerset. This is because that information is other people’s personal data, and it would be unlawful to disclose it. It’s not necessary for the Forestry Commission to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027789/ic-260837-b4z5.pdf

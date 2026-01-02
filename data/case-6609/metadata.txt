@@ -1,0 +1,6 @@
+Organisation: Manchester City Council
+Date: 2022-12-09
+Sector: Local government
+Decision: EIR 12(4)(e): Not upheld
+Abstract: The complainant requested information from Manchester City Council (“the Council”) relating to proposals for a permanent Active Neighbourhood Scheme covering Levenshulme and the northern area of Burnage. The Council disclosed some information within the scope of the request, however it withheld some information under regulation 12(4)(e) of the EIR, the internal communications exception. The Council also withheld some of this information under regulation 13 of the EIR, the personal data exception. The Commissioner’s decision is that the Council was entitled to rely on regulation 12(4)(e) of the EIR to withhold all of the withheld information. He has therefore not gone on to consider the Council’s application of the personal data exception. The Commissioner does not require the Council to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023336/ic-141676-g4g6.pdf

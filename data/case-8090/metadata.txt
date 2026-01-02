@@ -1,0 +1,6 @@
+Organisation: Buckinghamshire Council
+Date: 2022-05-31
+Sector: Local government
+Decision: RPSI 8(1): Upheld
+Abstract: The complainant made two separate requests regarding a copy of a spatial dataset for conservation area boundaries in a specified format under Open Government Licence. Buckinghamshire Council initially refused the requests on the basis of the Environmental Information Regulations (“EIR”) 6(1)(b) (information available in another format). It did release some information under a restrictive licence which did not meet the scope of the request. During the course of the investigation the council reviewed its response and decided to release the information, in the requested format and licensing conditions, under the RPSI. The Commissioner has decided that Buckingham Council breached regulation 8(1) of RPSI by failing to provide the requested information within a reasonable time. As the information has now been provided, no further steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4020671/ic-90244-b8g0.pdf

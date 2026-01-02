@@ -1,0 +1,6 @@
+Organisation: Adur District Council
+Date: 2024-04-10
+Sector: Local government
+Decision: EIR 5(1): Upheld
+Abstract: The complainant has requested information relating to a proposed beach café in Shoreham-by-Sea. Adur District Council (the “council”) initially responded to the request under the FOIA but subsequently, at the Commissioner’s direction, issued a new response which withheld information under the exceptions for material in the course of completion (regulation 12(4)(d)), the course of justice (regulation 12(5)(b)) and commercial confidentiality (regulation 12(5)(e)). The Commissioner’s decision is that the council’s response, in failing to properly identify relevant information held, does not comply with the requirement for a public authority that holds environmental information to make it available on request and that the council has, therefore, breached regulation 5(1) of the EIR. The Commissioner requires the council to issue a fresh response to the request which identifies and discloses information falling within the scope of the request or issue a fresh refusal indicating the exceptions under the EIR the council is relying on to withhold this information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4029177/ic-269884-z9p4.pdf

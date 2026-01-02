@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2023-03-13
+Sector: Central government
+Decision: FOI 31: Not upheld, FOI 42: Not upheld
+Abstract: The complainant requested information relating to Loan Charge from His Majesty’s Revenue and Customs (“HMRC”). HMRC provided some of the information and withheld the remainder under section 31(1)(d) of FOIA (prejudice to the assessment or collection of tax) and section 42 of FOIA (legal professional privilege).The Commissioner’s decision is that HMRC was entitled to rely on section 31(1)(d) and section 42 of FOIA to refuse the request. No steps required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024694/ic-178428-w9s6.pdf

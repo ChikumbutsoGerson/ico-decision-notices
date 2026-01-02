@@ -1,0 +1,6 @@
+Organisation: Swansea Council
+Date: 2022-12-01
+Sector: Local government
+Decision: FOI 10: Upheld, FOI 12: Not upheld, FOI 16: Not upheld, FOI 17: Upheld
+Abstract: The complainant requested information from Swansea Council (“SC”) on 22 January 2021 relating to a personal data breach from 25 May 2018. SC aggregated this request with an earlier request for information made on 3 December 2021. SC refused to comply with the request citing section 12(1) of FOIA. The Commissioner’s decision is that SC was entitled to aggregate the requests under section 12(4) of the FOIA and is entitled to rely on section 12(1) of the FOIA to refuse the requests. The Commissioner also finds that SC failed to comply with its obligations under section 16 to offer advice and assistance. Finally, the Commissioner has found that SC breached both section 10 and section 17 of FOIA because of the delays in its response. The Commissioner requires SC to provide the complainant with reasonable advice and assistance to help them refine their request so that it falls within the appropriate cost limits and ensure compliance with the legislation.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023212/ic-162637-y9v3.pdf

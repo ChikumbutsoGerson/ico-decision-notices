@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2023-05-19
+Sector: Other
+Decision: EIR 2: Not upheld, FOI 3: Not upheld
+Abstract: The complainant has requested information about the British Broadcasting Corporation’s (“the BBC”) coverage of the World Cup in Qatar. The BBC responded that the requested information was covered by the derogation and hence excluded from the FOIA. The Commissioner’s decision is that all of the information falls to be dealt with under FOIA – even though some is environmental. This is because the BBC is not a public authority for the purposes of the Environmental Information Regulations (“the EIR”). Having considered the matter under FOIA, the Commissioner’s decision is that the requested information would be held by the BBC for the purposes of ‘journalism, art or literature’ and would therefore be outside the scope of FOIA. He therefore upholds the BBC’s position and requires no remedial steps to be taken in this case.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025340/ic-226303-m6b4.pdf

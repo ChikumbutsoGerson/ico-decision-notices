@@ -1,0 +1,6 @@
+Organisation: Northern Ireland Human Rights Commission
+Date: 2024-01-16
+Sector: Other
+Decision: FOI 40(2): Not upheld
+Abstract: The Commissioner’s decision is that information regarding the individual researchers details that the complainant has requested are exempt from disclosure under section 40(2) of FOIA. This is because it is the personal information of third parties, and the public interest favours maintaining the exemption in this case. It’s not necessary for the Northern Ireland Human Rights Commission (NIHRC) to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028165/ic-262308-k1v2.pdf

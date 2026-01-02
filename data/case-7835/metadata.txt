@@ -1,0 +1,6 @@
+Organisation: Northern Trains Ltd
+Date: 2022-07-21
+Sector: Other
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested details of a complaint he submitted. Northern Trains Ltd (“Northern Trains”) initially responded under SAR before later withholding some information under section 40(2) of FOIA (third party personal data). The Commissioner’s decision is that Northern Trains was entitled to rely on section 40(2) of FOIA to withhold the information that it has done. Apart from that information and the information which has already been disclosed, any further information Northern Trains may or may not have held would have been the complainant’s own personal data and exempt from disclosure under FOIA. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4021203/ic-137864-d8m2.pdf

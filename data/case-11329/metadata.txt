@@ -1,0 +1,6 @@
+Organisation: NHS Nene Clinical Commissioning Group
+Date: 2019-10-31
+Sector: Health
+Decision: FOI 1: Upheld, FOI 10: Upheld, FOI 17: Upheld, FOI 21: Not upheld
+Abstract: The complainant has requested communications between two specific individuals and other parties and bodies, about two nursing homes.  NHS Nene Clinical Commissioning Group (‘the CCG’) released some information, having redacted the personal data from it under section 40(2) of the FOIA.  The CCG withheld other information under section 21(1) of the FOIA as it considers this information is already accessible to the complainant by other means. The complainant is not satisfied with the CCG’s reliance on section 21(1) with regard to some of the requested information. The Commissioner’s decision is as follows:  The CCG breached section 1(1), section 10(1) and section 17(1) as it did not comply with section 1(1) or provide a refusal notice within 20 working days. The CCG can rely on section 21(1) to withhold some of the information the complainant has requested as it accessible to him by other means. The Commissioner does not requires the CCG to take any remedial steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2616240/fs50839675.pdf

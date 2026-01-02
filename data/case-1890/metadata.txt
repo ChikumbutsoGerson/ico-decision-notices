@@ -1,0 +1,6 @@
+Organisation: Dacorum Borough Council
+Date: 2024-12-03
+Sector: Local government
+Decision: EIR 12(5)(f): Not upheld
+Abstract: The complainant requested information about a specific planning application. Dacorum Borough Council (the “Council”) disclosed information and withheld other information under the exceptions for commercial confidentiality (regulation 12(5)(e)) and the interests of the information provider (regulation 12(5)(f)). The Commissioner’s decision is that the Council correctly withheld the information under regulation 12(5)(f). The Commissioner does not require any further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4032059/ic-322421-l6m5.pdf

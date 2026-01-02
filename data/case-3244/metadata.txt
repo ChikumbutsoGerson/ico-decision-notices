@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2024-04-25
+Sector: Health
+Decision: FOI 1: Not upheld, FOI 10: Upheld
+Abstract: The complainant has requested NHSE to disclose information relating to Distance Selling Pharmacies (DSPs). They require a list of data to see how far the prescriber is from each DSP in West Yorkshire. NHSE responded, advising the complainant that it does not hold the requested information. The Commissioner’s decision is that on the balance of probabilities NHSE does not hold the requested information. NHSE breached section 10 of FOIA by failing to respond to the request within 20 working days of receipt. The Commissioner does not require any further action to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4029462/ic-273301-p1f7.pdf

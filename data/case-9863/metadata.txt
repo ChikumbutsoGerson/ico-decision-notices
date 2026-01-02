@@ -1,0 +1,6 @@
+Organisation: UK Research and Innovation
+Date: 2021-02-24
+Sector: Other
+Decision: FOI 40: Not upheld, FOI 41: Not upheld
+Abstract: The complainant requested information from Research England, part of UK Research and Innovation (“UKRI”), about a successful application for funding for a University Enterprise Zone. UKRI disclosed part of the application, but withheld some information under the following exemptions of the FOIA: section 41(1) – information provided in confidence, section 43(1) – trade secrets, and/or section 43(2) – prejudicial to commercial interests. It also withheld other, discrete information under section 40(2) – third party personal data. The Commissioner’s decision is that the information was correctly withheld under section 41(1) and section 40(2) respectively. It has not been necessary for her to consider section 43(1) or section 43(2).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619369/ic-43209-d5b5-decision-notice.pdf

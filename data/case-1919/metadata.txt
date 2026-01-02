@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2024-11-28
+Sector: Central government
+Decision: FOI 31: Not upheld
+Abstract: The complainant has requested information relating to the Serial Tax Avoidance Regime (STAR). HMRC refused to disclose the requested information in reliance on the exemption at section 31(1)(d) of FOIA (prejudice to the assessment and collection of tax). The Commissioner’s decision is that the exemption is engaged and the public interest in maintaining the exemption outweighs the public interest in disclosure. The Commissioner does not require further steps. Information Tribunal FT/EA/2025/0018 under appeal.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4032031/ic-309051-q1d4.pdf

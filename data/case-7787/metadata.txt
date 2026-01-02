@@ -1,0 +1,6 @@
+Organisation: Wigan Metropolitan Borough Council
+Date: 2022-07-28
+Sector: Local government
+Decision: EIR 12(4)(a): Not upheld, EIR 13: Not upheld
+Abstract: The complainant requested information from Wigan Metropolitan Borough Council (“the Council”) about the Tree Preservation Order (TPO) relating to a specific address. The Council disclosed information in response, after redactions were carried out on the information - on the basis that it was third party personal data. Its position was that no other information was held, falling within the scope of the request and cited Regulation 12(4)(a) and Regulation 13 of the EIR to do so. The Commissioner’s decision is that he is satisfied that on the balance of probabilities, the Council holds no further relevant information, and that the information disclosed was correctly redacted under the exception for third party personal data: regulation 13 of the EIR. The Commissioner does not require the Council to take any steps. First-tier tribunal (General Regulatory chamber) information rights appeal EA/2022/0213 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4021318/ic-137282-m7s6.pdf

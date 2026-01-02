@@ -1,0 +1,6 @@
+Organisation: University of London
+Date: 2020-09-16
+Sector: Education
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested information about the student records of Taiwanese President Tsai Ing-wen. The Board of Trustees of the University of London relied on section 40(2) of the FOIA to withhold the requested information. The Commissioner’s decision is that the requested information is President Tsai’s personal data and that disclosing it otherwise than under the FOIA would have breached the GDPR principles. The University was therefore entitled to rely on section 40(2) of the FOIA to withhold the information. The Commissioner does not require further steps. Information Tribunal appeal EA/2020/0286 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2618317/ic-40405-s7l3.pdf

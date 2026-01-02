@@ -1,0 +1,6 @@
+Organisation: Health and Safety Executive
+Date: 2023-09-05
+Sector: Other
+Decision: FOI 10: Upheld, FOI 40: Not upheld
+Abstract: The Commissioner’s decision is that the Health and Safety Executive (HSE) breached section 10(1) of FOIA as it didn’t communicate all the information about a report to which the complainant is entitled within the statutory timeframe. HSE is entitled to withhold personal data from the disclosed report under section 40(2) of FOIA. It’s not necessary for the HSE to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4026409/ic-243911-f4d6.pdf

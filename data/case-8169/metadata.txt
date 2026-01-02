@@ -1,0 +1,6 @@
+Organisation: Driver and Vehicle Licensing Agency
+Date: 2022-05-16
+Sector: Central government
+Decision: FOI 40(2): Not upheld
+Abstract: The complainant has requested owner information on five vehicles. The Driver &amp; Vehicle Licensing Agency (DVLA) refused to provide the requested information originally stating that the request did not meet its ‘reasonable cause’ criteria. It later confirmed that the information was withheld citing the exemption under section 40(2) (third party personal data) and 41(1) (information provided to public authority in confidence) of the FOIA, as its basis for doing so. The Commissioner’s decision is that DVLA has correctly applied section 40(2) of FOIA to the withheld information. First-tier tribunal (General Regulatory chamber) information rights appeal EA/2022/0151 appeal withdrawn.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4020407/ic-128685-k1d8.pdf

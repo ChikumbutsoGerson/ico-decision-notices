@@ -1,0 +1,6 @@
+Organisation: Cornwall Council
+Date: 2023-03-13
+Sector: Local government
+Decision: EIR 12(4)(a): Not upheld, EIR 12(5)(f): Not upheld, EIR 13: Not upheld
+Abstract: The complainant requested information from Cornwall Council (“the Council”) about a planning application. The Council provided some information within the scope of the request but refused to provide the remainder, citing the exception under regulation 12(5)(f) of the EIR (adversely affect the interests of the person who provided the information). During the course of the Commissioner’s investigation the Council confirmed that some of the withheld information had been withheld under regulation 13 of the EIR (the personal data exception). The Commissioner’s decision is that the Council is entitled to rely on regulation 12(5)(f) and regulation 13 of the EIR to withhold the withheld information. The Commissioner is also satisfied that, on the balance of probabilities, the Council has provided the appropriate information to the complainant and no further information within the scope of the request is held. The Commissioner does not require the Council to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024704/ic-189502-w7r4.pdf

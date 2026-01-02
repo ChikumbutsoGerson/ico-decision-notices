@@ -1,0 +1,7 @@
+Organisation: Bradford Teaching Hospitals NHS Foundation Trust
+Date: 2024-11-14
+Sector: Health
+Decision: FOI 31(1)(g): Partly upheld
+Abstract: The complainant has requested information on the findings of an independent review into operational concerns and the conduct of Trust Board members. Bradford Teaching Hospitals NHS Foundation Trust (‘the Trust’) relied on section 31(1)(g) of FOIA (law enforcement) and section 40(2) of FOIA (third party personal information) to withhold the requested information. The Commissioner’s decision is that the Trust was entitled to rely on section 31(1)(g) of FOIA to withhold the independent review report. However, he finds that while section 31(1)(g) is engaged, the public interest favours disclosing some of the information caught by this exemption. The Commissioner requires the Trust to disclose the contents of part one and part two of the ‘Recommendations’ section outlined in the report. Information Tribunal FT/EA/2025/0004 under appeal.
+
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4031816/ic-312116-v8d4.pdf

@@ -1,0 +1,6 @@
+Organisation: Department for Education
+Date: 2023-11-22
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 35: Not upheld, FOI 36: Not upheld, FOI 43: Not upheld
+Abstract: The Commissioner’s decision is that the Department for Education (DfE) is entitled to rely on FOIA exemptions under section 35(1)(a)(formulation of government policy), section 36(2)(b)(ii) and 36(2)(c) (prejudice to the effective conduct of public affairs) and section 43 (commercial interests) to withhold information in a business case about LocateEd. DfE breached sections 10(1) and 17(1) of FOIA as it didn’t communicate non-exempt information or issue a refusal notice in respect of exempt information within the statutory timeframe. It’s not necessary for DfE to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027532/ic-251457-z8h9.pdf

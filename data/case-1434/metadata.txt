@@ -1,0 +1,6 @@
+Organisation: Christie NHS Foundation Trust
+Date: 2025-03-10
+Sector: Health
+Decision: FOI 17(1): Upheld, FOI 21(1): Not upheld
+Abstract: The complainant has requested information associated with diagnosis and procedure codes. The Christie NHS Foundation Trust (‘the Trust’) relied on section 21(1) of FOIA to refuse the request, advising that the  information they’ve requested was already reasonably accessible to the complainant. The Commissioner’s decision is that the Trust was entitled to refuse the request under section 21(1) of FOIA. The Trust breached section 17(1) however, as it didn’t provide a refusal notice within the required timescale. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/eemgbbtz/ic-337176-p6n0.pdf

@@ -1,0 +1,6 @@
+Organisation: Ministry of Defence
+Date: 2019-01-18
+Sector: Central government
+Decision: FOI 16: Not upheld, FOI 40: Not upheld
+Abstract: The complainant submitted a request to the Ministry of Defence (MOD) for the forenames and date of birth of a particular individual who had served in World War Two. The MOD had refused to provide him with this information on the basis of section 40(2) of FOIA. The complainant disputed its reliance on this exemption and also argued that the MOD had failed to provide him with adequate advice and assistance in line with its duties under section 16 of FOIA The Commissioner has concluded that the requested information is exempt from disclosure on the basis of section 40(2) of FOIA and that in all the circumstances of the case there is no further advice and assistance it could have reasonably provided to the complainant.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2614182/fs50771408.pdf

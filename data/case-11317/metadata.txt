@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2019-11-01
+Sector: Central government
+Decision: FOI 44: Not upheld
+Abstract: The complainant has requested information about penalties levied in relation to transactions involving a specific company. HM Revenue and Customs (HMRC) refused to confirm or deny holding information within the scope of the request as it argued that to do so would breach another piece of legislation. The Commissioner’s decision is that HMRC is entitled to rely upon section 44(2) of the FOIA to neither confirm nor deny holding information within the scope of the request. The Commissioner does not require any further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2616250/fs50865019.pdf

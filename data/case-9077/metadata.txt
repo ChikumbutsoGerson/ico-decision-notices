@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2021-10-01
+Sector: Central government
+Decision: FOI 1: Not upheld, FOI 8: Partly upheld
+Abstract: The complainant wrote to the public authority seeking an explanation of the comments made by an official in an email that had been disclosed pursuant to a freedom of information request. The public authority considers that the complainant did not make a valid request for information under the FOIA. The Commissioner concluded that save for the last part of the request, the complainant’s request does not constitute a valid request for information under the FOIA. Furthermore, on the balance of probabilities, the public authority does not hold recorded information matching the complainant’s request in any event.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4018607/ic-88829-q4q0.pdf

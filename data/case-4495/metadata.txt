@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service
+Date: 2023-10-05
+Sector: Other
+Decision: FOI 1: Not upheld
+Abstract: The complainant requested the Financial Ombudsman Service (FOS) to disclose any recorded information it holds which details the process to be followed when a FOIA request is received in terms of establishing whether or not some or all of the requested information has already been disclosed in connection with an earlier request. FOS confirmed that it does not hold the requested information. The Commissioner is satisfied that on the balance of probabilities FOS does not hold any recorded information of the nature specified in the request. He therefore does not require any further action to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027006/ic-240736-k0h8.pdf

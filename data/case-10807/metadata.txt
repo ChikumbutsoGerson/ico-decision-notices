@@ -1,0 +1,6 @@
+Organisation: Ministry of Defence
+Date: 2020-03-16
+Sector: Central government
+Decision: FOI 41: Not upheld
+Abstract: The complainant submitted a request to the Ministry of Defence seeking the home addresses of four individuals who served with the RAF during World War Two. The MOD withheld this information on the basis of section 41(1) (information provided in confidence) of FOIA. The Commissioner is satisfied that the information is exempt from disclosure on the basis of section 41(1).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2617600/fs50885009.pdf

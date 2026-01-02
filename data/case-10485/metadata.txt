@@ -1,0 +1,6 @@
+Organisation: Gwent Police
+Date: 2020-07-27
+Sector: Police and criminal justice
+Decision: FOI 40: Not upheld, FOI 43: Upheld
+Abstract: The complainant requested information tender documentation regarding the commissioning of the Alcohol Diversion Scheme for Gwent. Gwent Police withheld the information requested under section 43 of the FOIA. During the course of the Commissioner’s investigation, Gwent Police disclosed some information but maintained that the remaining information was exempt under sections 43 and 40(2) of the FOIA. The Commissioner’s decision is that section 43 is not engaged but Gwent Police has correctly applied section 40(2) to the names of the evaluation panel. The Commissioner requires Gwent Police to disclose the remaining withheld information, with the exception of the names of the evaluation panel members.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2618115/fs50871484.pdf

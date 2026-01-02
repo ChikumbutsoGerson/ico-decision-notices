@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service
+Date: 2021-05-11
+Sector: Other
+Decision: FOI 40(2): Not upheld
+Abstract: The complainant, acting on behalf of a client, has requested information pertaining to a complaint submitted against its client by a particular individual. The Financial Services Ombudsman (“the FOS”) initially relied on sections 40 (personal data), 41 (breach of confidence), 21 (reasonably accessible) and 31 (prejudice to a law enforcement function) of the FOIA to withhold information. The Commissioner’s decision is that any information the FOS held would be the personal data of a third party and, as there is no lawful basis for the personal data to be disclosed, the FOS is entitled to rely on section 40(2) of the FOIA to withhold it. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619782/ic-54736-j2x4.pdf

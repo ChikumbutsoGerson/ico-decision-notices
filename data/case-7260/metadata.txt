@@ -1,0 +1,6 @@
+Organisation: Ministry of Defence
+Date: 2022-10-19
+Sector: Central government
+Decision: FOI 26: Not upheld, FOI 27: Not upheld, FOI 40: Not upheld
+Abstract: The complainant submitted a request to the Ministry of Defence (MOD) seeking information about a UK Reaper strike in Syria in March 2018 in which one civilian was killed. The MOD confirmed that it held information but considered this to be exempt from disclosure on the basis of sections 24(1) (national security), 26(1)(b) (defence), 27(1)(a) (international relations) and 40(2) (personal data). The Commissioner’s decision is that the requested information is exempt from disclosure on the basis of the exemptions contained at sections 26(1)(b), 27(1)(a) and that the public interest favours maintaining both exemptions. The Commissioner has concluded that the names of junior staff are also exempt from disclosure on the basis of section 40(2).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022310/ic-114449-b7p7.pdf

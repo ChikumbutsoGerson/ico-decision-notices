@@ -1,0 +1,6 @@
+Organisation: Crown Prosecution Service
+Date: 2022-01-10
+Sector: Police and criminal justice
+Decision: FOI 32: Not upheld
+Abstract: The complainant requested information about a specified Court of Appeal case. The Crown Prosecution Service (the ‘CPS’) refused to provide the requested information. It initially cited section 40(2) (personal information), but ultimately relied on section 32(1)(c) (court records, etc) of FOIA. The Commissioner’s decision is that the CPS has properly relied on section 32(1)(c) to refuse this request. No steps are required as a result of this notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019388/ic-96369-n2f5.pdf

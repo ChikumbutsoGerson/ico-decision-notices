@@ -1,0 +1,6 @@
+Organisation: Metropolitan Police Service
+Date: 2021-06-10
+Sector: Police and criminal justice
+Decision: FOI 31: Not upheld
+Abstract: The complainant has requested details about the Project Alpha database from the Metropolitan Police Service (the “MPS”). The MPS provided some of the requested information but refused the remainder citing the exemptions at sections 31(1)(a) and (b) (Law enforcement) of the FOIA. The Commissioner’s decision is that section 31(1) is properly engaged and that the public interest lies in maintaining the exemption. No steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619961/ic-58919-t8h2.pdf

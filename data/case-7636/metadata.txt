@@ -1,0 +1,6 @@
+Organisation: Medicines and Healthcare Products Regulatory Agency
+Date: 2022-08-25
+Sector: Health
+Decision: FOI 12(1): Not upheld, FOI 16: Not upheld
+Abstract: The complainant requested information from the Medicines &amp; Healthcare products Regulatory Agency (“MHRA”) held by staff working on the licensing of and/or pharmacovigilance for COVID-19 vaccines about suspected adverse cardiac reactions. MHRA refused the request as it considered that compliance with it would exceed the cost limit under section 12(1) FOIA.The Commissioner’s decision is that MHRA has correctly cited section 12(1) FOIA, in response to the request. He also finds that it has complied with its obligations under section 16(1) FOIA to provide adequate advice and assistance to the complainant. The Commissioner does not require the public authority to take any further steps to ensure compliance with the legislation.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4021537/ic-130948-d4k3.pdf

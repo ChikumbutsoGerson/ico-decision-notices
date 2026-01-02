@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2023-12-04
+Sector: Health
+Decision: FOI 1: Partly upheld, FOI 10: Upheld
+Abstract: The complainant has requested information relating to NHSE’s review into the North East Ambulance Service NHS Foundation Trust. The Commissioner’s decision is that NHSE has now disclosed all the information to which the complainant is entitled and therefore met its obligations under FOIA. It however breached sections 1(1)(b) and 10 of FOIA for communicating information to which the complainant was entitled late, requesting unnecessary clarification for one element of the request and failing to respond to the request within the statutory timeframe for compliance. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027696/ic-253640-k7r9.pdf

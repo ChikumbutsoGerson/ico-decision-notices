@@ -1,0 +1,6 @@
+Organisation: Ordnance Survey
+Date: 2024-03-05
+Sector: Other
+Decision: FOI 42: Not upheld
+Abstract: The Commissioner’s decision is that the advice note prepared by legal advisors that the complainant has requested is exempt from disclosure under section 42(1) of FOIA as it attracts legal professional privilege. It’s not necessary for Ordnance Survey to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028893/ic-276479-s9s0.pdf

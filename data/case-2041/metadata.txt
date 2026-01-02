@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2024-11-11
+Sector: Central government
+Decision: FOI 31: Not upheld
+Abstract: The complainant has requested information relating to HMRC’s use of Large Language Models and generative AI [Artificial Intelligence]. HMRC refused to confirm or deny that it held the requested information, citing section 31(3) in conjunction with section 31(1)(d) (prejudice to the assessment or collection of tax or duty). The Commissioner’s decision is that HMRC was entitled to refuse to confirm or deny that it holds the requested information. No steps are required. Information Tribunal FT/EA/2024/0472 appeal allowed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4031819/ic-298140-v1d6.pdf

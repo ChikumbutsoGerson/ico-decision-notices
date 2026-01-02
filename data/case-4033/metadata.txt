@@ -1,0 +1,6 @@
+Organisation: National Archives
+Date: 2024-01-08
+Sector: Central government
+Decision: FOI 40: Not upheld
+Abstract: The Commissioner’s decision is that information the applicant has requested in a file associated with the ‘Battle of Orgreave’ during the 1984 UK miners’ strike is exempt information under section 40(2) of FOIA. The information is other people’s personal data, and it would be unlawful to disclose it. It’s not necessary for the National Archives to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027992/ic-263731-c1c9.pdf

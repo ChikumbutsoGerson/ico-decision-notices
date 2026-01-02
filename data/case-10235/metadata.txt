@@ -1,0 +1,6 @@
+Organisation: Environment Agency
+Date: 2020-10-21
+Sector: Central government
+Decision: RPSI 12(2): Upheld
+Abstract: The complainant made a request to the Environment Agency under the Re-use of Public Sector information Regulations 2015 (RPSI) to reuse information in a particular dataset (AfA134) relating to large raised reservoirs. The EA made the dataset available under a Conditional Licence with restrictions. The Commissioner’s decision is that the EA breached regulation 12(2) by placing unnecessarily restrictive conditions on re-use. The Commissioner therefore requires the public authority to take the following steps to ensure compliance with the permit re-use under the Open Government Licence. Information Tribunal appeal EA/2020/0333 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2618498/ic-64437-v6m6.pdf

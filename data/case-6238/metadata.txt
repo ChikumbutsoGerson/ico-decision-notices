@@ -1,0 +1,6 @@
+Organisation: Medicines and Healthcare Products Regulatory Agency
+Date: 2023-01-26
+Sector: Health
+Decision: FOI 38: Not upheld, FOI 41: Not upheld, FOI 43: Not upheld
+Abstract: The Commissioner’s decision is that MHRA has correctly applied sections 38(1), 41(1) and 43(2) of FOIA to requested information about a COVID-19 vaccine as disclosure would be likely to endanger individuals’ health, was provided in confidence and is commercially sensitive respectively. It is not necessary for MHRA to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023829/ic-166753-n7g6.pdf

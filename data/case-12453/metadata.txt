@@ -1,0 +1,6 @@
+Organisation: Hertsmere Borough Council
+Date: 2019-01-25
+Sector: Local government
+Decision: EIR 11(4): Upheld, EIR 12(5)(b): Upheld, EIR 12(5)(e): Upheld, EIR 5(1): Not upheld, EIR 5(2): Upheld
+Abstract: The complainant has requested information relating to a planning application.  Hertsmere Borough Council confirmed that some of the information was not held and withheld other information under the exceptions for interests of the information provider (regulation 12(5)(f) and internal communications (regulation 12(4)(e)).  During the Commissioner’s investigation the council dropped its reliance on regulation 12(4)(e) but applied the exceptions for commercial confidentiality (regulation 12(5)(e)) and the course of justice (regulation 12(5)(b)) to withhold information.  The Commissioner’s decision is that Hertsmere Borough Council complied with regulation 5(1) but that it breached regulation 11(4) and failed to demonstrate that the exceptions in regulation 12(5)(b) and regulation 12(5)(e) are engaged.  The Commissioner requires the public authority to disclose the withheld information to the complainant.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2614230/fs50711330.pdf

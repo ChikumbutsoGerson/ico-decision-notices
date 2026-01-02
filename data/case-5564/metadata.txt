@@ -1,0 +1,6 @@
+Organisation: Serious Fraud Office
+Date: 2023-04-05
+Sector: Central government
+Decision: FOI 12: Not upheld
+Abstract: In a multipart request, the complainant has requested information about individuals who are, or have been, under investigation by the Serious Fraud Office (‘SFO’). The SFO refused the request on the grounds that compliance would exceed the appropriate cost limit, under section 12 of FOIA. The Commissioner’s decision is that the SFO was entitled to rely on section 12(1) to refuse the request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024897/ic-214041-r7r5.pdf

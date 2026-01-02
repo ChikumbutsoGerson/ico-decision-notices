@@ -1,0 +1,6 @@
+Organisation: Shropshire Fire and Rescue Service
+Date: 2025-10-16
+Sector: Local government
+Decision: EIR 12(5)(a): Not upheld, EIR 14: Upheld
+Abstract: The Commissioner’s decision is that Shropshire Fire and Rescue Service (SFRS) is entitled to withhold the requested risk assessment information under section 12(5)(a) of the EIR. This exception concerns public safety. However, SFRS initially handled the request under FOIA. It therefore breached regulation 14 of the EIR, which concerns refusing to disclose information. The Commissioner doesn’t require further steps.
+PDF URL: https://ico.org.uk/media2/qsnkhlnz/ic-376285-w7n8.pdf

@@ -1,0 +1,6 @@
+Organisation: UK Infrastructure Bank
+Date: 2023-11-22
+Sector: Other
+Decision: FOI 43(2): Not upheld
+Abstract: The complainant has requested a copy of the loan agreement between UK Infrastructure Bank (‘UKIB’) and CityFibre. UKIB refused to provide the requested information, citing section 43(2) (commercial interests) of FOIA. The Commissioner’s decision is that the requested information is exempt under section 43(2). The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027536/ic-258223-x7l3.pdf

@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2022-12-14
+Sector: Health
+Decision: FOI 1: Not upheld, FOI 10: Upheld
+Abstract: The complainant made a request to NHS England for information relating to the use of NHS facilities for any private practice. The Commissioner’s decision is that, on the balance of probabilities, NHS England holds no further recorded information relevant to the complainant’s request and has complied with section 1(1) of FOIA. However, the Commissioner has recorded a procedural breach of section 10(1) of FOIA. The Commissioner does not require NHS England to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023400/ic-206720-m6d6.pdf

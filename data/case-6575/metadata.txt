@@ -1,0 +1,6 @@
+Organisation: London Borough of Lambeth
+Date: 2022-12-13
+Sector: Local government
+Decision: FOI 43: Partly upheld
+Abstract: The complainant has requested London Borough of Lambeth to disclose the amount of money it has spent on WeWork desk space, the number of desks and how long they were rented for. The council refused to disclose the requested information citing regulation 12(5)(e) of the EIR. The Commissioner’s decision is that the request should have been considered under FOIA. As section 43 of FOIA is comparable the Commissioner has considered whether this exemption applies to the request. The Commissioner has concluded that for the number of desks, section 43 of FOIA applies and the public interest rests in non-disclosure. However, he has concluded that section 43 of FOIA does not apply to the total amount of money spent and how long the desks were rented for. He therefore requires the council to disclose this information to the complainant.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023394/ic-182567-c9g0.pdf

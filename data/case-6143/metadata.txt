@@ -1,0 +1,6 @@
+Organisation: Oxford City Council
+Date: 2023-02-05
+Sector: Local government
+Decision: EIR 11(4): Upheld, EIR 12(5)(e): Upheld, EIR 14(1): Upheld, EIR 5(1): Not upheld
+Abstract: The complainant requested information relating to the construction of eco homes. Oxford City Council (the “council”) disclosed some information and withheld other information under the exemption for commercial interests (section 43(2) of the FOIA. During the Commissioner’s investigation the council disclosed additional information and reconsidered the request under the EIR, withholding information under the exception for commercial confidentiality (regulation 12(5)(e)). The Commissioner’s decision is that the council wrongly handled the request under the FOIA and breached regulation 5(1), 11(4) and 14(1) and that it failed to demonstrate that the exception in regulation 12(5)(e) was engaged. The Commissioner requires the council to disclose the cost of contracts identified in part 4 of the request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024084/ic-187989-h5k6.pdf

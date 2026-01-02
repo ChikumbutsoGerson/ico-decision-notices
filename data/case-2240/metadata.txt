@@ -1,0 +1,6 @@
+Organisation: Braintree  District Council
+Date: 2024-10-09
+Sector: Local government
+Decision: EIR 12(4)(d): Not upheld
+Abstract: The complainant requested information about a particular planning application. Braintree District Council (the Council) provided some information and withheld other information under regulation 12(4)(d) (material in the course of completion) and regulation 13 (personal data). The complainant raised concerns about the absence of an earlier draft of the planning report. The Council confirmed that it considered the earlier draft of the planning report to be exempt under regulation 12(4)(d) of the EIR. The Commissioner’s decision is that the Council correctly applied regulation 12(4)(d) to the request and the public interest favours maintaining the exception. The Commissioner does not require any steps to be taken. Information Tribunal FT/EA/2024/0438 under appeal.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4031403/ic-301847-b2k8.pdf

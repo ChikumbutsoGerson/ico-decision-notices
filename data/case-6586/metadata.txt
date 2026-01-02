@@ -1,0 +1,6 @@
+Organisation: Medicines and Healthcare Products Regulatory Agency
+Date: 2022-12-13
+Sector: Health
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 40: Not upheld, FOI 41: Not upheld
+Abstract: The Commissioner’s decision is that MHRA is entitled to withhold information associated with its Yellow Card Scheme under sections 40(2) and 41(1) of FOIA which concern personal data and information provided in confidence respectively. MHRA’s response to the request did not comply with section 10(1) or 17(1) of FOIA, which concern timeliness. The Commissioner does not require MHRA to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023383/ic-193020-d8y0.pdf

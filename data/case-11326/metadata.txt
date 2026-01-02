@@ -1,0 +1,6 @@
+Organisation: Canterbury City Council
+Date: 2019-11-01
+Sector: Local government
+Decision: EIR 13(1): Upheld, EIR 5(3): Not upheld
+Abstract: The complainant has requested information about complaints in respect of a specified property over a defined period of time. Canterbury City Council withheld the information because it considered that the information within scope was the personal data of third parties and that disclosure would breach the GDPR principles. The Commissioner’s decision is that, as the complainant and his family have either owned or occupied the land in question during the time period specified, all the information falling within the scope of the request is in fact the complainant’s own personal data. She has therefore applied Regulation 5(3) of the EIR proactively to prevent disclosure. The Commissioner does not require any further steps to be taken under the EIR. Information Tribunal Appeal EA/2019/0437 Under Appeal.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2616232/fer0851659.pdf

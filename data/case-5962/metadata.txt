@@ -1,0 +1,6 @@
+Organisation: UK Health Security Agency
+Date: 2023-02-21
+Sector: Central government
+Decision: FOI 1: Not upheld, FOI 10: Upheld, FOI 16: Not upheld
+Abstract: The Commissioner’s decision is that UK Health Security Agency (UKHSA) has complied with section 1(1) of FOIA in respect of the request for information about COVID-19 testing equipment. There was no breach of section 16(1), which concerns advice and assistance, but UKHSA did breach section 10(1) in respect of the timeliness of its response. It is not necessary for UKHSA to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024388/ic-203796-j9m2.pdf

@@ -1,0 +1,6 @@
+Organisation: Secretary of State for Defence (Ministry of Defence)
+Date: 2024-12-03
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 12: Not upheld, FOI 17: Upheld
+Abstract: The complainant submitted a request to the Ministry of Defence (MOD) about weapons smuggling from Serbia to Kosovo. The MOD initially confirmed that it held information falling within the scope of the request but considered this to be exempt from disclosure on the basis of sections 26 (defence) and 27 (international relations) of FOIA. At the internal review stage the MOD determined that section 12(2) (cost limit) of FOIA applied to part of the request and therefore on the basis of this provision refused to comply with the entirety of the request. The Commissioner’s decision is that the MOD can rely on section 12(2) of FOIA to refuse to comply with the entire request. However the MOD’s handling of this request resulted in procedural breaches of the legislation, namely sections 10(1) and 17(3).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4032063/ic-318175-t3k0.pdf

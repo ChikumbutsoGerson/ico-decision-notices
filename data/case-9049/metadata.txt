@@ -1,0 +1,6 @@
+Organisation: Department of Health and Social Care
+Date: 2021-10-07
+Sector: Central government
+Decision: FOI 43: Upheld
+Abstract: The complainant has requested the Department of Health and Social Care (DHSC) to disclose the number and names of all key subcontractors employed by Serco and Sitel to work on NHS Test &amp; Trace. The DHSC confirmed that Sitel does not use subcontractors. In respect of Serco it provided the number of subcontractors used but refused to disclose the names of these companies under section 43 of the FOIA. The Commissioner’s decision is that the DHSC has failed to demonstrate sufficiently that the withheld information is exempt from disclosure under section 43 of the FOIA. The Commissioner therefore requires the DHSC to disclose the withheld information to the complainant.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4018727/ic-83975-t5p4.pdf

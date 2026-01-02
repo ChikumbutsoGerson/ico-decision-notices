@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2023-10-24
+Sector: Central government
+Decision: FOI 38: Not upheld, FOI 44: Not upheld
+Abstract: The complainant requested information relating to project licences for animal testing. The Home Office provided some of the requested information, with redactions applied, citing sections 21 (information accessible to applicant by other means), 44(1)(a) (prohibitions on disclosure) and 38(1)(health and safety) of FOIA to withhold the remaining information. The Commissioner considered the Home Office’s application of sections 44(1) and 38(1). The Commissioner’s decision is that the Home Office is entitled to rely on sections 44(1) and 38(1) of FOIA to withhold the information. The Commissioner requires no steps to be taken as a result of this decision. Information Tribunal EA/2023/0485 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027198/ic-242999-k2d1.pdf

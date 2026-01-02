@@ -1,0 +1,6 @@
+Organisation: Office of Gas and Electricity Markets (Ofgem)
+Date: 2024-06-10
+Sector: Other
+Decision: FOI 31: Not upheld, FOI 44: Not upheld
+Abstract: The complainant has requested correspondence between the Office of Gas and Electricity Markets (Ofgem) and The Times newspaper in March 2023. Ofgem provided some information but withheld other information, citing section 31 – law enforcement, section 44 – prohibitions on disclosure, and section 40 of FOIA – personal information. The Commissioner’s decision is that Ofgem correctly cited section 31(1)(g) with subsection 31(2)(c) of FOIA to refuse to disclose the withheld information and that the public interest favoured maintaining the exemption. He has also decided that sections 44(1)(a) of FOIA was correctly cited. The Commissioner does not require further steps. Information Tribunal FT/EA/2024/0233 under appeal.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4030012/ic-274723-p0v2.pdf

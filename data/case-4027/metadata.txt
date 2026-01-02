@@ -1,0 +1,6 @@
+Organisation: Public Health Wales
+Date: 2024-01-08
+Sector: Health
+Decision: FOI 1: Not upheld
+Abstract: The complainant has requested, from Public Health Wales NHS Trust (PHW), information about the vaccination status of Covid-19 hospital inpatients and admissions, for specified dates. PHW told the complainant that it hasn’t created the type of report the complainant wants for the dates in question, so it doesn’t hold the information. PHW has since explained to the Commissioner that whilst it can access the two databases that contain the data required to create the requested information, PHW itself doesn’t actually hold the databases in question. The Commissioner’s decision is that on the balance of probabilities, PHW doesn’t hold the requested information (the report the complainant wants), as it doesn’t hold the ‘building blocks’ (databases) to create it. The Commissioner doesn’t require any steps as a result of this decision.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027997/ic-255610-z0t6.pdf

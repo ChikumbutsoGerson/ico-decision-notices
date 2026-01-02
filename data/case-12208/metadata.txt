@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2019-03-25
+Sector: Central government
+Decision: FOI 1: Upheld, FOI 10: Upheld, FOI 40: Not upheld
+Abstract: The complainant has requested from the Home Office information about expenses claims made by the Surveillance Camera Commissioner. The Home Office disclosed most of the requested information, including information about individual amounts claimed, but it withheld copies of receipts submitted in support of subsistence claims. It said this information was exempt under section 40(2) (personal information) of the FOIA. The Commissioner’s decision is that the Home Office was entitled to rely on section 40(2) of the FOIA to withhold the receipts.  However, she found that it breached section 1 and section 10 of the FOIA by failing to respond to the request within the statutory time for compliance.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2614701/fs50807443.pdf

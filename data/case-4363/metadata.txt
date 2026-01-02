@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2023-10-30
+Sector: Central government
+Decision: FOI 36: Not upheld
+Abstract: The complainant requested information relating to the monitoring of legal practitioners as referenced by the Minister of State for Immigration. The Home Office refused to provide any of the requested information, citing three limbs of section 36(2) of FOIA (the exemption for prejudice to the effective conduct of public affairs). During the course of the Commissioner’s investigation, the Home Office additionally cited section 31(1)(a) of FOIA (the exemption for the prevention or detection of crime), for all the requested information. The Commissioner’s decision is that the Home Office was entitled to rely on sections 36(2)(b)(i), 36(2)(b)(ii) and 36(2)(c) of FOIA to refuse the request, and he finds that the balance of the public interest favours maintaining the exemptions. As he has found section 36 to be engaged, the Commissioner has not deemed it necessary to consider the Home Office’s additional reliance on section 31(1)(a) of FOIA. No steps are required as a result of this notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027286/ic-243039-l3p6.pdf

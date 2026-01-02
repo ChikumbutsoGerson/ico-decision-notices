@@ -1,0 +1,6 @@
+Organisation: Independent Office for Police Conduct
+Date: 2022-04-05
+Sector: Police and criminal justice
+Decision: FOI 40(5a): Not upheld
+Abstract: The complainant requested the name of the employee at the Independent Office for Police Conduct (‘IOPC’) who dealt with the review of the outcome of a police complaint. The IOPC initially withheld the name under section 40(2) FOIA - third party personal data. During the course of the Commissioner’s investigation, the IOPC revised its position. It withdrew reliance on section 40(2) and instead cited section 40(5A) FOIA, to ‘neither confirm nor deny’ (‘NCND) the information was held. The Commissioner’s decision is that the IOPC has correctly cited section 40(5A) FOIA in response to the request as, if held, the information would be the complainant’s own personal data. The Commissioner does not require the IOPC to take any further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4020140/ic-128020-j1m7.pdf

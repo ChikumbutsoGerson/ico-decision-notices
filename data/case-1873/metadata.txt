@@ -1,0 +1,6 @@
+Organisation: Nexus
+Date: 2024-12-06
+Sector: Other
+Decision: FOI 40(2): Not upheld
+Abstract: The Commissioner’s decision is that Nexus is entitled to withhold the requested information about a complaint under section 40(2) of FOIA. The information is another person’s personal data and disclosing it would be unlawful. It’s not necessary for Nexus to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4032072/ic-323532-w0p2.pdf

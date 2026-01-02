@@ -1,0 +1,6 @@
+Organisation: Rugby Borough Council
+Date: 2023-01-10
+Sector: Local government
+Decision: EIR 12(4)(a): Not upheld, EIR 12(5)(e): Upheld
+Abstract: The complainant requested from Rugby Borough Council information relating to the transfer of land to a third party by way of a lease. The Council disclosed some information and withheld the remainder under section 43(2) (commercial interests) of FOIA. The Commissioner’s decision is that the information is environmental, and that that the Council should have considered the request under the EIR. In respect of the withheld information, the Commissioner has considered whether the Council is entitled to rely upon the equivalent part of the EIR - regulation 12(5)(e) (confidentiality of commercial or industrial information) - but is not satisfied that the Council has demonstrated that it is engaged. In respect of whether the Council has identified all relevant information that it holds, the Commissioner is satisfied that the Council has identified all recorded information it holds that falls within the scope of the request. The Commissioner requires the Council to take the following steps to ensure compliance with the legislation: Disclose the withheld information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024813/ic-164297-t0y9.pdf

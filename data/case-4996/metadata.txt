@@ -1,0 +1,6 @@
+Organisation: Chief Constable of South Wales Police
+Date: 2023-07-07
+Sector: Police and criminal justice
+Decision: FOI 14(1): Upheld, FOI 17: Upheld
+Abstract: The complainant requested a copy of a final report produced by South Wales Police (SWP) that relates to Operation Dolomite. SWP initially refused the request, citing a number of exemptions under FOI; section 30(1) – investigations and proceedings, section 31(1) – law enforcement, section 38(1) – health and safety, section 40(2) – personal information, section 42(1) - legal professional privilege. At the internal review stage, SWP revised its position, confirming it was now relying on section 14(1) of FOIA as its basis for refusing the request. The Commissioner’s decision is that SWP has failed to provide sufficient evidence to support its claim that section 14(1) is engaged. In addition, as SWP failed to issue a refusal notice within 20 working days, the Commissioner has found a breach of section 17(1) of FOIA. The Commissioner requires SWP issue a fresh response to the request that does not rely on section 14 of FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025845/ic-209640-x6n8.pdf

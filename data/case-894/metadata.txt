@@ -1,0 +1,6 @@
+Organisation: Cabinet Office
+Date: 2025-06-20
+Sector: Central government
+Decision: FOI 36: Upheld
+Abstract: The complainant submitted a request to the Cabinet Office seeking information about median test scores for numerical and verbal reasoning tests and benched marked information psychometric profiles for senior civil service applications. The Cabinet Office withheld the requested information on the basis of section 36(2)(c) (effective conduct of public affairs) of FOIA. The Commissioner’s decision is that the information regarding numerical and verbal tests is not exempt from disclosure on the basis of section 36(2)(c), and that whilst the information regarding psychometric test is exempt from disclosure on the basis of such section 36(2)(c), the public interest favours disclosure of this information.
+PDF URL: https://ico.org.uk/media2/np3nv5g5/ic-340164-s4h8.pdf

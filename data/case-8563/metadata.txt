@@ -1,0 +1,6 @@
+Organisation: Post Office
+Date: 2022-02-07
+Sector: Other
+Decision: FOI 40(2): Not upheld, FOI 43: Not upheld
+Abstract: The complainant has requested information about a specific Post Office. The Post Office disclosed some information but withheld the remainder under section 40(2) (personal information), section 43(2) (commercial interests) and section 41(1) (information provided in confidence). The Post Office subsequently withdrew its reliance upon section 41(1). The Commissioner’s decision is that the Post Office is entitled to withhold information under section 40(2). The Post Office is also entitled to withhold information under section 43 and the public interest lies in maintaining this exemption. The Commissioner does not require the Post Office to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019597/ic-113617-f1c8.pdf

@@ -1,0 +1,6 @@
+Organisation: Transport for London
+Date: 2025-01-09
+Sector: Other
+Decision: EIR 12(5)(a): Not upheld, EIR 12(5)(b): Not upheld
+Abstract: The Commissioner’s decision is that Transport for London is entitled to refuse to disclose the requested information about costs associated with ULEZ camera hardware under regulations 12(5)(a) and 12(5)(b) of the EIR. These exceptions concern public safety and the course of justice respectively. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4032387/ic-346140-d6g3.pdf

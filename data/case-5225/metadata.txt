@@ -1,0 +1,6 @@
+Organisation: UK Health Security Agency
+Date: 2023-06-02
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 22: Not upheld
+Abstract: The complainant has requested information relating to an outbreak of E.coli. The UK Health Security Agency (UKHSA) refused to provide the information, citing section 22 of FOIA – future publication. The Commissioner’s decision is that the UKHSA correctly applied section 22 of FOIA to parts 1-7 of the request. However, regarding parts 8, 9 and 10, the UKHSA has breached section 10 of FOIA. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025443/ic-216290-r9t1.pdf

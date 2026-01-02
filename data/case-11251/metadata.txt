@@ -1,0 +1,6 @@
+Organisation: Payment Systems Regulator
+Date: 2019-11-19
+Sector: Local government
+Decision: FOI 44: Not upheld
+Abstract: The complainant has requested information from the Payment Systems Regulator (the PSR) about the banks lobbying over push payment scams. The PSR refused to provide the requested information, relying on section 44(1)(a) of FOIA (prohibitions on disclosure) in order to do so. In particular the PSR cited the statutory prohibition on disclosure created by the Financial Services (Banking Reform) Act 2013 (FSBRA). The Commissioner’s decision is that the PSR has correctly applied section 44(1)(a) and the Commissioner does not require the public authority to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2616431/fs50854426.pdf

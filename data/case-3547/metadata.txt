@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2024-03-07
+Sector: Other
+Decision: FOI 1: Upheld, FOI 10: Upheld, FOI 31: Not upheld
+Abstract: The complainant has requested information about CCTV cameras. The British Broadcasting Corporation (‘the BBC’) relied on section 38 of FOIA (health and safety) and section 31 of FOIA (law enforcement) to withhold the requested information. The Commissioner’s decision is that the BBC is entitled to rely on section 31(1)(a) to withhold the remainder of the requested information. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028906/ic-267985-x5s2.pdf

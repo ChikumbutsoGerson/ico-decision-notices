@@ -1,0 +1,21 @@
+Organisation: Department for Culture, Media and Sport (DCMS)
+Date: 2023-12-20
+Sector: Central government
+Decision: FOI 1(1): Upheld, FOI 10(1): Upheld, FOI 16: Not upheld
+Abstract: The complainant has requested information concerning the terms of appointment of non-executive members of Channel 4 Television Corporation and their oversight of their performance by Ofcom.
+
+
+
+
+The Department for Culture, Media &amp; Sport (DCMS) initially confirmed that they held some information within scope of the request and provided this to the complainant.  However, they adopted an overly narrow interpretation to the request which excluded relevant emails.  This error was not recognised at internal review but was rectified following further correspondence from the complainant, when DCMS disclosed to the complainant some further information (emails) which were within scope of the request. Some information contained in the emails was withheld (redacted) under sections 40(2)(third party personal data) and 42(1)(legal professional privilege) of FOIA.
+
+
+
+
+The Commissioner has found that DCMS breached sections 1(1) and 10(1) of FOIA in their handling of the complainant’s request.  The Commissioner is satisfied, on the balance of probabilities, that DCMS do not hold any further relevant information within scope of the request.
+
+
+
+
+The complainant did not dispute the exemptions applied by DCMS to the information held. No steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027906/ic-228380-p7x0.pdf

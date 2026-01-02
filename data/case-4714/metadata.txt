@@ -1,0 +1,6 @@
+Organisation: Durham County Council
+Date: 2023-08-30
+Sector: Local government
+Decision: FOI 10(1): Upheld, FOI 31(1)(a): Not upheld
+Abstract: The complainant requested information about empty residential properties in County Durham. Durham County Council (the “council”) refused the request, citing the exemption for law enforcement and the prevention or detection of crime (section 31(1)(a)).The Commissioner’s decision is that the council appropriately applied the exemption in section 31(1)(a) to withhold the information but that it failed to respond in time and breached section 10(1). The Commissioner does not require the council to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4026315/ic-246723-j1h8.pdf

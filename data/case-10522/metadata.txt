@@ -1,0 +1,11 @@
+Organisation: National Grid PLC
+Date: 2020-07-15
+Sector: Other
+Decision: EIR 12(4)(d): Upheld, EIR 12(5)(e): Upheld, EIR 5(1): Upheld, EIR 5(2): Upheld, EIR 9(1): Not upheld
+Abstract: The complainant has requested information from the National Grid PLC (“NG”) regarding four wind farms, the key stages of establishing connection and other related information. NG refused to provide this information, initially refusing it under Regulation 12(5)(f) but later changed its reliance on this regulation and cited Regulations 12(4)(d) and 12(5)(e) instead. The Commissioner’s decision is that Regulation 12(4)(d) is not engaged regarding Kype Muir, but it is engaged in relation to Broken Cross where the public interest favours maintaining the exception. She does not agree that Regulation 12(5)(e) is engaged with regard to the information requested relating to Beinneun, Kilgallioch and Kype Muir. However, she accepts that the exception is engaged regarding Broken Cross and that the public interest favours maintaining the exception. The Commissioner has also decided that NG has breached Regulations 5(1) and 5(2) of the EIR by not providing information it held within the time for compliance. The level of advice and assistance provided by NG did comply with the requirements of regulation 9(1) of the EIR. The Commissioner requires the public authority to take the following steps to ensure compliance with the legislation.
+
+
+
+
+Disclose the requested information held that falls within the scope of the request as it relates to Beinneun, Kilgallioch and Kype Muir.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2618027/fer0902445.pdf

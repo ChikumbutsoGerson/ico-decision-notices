@@ -1,0 +1,6 @@
+Organisation: General Medical Council
+Date: 2022-02-22
+Sector: Health
+Decision: FOI 40(2): Not upheld, FOI 40(5): Not upheld
+Abstract: The complainant has requested access to all complaints made to the General Medical Council (‘GMC’) about a named doctor. As the named doctor had conditions placed on his registration by an Interim Orders Tribunal, GMC confirmed that details about the current investigation into the named doctor was subject to the personal data exemption at section 40(2) FOIA. As regards any other complaints into the named doctor, GMC would neither confirm nor deny whether the requested information is held under section 40(5) FOIA. The Commissioner’s decision is that GMC correctly withheld all the requested information under section 40(2) FOIA and section 40(5) FOIA. The Commissioner requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019692/ic-123448-d1r5.pdf

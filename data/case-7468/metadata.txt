@@ -1,0 +1,6 @@
+Organisation: HM Land Registry
+Date: 2022-09-27
+Sector: Central government
+Decision: FOI 31(1)(a): Not upheld
+Abstract: The complainant submitted a request for information about whether anyone else was monitoring their property via the Property Alert service. His Majesty’s Land Registry (“HMLR”) refused to disclose the information as the Property Alert service was initiated to prevent fraud. They cited exemption under section 31(1)(a) of FOIA as disclosure of the information would be likely to effect the detection of crime.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4021861/ic-156083-bj8.pdf

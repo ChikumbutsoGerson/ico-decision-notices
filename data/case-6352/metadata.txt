@@ -1,0 +1,6 @@
+Organisation: Ofgem
+Date: 2023-01-17
+Sector: Other
+Decision: FOI 44: Not upheld
+Abstract: The complainant has requested papers which support evidence provided in a specified ongoing case [part 1] and certain procedures in relation to legal matters [part 2]. Ofgem refused to disclose the information requested at part 1 under section 44(1)(a), section 41 and section 40(2) FOIA. It provided information in response to part 2 of the request. The Commissioner’s decision is that Ofgem has correctly applied section 44(1)(a) FOIA to the withheld information. The Commissioner requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023619/ic-201236-m3j9.pdf

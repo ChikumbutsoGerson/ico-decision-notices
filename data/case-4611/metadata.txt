@@ -1,0 +1,6 @@
+Organisation: General Medical Council
+Date: 2023-09-15
+Sector: Health
+Decision: FOI 1: Not upheld, FOI 10: Not upheld, FOI 40: Not upheld
+Abstract: The complainant has requested information from the General Medical Council (GMC) about a named doctor. The GMC stated some information was not held and for the information that was held it considered it was exempt under section 40(2) of FOIA. The Commissioner’s decision is that the GMC has correctly withheld the information it identified as held under section 40(2) of FOIA. The GMC, on balance, holds no further information and has complied with its obligations under sections 1 and 10 of FOIA. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4026841/ic-237491-z6f2.pdf

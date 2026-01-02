@@ -1,0 +1,6 @@
+Organisation: Department for Transport
+Date: 2024-04-10
+Sector: Central government
+Decision: EIR 12(4)(d): Upheld, EIR 12(4)(e): Not upheld, EIR 14(3): Upheld
+Abstract: The complainant has requested information about analysis on train capacity estimates and train service specifications that informed a chart in the ‘Network North’ paper. The Department for Transport (‘the DfT’) refused to provide the requested information, citing regulations 12(4)(d) (material still in the course of completion) and 12(4)(e) (internal communications), of the EIR. The Commissioner’s decision is that the DfT is entitled to rely on regulation 12(4)(e) to withhold the requested information. However, the DfT breached regulation 14(3) as it incorrectly issued its refusal under FOIA and not the EIR. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4029178/ic-274421-m9b4.pdf

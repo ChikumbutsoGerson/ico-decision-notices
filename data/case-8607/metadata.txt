@@ -1,0 +1,6 @@
+Organisation: Ministry of Justice
+Date: 2022-01-25
+Sector: Central government
+Decision: FOI 32: Not upheld
+Abstract: The complainant requested information about the numbers of CCTV related court cases for specified organisations. The Ministry of Justice (the ‘MOJ’) ultimately refused to provide the requested information, citing section 32(1)(c) – a limb of the court records exemption, and section 12(1) – the cost of compliance. The Commissioner’s decision is that the MOJ was entitled to rely on section 32(1)(c) to withhold the requested information. As he has found section 32(1)(c) to be engaged, the Commissioner does not deem it necessary to consider the MOJ’s reliance on section 12(1) of FOIA. The Commissioner does not requires any steps as a result of this notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019548/ic-100213-b1y0.pdf

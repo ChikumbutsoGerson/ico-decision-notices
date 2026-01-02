@@ -1,0 +1,6 @@
+Organisation: Business Services Organisation
+Date: 2023-07-18
+Sector: Other
+Decision: FOI 12(1): Not upheld, FOI 16: Not upheld
+Abstract: The complainant submitted a request to the Business Services Organisation (BSO) for information relating to the general legality of personal data sharing as part of the Northern Ireland Electronic Care Record.The Commissioner’s decision is that BSO was entitled to rely on section 12(1) of FOIA to refuse the request and that it also met its obligations under section 16(1) of FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025971/ic-232490-w2b3.pdf

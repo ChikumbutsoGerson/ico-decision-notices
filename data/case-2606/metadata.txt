@@ -1,0 +1,6 @@
+Organisation: Financial Conduct Authority
+Date: 2024-08-05
+Sector: Other
+Decision: FOI 31(1)(a): Not upheld, FOI 31(1)(g): Not upheld, FOI 40(2): Not upheld
+Abstract: The complainant has requested from the Financial Conduct Authority (the FCA) the protocol for supervisors when investigating protected disclosures about the firms they supervise. The FCA disclosed some of this information but withheld parts of it under section 31 of FOIA – law enforcement and section 40(2) of FOIA – personal information. The Commissioner’s decision is that the information was correctly withheld by the FCA under sections 31(1) and 40(2) of FOIA. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4030643/ic-290908-c7v3.pdf

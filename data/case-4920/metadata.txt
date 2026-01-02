@@ -1,0 +1,6 @@
+Organisation: University of Essex
+Date: 2023-07-20
+Sector: Education
+Decision: FOI 40: Not upheld, FOI 42: Not upheld
+Abstract: The complainant requested information about a decision the University of Essex had made. The University of Essex (‘the University’) disclosed some information and withheld the remainder under sections 40(2), 41(1) and 42(1) of FOIA. These exemptions concern personal data, information provided in confidence and legal professional privilege respectively. The Commissioner’s decision is that the University is entitled to withhold information the complainant has requested under section 40(2) and 42(1) of FOIA. It’s not necessary for the University to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025977/ic-236430-z1y8.pdf

@@ -1,0 +1,6 @@
+Organisation: Education Authority
+Date: 2023-12-01
+Sector: Central government
+Decision: FOI 36: Partly upheld, FOI 40: Partly upheld
+Abstract: The applicant requested information about Assistant Directors’ remuneration. The Education Authority (EA) disclosed some information and relied on section 36 and 40 to withhold the remaining information. These exemptions concern prejudice to the effective conduct of public affairs and personal data respectively. The Commissioner’s decision is that the EA correctly applied section 36(2)(b)(i), section 36(2)(b)(ii) and section 36(2)(c) to the majority of the information to which it applied those exemptions. He also finds that the majority of the information to which the EA applied section 40(1) and 40(2) is exempt under those exemptions. However, the Commissioner finds that the EA was incorrect to rely on section 36(2) and section 40 to withhold the Assistant Director Remuneration Business Case. The Commissioner requires the EA to take the following step to ensure compliance with the legislation: Disclose the Assistant Director Remuneration Business Case that falls within scope of part 4 of the request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027615/ic-255910-m4w0.pdf

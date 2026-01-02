@@ -1,0 +1,6 @@
+Organisation: Financial Conduct Authority
+Date: 2024-03-04
+Sector: Other
+Decision: FOI 31(1)(g): Not upheld
+Abstract: The complainant has requested information relating to Whistleblowing complaints. The Financial Conduct (“the public authority”) disclosed some information but withheld the rest, citing section 31 (law enforcement). The Commissioner’s decision is that the public authority was correct to withhold the information it did under section 31(1)(g). The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028883/ic-272270-h9n1.pdf

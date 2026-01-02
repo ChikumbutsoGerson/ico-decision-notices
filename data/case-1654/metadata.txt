@@ -1,0 +1,6 @@
+Organisation: Wiltshire Council
+Date: 2025-01-24
+Sector: Local government
+Decision: EIR 5(3): Not upheld
+Abstract: The Commissioner’s decision is that the information that the applicant has requested about a specific planning application is their own personal data. Wiltshire Council is therefore correct not to make this information available under the EIR, in line with regulation 5(3). It’s not necessary for Wiltshire Council to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4032465/ic-329964-z8w3.pdf

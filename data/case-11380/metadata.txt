@@ -1,0 +1,6 @@
+Organisation: Care Quality Commission
+Date: 2019-10-16
+Sector: Health
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested information associated with a named doctor.  The Care Quality Commission (CQC) has withheld the requested information under section 40(2) of the FOIA (third person personal data) and section 41(1) (information provided in confidence). The Commissioner’s decision is as follows: CQC is entitled to rely on section 40(2) of the FOIA to withhold the requested information.  It is the personal data of a third person and disclosure would contravene a data protection principle. The Commissioner does not require CQC to take any remedial steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2616104/fs50837774.pdf

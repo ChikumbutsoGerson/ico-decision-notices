@@ -1,0 +1,6 @@
+Organisation: Department for Work and Pensions
+Date: 2024-12-11
+Sector: Central government
+Decision: FOI 1: Not upheld, FOI 10: Upheld, FOI 31: Not upheld
+Abstract: The complainant has requested internal guidance for use by teams working on managed migration. The Department for Work and Pensions (DWP) provided the complainant with 19 pieces of guidance and redacted a small amount of this information under section 31(1)(a), prevention or detection of crime. The Commissioner’s decision is that DWP has located all information falling within the scope of the request and is entitled to rely on section 31(1)(a) to withhold the redacted information. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4032138/ic-319960-v9c9.pdf

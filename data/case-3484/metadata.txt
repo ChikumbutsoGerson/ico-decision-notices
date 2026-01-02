@@ -1,0 +1,6 @@
+Organisation: West Midlands Police
+Date: 2024-03-14
+Sector: Police and criminal justice
+Decision: FOI 17: Upheld, FOI 30: Not upheld
+Abstract: The complainant has requested information about non-crime hate incidents from West Midlands Police (‘WMP’). WMP disclosed summary information, but refused to disclose logs of individual incidents, citing sections 30(1) (Investigations and proceedings), 31(1) (Law enforcement), 38(1) (Health and safety) and 40(2) (Personal information) of FOIA. The Commissioner’s decision is that section 30(1)(a) was applied correctly to withhold the incident logs. However, it breached section 17(3) of FOIA by failing to cite valid exemptions in its initial response to the request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028967/ic-282573-x3v2_.pdf

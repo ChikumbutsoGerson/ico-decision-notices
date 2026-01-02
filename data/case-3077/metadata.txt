@@ -1,0 +1,6 @@
+Organisation: London Borough of Islington
+Date: 2024-05-21
+Sector: Local government
+Decision: EIR 13: Not upheld
+Abstract: The complainant made a request for the Islington (Prescribed Routes) (No. 5) Traffic Order 2023. The London Borough of Islington (the Council) provided a copy of the order with the signature redacted. It relied on section 40(2) of FOIA to withhold the signature. The Commissioner’s decision is that the Council should have dealt with the request under the EIR. However, having done so, it would have been entitled to rely on Regulation 13 of the EIR to withhold the information. The public authority breached regulation 14 of the EIR as it failed to deal with the request under the EIR. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4029745/ic-275502-n3p7.pdf

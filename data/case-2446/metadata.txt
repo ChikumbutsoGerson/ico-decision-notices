@@ -1,0 +1,6 @@
+Organisation: University of York
+Date: 2024-09-02
+Sector: Education
+Decision: FOI 17: Upheld, FOI 40(1): Not upheld, FOI 40(2): Not upheld
+Abstract: The Commissioner’s decision is that the University of York (‘the University’) correctly applied section 40(2) of FOIA to the majority of the requested information associated with a previous FOIA complaint that it’s withholding. The University misapplied section 40(2) to a little of the information but this information is exempt under section 40(1). The information is other people’s and the complainant’s personal data and disclosing it wouldn’t be lawful. The University’s refusal notice didn’t comply with section 17(1) of FOIA as it incorrectly cited section 40(2) in respect of the complainant’s own personal data. It’s not necessary for the University to take any corrective steps. Information Tribunal FT/EA/2024/0352 appeal Part Allowed. 
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4030988/ic-315095-g9d1.pdf

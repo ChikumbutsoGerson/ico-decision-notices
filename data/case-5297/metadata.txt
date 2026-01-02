@@ -1,0 +1,6 @@
+Organisation: Chief Constable of Hampshire Constabulary
+Date: 2023-05-23
+Sector: Police and criminal justice
+Decision: FOI 10(1): Upheld, FOI 12(1): Not upheld, FOI 16: Not upheld
+Abstract: The complainant has requested information from Hampshire Constabulary (“the public authority”) regarding Digital Processing Notices. The public authority refused to provide the information, citing section 12(1) of FOIA. The Commissioner’s decision is that the public authority was entitled to rely on section 12(1) when refusing this request. The Commissioner is also satisfied that the public authority has complied with its duty under section 16 of FOIA. However, the public authority failed to respond to the request within 20 working days and as such, it has breached section 10(1) of FOIA. The Commissioner does not require the public authority to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025366/ic-228009-p3z9.pdf

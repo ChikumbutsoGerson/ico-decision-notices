@@ -1,0 +1,6 @@
+Organisation: Care Quality Commission
+Date: 2024-10-17
+Sector: Health
+Decision: FOI 31: Not upheld, FOI 41: Upheld
+Abstract: The complainant has requested information about care providers whose licence to sponsor visas had been revoked. The above public authority relied on sections 41 (breach of confidence) and 31 (law enforcement) to withhold the information. The Commissioner’s decision is that section 41 of FOIA is not engaged. Section 31 is engaged and the balance of the public interest favours maintaining this exemption. The Commissioner does not require further steps.Keywords: flow of information
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4031522/ic-311116-w7m2.pdf

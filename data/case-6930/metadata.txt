@@ -1,0 +1,6 @@
+Organisation: Cheshire West and Chester Council
+Date: 2022-11-14
+Sector: Local government
+Decision: EIR 11(4): Upheld, EIR 14(2)(1): Upheld, EIR 5(2): Upheld
+Abstract: The complainant, a law firm acting on behalf of a client, requested information held by Cheshire West and Cheshire Council (the council) about an abatement notice issued to a particular farm. Whilst the council initially refused the request in its entirety under regulation 12(3) of the EIR – third party personal data, and regulation 12(5)(b) of the EIR – course of justice, at the internal review stage it then released some of the information. The council has now gone on to provide the complainant with all of the information that they required. As the council failed to issue the refusal notice, and carry out an internal review, within the appropriate statutory time periods, the Commissioner has found a breach of regulation 14(2), and regulation 11(4), of the EIR, respectively. Furthermore, as the council has only recently identified (and released) some of the information held that is relevant to the request, the Commissioner has found a breach of regulation 5(2) of the EIR in respect of this information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022831/ic-146398-b6j8.pdf

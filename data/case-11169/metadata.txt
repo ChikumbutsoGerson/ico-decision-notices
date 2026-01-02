@@ -1,0 +1,6 @@
+Organisation: Thames Valley Police
+Date: 2019-12-09
+Sector: Police and criminal justice
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 31: Not upheld
+Abstract: The complainant requested the total numbers of police officers deployed to Royal Ascot, together with the associated costs, for four specified years. Thames Valley Police (‘TVP’) refused to provide the requested information citing subsections (a) and (b) of section 31(1), the exemption for law enforcement, and said it did not hold the cost related information. The complainant is concerned only with TVP’s refusal to provide the police numbers withheld under section 31 of FOIA. The Commissioner’s decision is that TVP was correct to cite sections 31(1)(a) and (b) of FOIA and to conclude that the balance of the public interest test favours maintaining the exemption. However, by failing to respond to the request and issue a refusal notice within the statutory timescale of 20 working days, the Commissioner finds that TVP has breached sections 10 (time for compliance) and 17 (refusal of a request) of FOIA. The Commissioner does not require TVP to take any steps as a result of this notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2616589/fs50869809.pdf

@@ -1,0 +1,9 @@
+Organisation: University of Warwick 
+Date: 2025-03-05
+Sector: Education
+Decision: FOI 1: Upheld, FOI 42: Not upheld
+Abstract: The complainant requested from the University of Warwick (the University) information regarding the University’s disciplinary actions and polices related to a specific incident involving student expression. The University subsequently provided the information requested, but confirmed it does not hold some of the information falling within scope  of question 2 of the request. The University cited section 42 (Legal professional privilege) of FOIA to information which it later identified during the Commissioner’s investigation.
+The Commissioner finds that the University does hold information within question 2 of the request which relates to Regulation 23 (Student Disciplinary Offences). However, all such information is exempt from disclosure under section 42 of FOIA, and the balance of the public interest favours maintaining the exemption. The University was therefore entitled to rely on section 42 of FOIA to withhold information relating to Regulation 23.
+The Commissioner does not require the University to take any steps as a result of this decision. First-tier tribunal (General Regulatory chamber) information rights appeal FT/EA/2025/0142 under appeal.  
+
+PDF URL: https://ico.org.uk/media2/pw5nanoc/ic-334417-k7n6.pdf

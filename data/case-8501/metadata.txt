@@ -1,0 +1,6 @@
+Organisation: North Lincolnshire Council
+Date: 2022-02-24
+Sector: Local government
+Decision: EIR 11(4): Upheld, EIR 12(5)(e): Not upheld, EIR 5(2): Upheld
+Abstract: The complainant requested information from North Lincolnshire Council (“the Council”). The information had been provided to the Council by a company director in support of his application for a Certificate of Lawful Existing Use or Development. The Council provided some information to the complainant, but withheld various bills, invoices and insurance documents under regulation 12(5)(e) of the EIR (confidentiality of commercial or industrial information), and/or under regulations 12(3) and 13(1) of the EIR (third party personal data). The Commissioner’s decision is that the exception at regulation 12(5)(e) is engaged, and that the balance of the public interests favours the exception being maintained. Because the Council failed to respond to the request within 20 working days, it breached regulation 5(2) of the EIR. In addition, by failing to carry out a reconsideration within 40 working days, it also breached regulation 11(4). The Commissioner does not require the Council to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019701/ic-84696-f1d9.pdf

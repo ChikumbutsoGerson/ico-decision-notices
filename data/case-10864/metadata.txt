@@ -1,0 +1,7 @@
+Organisation: Equality and Human Rights Commission
+Date: 2020-03-03
+Sector: Other
+Decision: FOI 17: Upheld, FOI 40(2): Not upheld
+Abstract: The complainant requested details of the salaries of staff in a particular office. The Equality and Human Rights Commission refused both requests because it considered the information to be personal data. The Commissioner’s decision is that the information in question is personal data and its disclosure would be unlawful. EHRC was therefore correct to rely on section 40(2) of the FOIA to withhold the information. However, in the case of the second request, it failed to issue its refusal notice within 20 working days and thus breached section 17 of the FOIA. The Commissioner does not require any further steps.  First-tier Tribunal (General Regulatory Chamber) Information Rights appeal EA/2020/0137 appeal dismissed.
+
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2617418/fs50890713.pdf

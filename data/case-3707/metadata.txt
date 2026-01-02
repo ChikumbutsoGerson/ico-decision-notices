@@ -1,0 +1,6 @@
+Organisation: Companies House
+Date: 2024-02-09
+Sector: Central government
+Decision: FOI 1: Not upheld
+Abstract: The complainant requested information about lawful basis for personal data sharing between Companies House (“CH”) and HMRC in relation to beneficial owners of UK property. CH responded by stating that it does not hold information that the complainant asked for. The Commissioner’s decision is that, on the balance of probabilities, CH does not hold the information falling within the scope of the request, and has therefore complied with section 1(1)(a) of FOIA. The Commissioner does not require CH to take further steps in relation to this case.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028419/ic-254130-m8t2.pdf

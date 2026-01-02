@@ -1,0 +1,6 @@
+Organisation: Information Commissioner's Office
+Date: 2021-03-29
+Sector: Other
+Decision: FOI 31: Not upheld
+Abstract: The complainant has requested communications from the ICO about its investigation into the Driver and Vehicle Licensing Agency’s release of keeper data.  The ICO has withheld the information under section 31(1)(g) of the FOIA (law enforcement) and considers the public interest favours maintaining this exemption. The Commissioner’s decision is as follows:  At the time of the request for it, the information was exempt information under section 31(1)(g) of the FOIA and the public interest favoured maintaining that exemption. The Commissioner does not require the ICO to take any remedial steps. Information Tribunal appeal EA/2021/0086 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619597/ic-45065-d8h5.pdf

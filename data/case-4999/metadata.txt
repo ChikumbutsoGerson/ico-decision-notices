@@ -1,0 +1,6 @@
+Organisation: HM Treasury
+Date: 2023-07-06
+Sector: Central government
+Decision: FOI 14: Not upheld
+Abstract: The complainant has requested emails within a specific time frame using specific search terms related to the Loan Charge Review. HM Treasury (“HMT”) initially argued that the information was exempt under section 35 (formulation/development of government policy) and on two occasions argued it needed further time to consider the balance of public interest in relying upon that exemption. However, when it finally issued a refusal notice it argued that it was relying on section 14(1) (vexatious request). It upheld this position after internal review. The Commissioner’s decision is that HMT is entitled to rely on section 14(1) as its basis for refusing to comply with this request. The Commissioner does not require further steps. First-tier tribunal (General Regulatory chamber) information rights appeal EA/2023/0358 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025852/ic-181375-c8n7.pdf

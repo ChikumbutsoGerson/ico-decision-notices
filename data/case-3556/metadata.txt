@@ -1,0 +1,6 @@
+Organisation: MHRA
+Date: 2024-03-05
+Sector: Health
+Decision: FOI 14(1): Not upheld
+Abstract: The complainant has requested information about vaccines. The MHRA (“the public authority”) refused to comply with the request, citing section 14(1) (vexatious requests). The Commissioner’s decision is that to comply with the request would incur a grossly oppressive burden on the public authority and it’s entitled to rely on section 14(1) in order to refuse it. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028897/ic-275049-l9r6.pdf

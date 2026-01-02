@@ -1,0 +1,6 @@
+Organisation: Royal Borough of Windsor & Maidenhead
+Date: 2025-05-07
+Sector: Local government
+Decision: EIR 13: Not upheld, EIR 14: Upheld
+Abstract: The complainant has requested information relating to successful dropped kerb applications from the Royal Borough of Windsor & Maidenhead (“the council”). The council applied Regulation 13 of the EIR (third party personal data) to withhold the locations/addresses from the information it disclosed. The Commissioner’s decision is that the public authority was correct to rely upon Regulation 13 of the EIR to withhold the information. He has, however, decided that the council initially considered the information under the wrong legislation, and therefore that its initial response did not comply with the requirements of Regulation 14. The Commissioner does not require the council to take any steps.
+PDF URL: https://ico.org.uk/media2/0imj20lf/ic-344070-q4x8.pdf

@@ -1,0 +1,6 @@
+Organisation: Lavington School
+Date: 2023-03-01
+Sector: Education
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 36(2)(b)(ii): Not upheld, FOI 43(2): Partly upheld
+Abstract: The complainant has requested information relating to the School’s change in IT provider. The School provided some information in response to the request but withheld the rest, citing section 43(2) (commercial interests) and section 36(2)(b)(ii) (prejudice to the effective conduct of public affairs) of FOIA. The Commissioner’s decision is that: the majority of the withheld information engages either section 43(2) or section 36(2)(b)(ii) and the public interest lies in maintaining the exemption; the name of ‘provider C’ does not engage section 43(2); in failing to disclose all non-exempt information within twenty working days of receipt of the request, the School has breached section 10 (timescale for compliance) of FOIA. The Commissioner requires the School to take the following steps: disclose the name of provider C.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024495/ic-183179-d1l6.pdf

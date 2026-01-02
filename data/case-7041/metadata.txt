@@ -1,0 +1,6 @@
+Organisation: Ministry of Defence
+Date: 2022-11-07
+Sector: Central government
+Decision: FOI 27: Not upheld
+Abstract: The complainant submitted a request to the Ministry of Defence (MOD) seeking a copy of the United Kingdom overview section from the NATO Defence Planning Capability Review 2019/2020. The MOD withheld the information on the basis of the exemptions contained at sections 23(1) (security bodies), 24(1) (national security), 26(1)(b) (defence), 27(1)(b) and 27(2) (international relations) of FOIA. The Commissioner’s decision is that the information is exempt from disclosure on the basis of section 27(1)(b) and that in all the circumstances of the case the public interest favours maintaining the exemption.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022718/ic-127873-s6y7.pdf

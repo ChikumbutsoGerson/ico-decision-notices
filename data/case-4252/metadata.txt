@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2023-11-20
+Sector: Health
+Decision: FOI 1: Not upheld, FOI 10: Upheld, FOI 17: Upheld, FOI 40: Not upheld
+Abstract: In three requests, the complainant requested information about briefing given to the Chief Medical Officer following a meeting associated with the COVID-19 pandemic. NHS England (NHSE) initially advised it didn’t hold information within scope of requests 2 and 3 and disclosed information relevant to request 1 with personal data redacted under section 40(2) of FOIA. NHSE subsequently identified information that fell within scope of requests 2 and 3 and disclosed this, having again redacted some personal data. The Commissioner’s decision is as follows: NHSE holds no further information within scope of the requests and has complied with section 1(1) of FOIA. NHSE is entitled to withhold the redacted information in two disclosed email exchanges under section 40(2) as it’s other people’s personal data and disclosing it wouldn’t be lawful. NHSE breached section 10(1) and 17(1) of FOIA as it didn’t comply with section 1(1) or provide a section 40 refusal notice within the statutory timeframe. It’s not necessary for NHS England to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027513/ic-250852-w4r1.pdf

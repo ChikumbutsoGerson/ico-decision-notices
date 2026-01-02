@@ -1,0 +1,6 @@
+Organisation: Information Commissioner
+Date: 2023-07-24
+Sector: Other
+Decision: FOI 44: Not upheld
+Abstract: The complainant has requested an unredacted copy of a reprimand issued to the Ministry of Justice. The Information Commissioner’s Office (ICO) relied on section 44 of FOIA to withhold the requested information, which concerns statutory prohibition on disclosure. The Commissioner’s decision is that the ICO is entitled to rely on section 44(1) of FOIA to withhold the information. It’s not necessary for the ICO to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4026026/ic-238312-f8s1.pdf

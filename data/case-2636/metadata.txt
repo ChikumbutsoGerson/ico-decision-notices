@@ -1,0 +1,6 @@
+Organisation: Department for Education
+Date: 2024-07-31
+Sector: Central government
+Decision: FOI 36(2)(c): Upheld, FOI 40(2): Not upheld
+Abstract: The Commissioner’s decision is that the Department for Education (DfE) incorrectly applied section 36(2)(c) of FOIA (prejudice to the conduct of public affairs) to the withheld local authority level information about appeals to the Secretary of State about Education and Health Care plans. However, the information is exempt under section 40(2) of FOIA as it can be categorised as personal data and disclosing this information would be unlawful.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4030588/ic-295458-d6k2.pdf

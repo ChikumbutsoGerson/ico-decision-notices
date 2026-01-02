@@ -1,0 +1,6 @@
+Organisation: Buckinghamshire, Oxfordshire and Berkshire West Integrated Care Board
+Date: 2025-06-26
+Sector: Health
+Decision: FOI 40(2): Partly upheld
+Abstract: The complainant has requested information about patients transferring between GP practices in the Banbury area following a moratorium. NHS Buckinghamshire, Oxfordshire and Berkshire West Integrated Care Board (‘the ICB’) advised it didn’t hold some of the information. It disclosed the relevant information it does hold, withholding small numbers under section 40(2) of FOIA. This exemption concerns personal data. The Commissioner finds that the ICB wrongly applied section 40(2) to one number that’s fewer than 10 but correctly applied it to the remaining information it’s withholding. The Commissioner requires the ICB to take the following step to ensure compliance with the legislation: Disclose to the complainant the number for Hightown under ‘March’ and given as ‘Fewer than 10’.
+PDF URL: https://ico.org.uk/media2/2r1fqcqz/ic-357882-n6l5.pdf

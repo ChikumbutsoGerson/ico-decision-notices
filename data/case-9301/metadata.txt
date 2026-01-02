@@ -1,0 +1,11 @@
+Organisation: HM Revenue and Customs
+Date: 2021-08-03
+Sector: Central government
+Decision: FOI 31(1)(a): Not upheld
+Abstract: The complainant requested from HM Revenue and Customs (“HMRC”) information relating to the Coronavirus Job Retention Scheme (“CJRS”). HMRC refused to disclose some of the information and cited section 31(1)(a) (prejudice to the prevention or detection of crime) of the FOIA.
+
+
+
+
+The Commissioner’s decision is that HMRC correctly applied the exemption to the information relating to questions 2, 4 and 6 of the request. Therefore, the Commissioner does not require HMRC to take any steps as a result of this decision.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4017798/ic-64714-q4t0.pdf

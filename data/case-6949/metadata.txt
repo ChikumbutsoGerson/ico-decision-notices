@@ -1,0 +1,6 @@
+Organisation: Charity Commission
+Date: 2022-11-10
+Sector: Local government
+Decision: FOI 31: Not upheld
+Abstract: The complainant requested information relating to concerns which the Charity Commission for England and Wales (“the Charity Commission”) had received about how decisions were made within the Lythan Institute (“the charity”). The sole trustee for the charity is Fylde Borough Council (“the Council”). The Charity Commission refused to provide the information and relied on section 31(law enforcement) and section 40 (personal information) of FOIA as its basis for doing so.The Commissioner’s decision is that the Charity Commission has correctly applied section 31(1)(g) of FOIA and the public interest favours maintaining the exemption. He does not require the Charity Commission to take any further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022811/ic-172619-f6f1.pdf

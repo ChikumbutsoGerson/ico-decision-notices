@@ -1,0 +1,6 @@
+Organisation: Devon Partnership NHS Trust
+Date: 2024-10-14
+Sector: Health
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 31: Partly upheld
+Abstract: The complainant has requested a copy of a Data Protection Impact Assessment (‘DPIA’). Devon Partnership NHS Trust (“the public authority”) disclosed a redacted copy of the DPIA, with redactions made under section 31(1)(f). The Commissioner’s decision is that the majority of the withheld information engages section 31(1)(f) and the public interest lies in maintaining the exemption. However, there’s information that’s been withheld that doesn’t engage the exemption and therefore must be disclosed. In failing to disclose all non-exempt information within the statutory timeframe, the public authority has breached section 10 (timescale for compliance) of FOIA. The public authority’s refusal also failed to comply with section 17 (refusal notice) of FOIA. The Commissioner requires the public authority to take the following steps to ensure compliance with the legislation: disclose the information identified in this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4031500/ic-313159-y4k0.pdf

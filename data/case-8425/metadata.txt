@@ -1,0 +1,6 @@
+Organisation: Financial Conduct Authority
+Date: 2022-03-11
+Sector: Other
+Decision: FOI 10: Upheld, FOI 31: Not upheld, FOI 43: Upheld, FOI 44: Not upheld
+Abstract: The complainant has requested findings from two reviews conducted by the Financial Conduct Authority (FCA) into the governance arrangements of host Authorised Corporate Directors of investment funds. The FCA provided some redacted documents but withheld information from these under section 43(2), 44 and 31(1)(g) of the FOIA. The Commissioner’s decision is that the information withheld under sections 31(1)(g) and 44(1)(a) has been correctly withheld from disclosure. With regard to section 43(2) the Commissioner finds the exemption has been correctly engaged but the balance of the public interest favours disclosure. The Commissioner also finds the FCA has breached section 10(1) of the FOIA by failing to provide a valid response within 20 working days. The Commissioner requires the public authority to disclose the information highlighted in the redacted documents as engaging section 43(2) of the FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019945/ic-105415-z1l2.pdf

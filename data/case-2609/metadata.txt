@@ -1,0 +1,6 @@
+Organisation: NHS Resolution
+Date: 2024-08-02
+Sector: Health
+Decision: FOI 42(1): Not upheld
+Abstract: The Commissioner’s decision is that NHS Resolution was entitled to withhold the requested information about pharmaceutical services under section 42(1) of FOIA as the information is protected by legal professional privilege. It’s not necessary for NHS Resolution to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4030612/ic-301848-f1k3.pdf

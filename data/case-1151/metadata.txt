@@ -1,0 +1,6 @@
+Organisation: Electoral Commission
+Date: 2025-04-30
+Sector: Central government
+Decision: FOI 1(1): Upheld, FOI 17: Upheld, FOI 42(1): Not upheld, FOI 10(3): Upheld
+Abstract: The complainant requested information about the registration of political parties. The Electoral Commission disclosed some information, and its final position is that the remaining information is exempt from disclosure under section 42(1) of FOIA, which concerns legal professional privilege. The Commissioner’s decision is that the Electoral Commission correctly applied section 42(1) of FOIA to certain information. On the balance of probabilities, the Commission holds no further information within scope of the request, but the timeliness of its response breached sections 1(1), 10(3) and 17. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/trnn5sar/ic-347004-c7z0.pdf

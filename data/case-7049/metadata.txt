@@ -1,0 +1,6 @@
+Organisation: Health and Safety Executive
+Date: 2022-11-07
+Sector: Other
+Decision: EIR 13(1): Not upheld, EIR 14(2): Upheld, EIR 5(2): Upheld
+Abstract: The complainant has requested the application to the Health and Safety Executive (HSE) for the emergency authorisation of the use of Syngenta’s Cruiser SB neonicotinoid seed treatment on sugar beet and any related correspondence. HSE was initially unable to provide some documents relating to part of the request but stated that it would do so when it could. It later provided information within the scope of the request in a redacted form. HSE cited regulations 12(5)(e), 12(5)(a) and 12(3)/13(1) of the EIR regarding the withheld information. After the Commissioner began his investigation, HSE withdrew its reliance on any exception apart from personal data. The Commissioner’s decision is that HSE was entitled to rely on regulation 13 to withhold personal data. However, HSE breached regulations 5(2) and 14(2) of the EIR by failing to handle the request within the statutory timeframe. The Commissioner does not require HSE to take any further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022705/ic-129445-m3p7.pdf

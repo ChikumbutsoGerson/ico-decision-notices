@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2023-03-07
+Sector: Health
+Decision: FOI 1: Upheld, FOI 10: Upheld, FOI 16: Upheld, FOI 17: Upheld, FOI 40(2): Not upheld, FOI 43(2): Not upheld
+Abstract: The complainant has requested copies of contracts for “additional COVID capacity” between NHS England and five private healthcare providers. The Commissioner’s decision is that NHS England has correctly applied section 40(2) and 43(2) of FOIA. However, the Commissioner has recorded procedural breaches of sections 1, 10, 16 and 17 of FOIA. The Commissioner does not require NHS England to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024567/ic-130063-q6m9.pdf

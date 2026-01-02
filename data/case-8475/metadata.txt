@@ -1,0 +1,6 @@
+Organisation: Ministry of Justice
+Date: 2022-03-01
+Sector: Central government
+Decision: FOI 35: Not upheld
+Abstract: The complainant requested information about Caribbean judges sitting on the Judicial Committee of the Privy Council. The Ministry of Justice (the ‘MOJ’) initially said it did not hold the requested information. During the course of the Commissioner’s investigation, the MOJ revised its position. It now said that the requested information was held but refused to provide it citing sections 35 of FOIA (formulation of government policy) and 40 (personal information). The complainant confirmed he was only concerned with the information withheld under section 35 so the Commissioner has not considered the MOJ’s reliance on section 40 any further. The Commissioner’s decision is that the MOJ has appropriately applied section 35(1)(a) of FOIA to the withheld information and that the balance of the public interest test favours maintaining the exemption. The Commissioner does not require the MOJ to take any steps as a result of this notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019743/ic-105999-s4m7.pdf

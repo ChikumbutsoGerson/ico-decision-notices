@@ -1,0 +1,6 @@
+Organisation: North Tawton Town Council
+Date: 2024-02-09
+Sector: Local government
+Decision: FOI 36(2): Upheld, FOI 40(1): Not upheld
+Abstract: The complainant requested an audio recording of a Council meeting from North Tawton Town Council (“the Council”). The Council refused to provide the requested information, citing section 36 of FOIA (prejudice to effective conduct of public affairs) as its basis for doing so. The Commissioner has determined that some of the information within the recording is the complainant’s own personal data and is therefore exempt from disclosure under section 40(1) of FOIA. The Commissioner’s decision is that the Council is not entitled to withhold the remainder of the information in the recording (that which is not the complainant’s own personal data) under section 36 of FOIA, as although the exemption is engaged, the public interest in disclosure outweighs that in maintaining the exemption. The Commissioner requires the Council to disclose the parts of the recording which are not the complainant’s personal data to ensure compliance with the legislation.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028426/ic-261142-v2r8.pdf

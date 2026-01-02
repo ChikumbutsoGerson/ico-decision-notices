@@ -1,0 +1,6 @@
+Organisation: Ministry of Defence
+Date: 2019-11-01
+Sector: Central government
+Decision: FOI 40: Not upheld
+Abstract: The complainant submitted a request to the Ministry of Defence seeking access to fax cover sheet sent to the Veterans Welfare Service regarding a claim for payment following the death in service of the complainant’s son. The MOD provided the complainant with a redacted version of the document in question but sought to withhold the redacted information on the basis of section 40(2) of FOIA. The Commissioner’s decision is that the redacted information is exempt from disclosure on the basis of section 40(2) of FOIA. Information Tribunal appeal EA/2019/0433 dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2616251/fs50834927.pdf

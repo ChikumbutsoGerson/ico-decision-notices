@@ -1,0 +1,6 @@
+Organisation: Ministry of Justice
+Date: 2023-01-16
+Sector: Central government
+Decision: FOI 40(5a): Not upheld
+Abstract: The complainant requested information relating to record keeping procedures (part A of the request) and correspondence between the Employment Tribunal and the Respondent’s Representative (part B of the request). The Ministry of Justice (MoJ) provided information within the scope of part A of the request but refused to confirm or deny whether it holds information in scope of part B, citing sections 40(5) (personal information) and 32(3) (court records) of FOIA. The Commissioner’s decision is that the MoJ was entitled, by virtue of section 40(5A) of FOIA, to neither confirm nor deny holding the requested information in scope of part B of the request. The Commissioner requires no steps to be taken as a result of this decision.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4023599/ic-200711-d0w7.pdf

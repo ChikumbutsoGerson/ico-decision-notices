@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service
+Date: 2022-08-30
+Sector: Other
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested statistics on the number of employees identifying as gay. The Financial Ombudsman Service provided some information, but withheld the remainder and relied upon section 40(2) of FOIA (third party personal data) in order to do so. The Commissioner’s decision is that the FOS has correctly relied upon section 40(2) of FOIA to withhold the information. The Commissioner does not require further steps. First-tier tribunal (General Regulatory chamber) information rights appeal EA/2022/0264 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4021551/ic-148319-b6y9.pdf

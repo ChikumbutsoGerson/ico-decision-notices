@@ -1,0 +1,6 @@
+Organisation: Metropolitan Police Service
+Date: 2022-11-09
+Sector: Police and criminal justice
+Decision: FOI 1: Not upheld, FOI 40: Not upheld
+Abstract: The complainant has requested costs in respect of a legal case, from the Metropolitan Police Service (the “MPS”). The MPS advised that most of the information was not held, as costs are not recorded at case level. However, it advised that the fees for two barristers were held but were exempt from disclosure by virtue of section 40(2) (Personal information) of FOIA. The Commissioner’s decision is that the MPS does not hold most of the information requested. Regarding the two fees, he finds that the MPS was correct to withhold the amounts under section 40 of FOIA. No steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022774/ic-185709-q0s3.pdf

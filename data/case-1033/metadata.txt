@@ -1,0 +1,6 @@
+Organisation: Betsi Cadwaladr University Health Board
+Date: 2025-05-23
+Sector: Health
+Decision: FOI 1(1)(b): Upheld, FOI 10(1): Upheld, FOI 40(2): Not upheld
+Abstract: The complainant has requested, from Betsi Cadwaladr University Health Board (BCUHB), a contract between BCUHB and Bangor University (BU), dating to 2012. BCUHB has disclosed some information, and withheld some information under section 40(2) of FOIA (‘personal information’). The Commissioner’s decision is that BCUHB is correct to rely on section 40(2) to withhold the redacted information; he also finds that BCUHB breached sections 1(1)(b) and 10(1) of FOIA (‘general right of access to information’ and ‘time for compliance’ respectively), because it disclosed information outside of the statutory timeframe. The Commissioner doesn’t require any steps.
+PDF URL: https://ico.org.uk/media2/wo2l3qkl/ic-368741-q6q7.pdf

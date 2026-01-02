@@ -1,0 +1,6 @@
+Organisation: Companies House
+Date: 2020-08-12
+Sector: Central government
+Decision: FOI 41: Not upheld
+Abstract: The complainant requested details of objections made to an application for a voluntary strike-off from the company register. Companies House withheld the requested information and relied on sections 40(2) and 41 of the FOIA to do so. The Commissioner’s decision is that Companies House has correctly applied section 41 to withhold the requested information. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2618155/ic-43040-t1v5.pdf

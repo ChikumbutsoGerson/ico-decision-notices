@@ -1,0 +1,6 @@
+Organisation: Charity Commission
+Date: 2023-02-08
+Sector: Local government
+Decision: FOI 1: Not upheld, FOI 31: Not upheld
+Abstract: The complainant made a three part request to the Charity Commission for minutes of meetings relating to a named charity. The Charity Commission stated that it did not hold any information falling within the scope of parts one and three of the request. It withheld the information requested in part two of the request, relying on the exemptions under sections 31(1) (law enforcement) and 40(2) (personal information) of FOIA. With regards to parts one and three of the request, the Commissioner’s decision is that, on the balance of probabilities, the Charity Commission does not hold the requested information. With regards to part two of the request, the Commissioner’s decision is that the Charity Commission was entitled to rely on section 31(1)(g) of FOIA to withhold the requested information. The Commissioner does not require the Charity Commission to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024139/ic-166571-p9f9.pdf

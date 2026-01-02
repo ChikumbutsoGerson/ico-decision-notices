@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service Limited
+Date: 2025-04-08
+Sector: Other
+Decision: FOI 40(1): Not upheld, FOI 40(2): Not upheld
+Abstract: The complainant has requested information from Financial Ombudsman Service Limited (“the FOS”) relating to a complaint made to the FOS. The FOS has disclosed a small amount of information within the scope of the request but withheld the remainder of the requested information citing section 40(1) (personal data of which the applicant is the data subject) and section 40(2) (personal data of which the applicant is not the data subject) of FOIA as its bases for doing so. The Commissioner’s decision is that the FOS is entitled to rely on section 40(1) and 40(2) to withhold the information withheld on these bases.  The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/czgcbxix/ic-338118-x5h3.pdf

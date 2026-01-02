@@ -1,0 +1,15 @@
+Organisation: HM Revenue and Customs (HMRC)
+Date: 2025-05-21
+Sector: Central government
+Decision: FOI 21: Upheld, FOI 27(1)(c): Not upheld
+Abstract: The complainant submitted a request to HM Revenue and Customs (HMRC) for information regarding the double taxation agreement with Australia.
+
+The Commissioner’s decision is that sections 27(1)(c) (international relations) of FOIA is engaged and that the public interest in maintaining the exemption outweighs the public interest in disclosure. However, he finds that HMRC was not entitled to apply section 21 (information accessible to the applicant by other means) of FOIA to question b of the request.
+
+The Commissioner requires HMRC to take the following steps to ensure compliance with the legislation:
+
+Disclose the requested information in relation to question b of the request.
+
+HMRC must take these steps within 30 calendar days of the date of this decision notice. Failure to comply may result in the Commissioner making written certification of this fact to the High Court pursuant to section 54 of the Act and may be dealt with as a contempt of court.
+
+PDF URL: https://ico.org.uk/media2/jlgdgid4/ic-332129-f0p6.pdf

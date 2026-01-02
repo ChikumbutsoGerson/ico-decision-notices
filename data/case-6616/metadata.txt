@@ -1,0 +1,6 @@
+Organisation: Birmingham City Council
+Date: 2022-12-09
+Sector: Local government
+Decision: EIR 14(3): Upheld, EIR 6(1)(b): Not upheld
+Abstract: The complainant has requested information from Birmingham City Council (“the Council”), in relation to a specific building. The Council provided some information, but refused the remainder under section 21 of FOIA – information accessible by other means. The Council also explained that a third party may hold some further information. The Commissioner’s decision is that the Council should have responded under the EIR, as the requests relates to planning and building regulations. However, as the exemption applied is similar in nature to than under the EIR, the outcome would be the same. The Council should have relied upon regulation 6(1)(b) – information available elsewhere. The Commissioner does not require the public authority to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025309/ic-158189-j1r8.pdf

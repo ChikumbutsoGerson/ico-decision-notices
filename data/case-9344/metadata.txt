@@ -1,0 +1,6 @@
+Organisation: London Borough of Waltham Forest
+Date: 2021-07-26
+Sector: Local government
+Decision: FOI 43: Not upheld
+Abstract: The complainant submitted a request to the London Borough of Waltham Forest (the Council) seeking information about a trial of facial recognition software by a company called AnyVison. More specifically the request sought the agreement with AnyVison, the Data Protection Impact Assessment (DPIA) and the evaluation report for the trial. The Council explained that it had not conducted a DPIA for the trial and although it held information falling within the remaining parts of the request, it considered this information to be exempt from disclosure on the basis of sections 41(1) (information provided in confidence) and 43(2) (commercial interests). The Commissioner’s decision is that the withheld information is exempt from disclosure on the basis of section 43(2) of FOIA and that in all the circumstances of the case the public interest favours maintaining the exemption.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2620370/ic-49762-d6d1.pdf

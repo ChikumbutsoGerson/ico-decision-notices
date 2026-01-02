@@ -1,0 +1,6 @@
+Organisation: Ofcom
+Date: 2023-03-02
+Sector: Central government
+Decision: FOI 44: Not upheld
+Abstract: The Commissioner’s decision is that Ofcom correctly applied section 44(1) of FOIA to the request for correspondence about a complaint about the BBC as there is a prohibition on disclosure. It is not necessary for Ofcom to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024509/ic-201141-p2j0.pdf

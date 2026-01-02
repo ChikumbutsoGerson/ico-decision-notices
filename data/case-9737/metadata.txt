@@ -1,0 +1,6 @@
+Organisation: High Speed Two Limited
+Date: 2021-04-06
+Sector: Other
+Decision: EIR 12(5)(a): Not upheld
+Abstract: The complainant requested information from High Speed Two (HS2) Limited (“HS2”) about properties it had purchased since its inception. HS2 initially considered the request under the Freedom of Information Act 2000 (FOIA). It disclosed some randomised information, but said that it could not provide the information as requested (in the form of a spreadsheet with full address details and accompanying prices) since this would be exempt under section 31(1)(a) – law enforcement (Prevention of crime) and/or section 40(2) – personal information. After reconsidering the request under the EIR, HS2 continued to withhold the information, relying on the exceptions at regulation 12(5)(a) – adversely affect public safety, regulation 12(5)(b) – adversely affect the course of justice, and/or regulation 13 – personal data. The Commissioner’s decision is that the exception at regulation 12(5)(a) is engaged, and that the balance of the public interest favours maintaining the exception. The Commissioner does not require HS2 to take any steps. Information Tribunal appeal EA/2021/0098 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619629/ic-40100-p6c4.pdf

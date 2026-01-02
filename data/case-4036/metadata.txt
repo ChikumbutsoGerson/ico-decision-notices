@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2024-01-05
+Sector: Central government
+Decision: FOI 1: Upheld, FOI 10: Upheld, FOI 17: Upheld, FOI 35: Not upheld
+Abstract: The Commissioner’s decision is that the Home Office is entitled to withhold some of the requested information associated with a meeting between the Rt Hon Chris Philp MP and Facewatch Ltd under section 35(1)(a) of FOIA. This is because the information relates to the formulation of government policy. The Home Office breached sections 1(1), 10(1) and 17(1) of FOIA as it didn’t comply with section 1(1) or issue a refusal notice within the statutory timeframe. It’s not necessary for the Home Office to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028021/ic-247587-g5w2.pdf

@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2019-03-04
+Sector: Central government
+Decision: FOI 44: Not upheld
+Abstract: The complainant requested a list of Disguised Remuneration Schemes held by the public authority including a breakdown to show whether it considered any of the schemes legal or illegal. The public authority withheld the requested information on the basis of the exemption at section 44(1)(a) FOIA (Prohibitions on disclosure). The Commissioner has concluded that the public authority was entitled to rely on section 44(1)(a).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2614517/fs50800934.pdf

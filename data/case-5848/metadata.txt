@@ -1,0 +1,6 @@
+Organisation: Care Quality Commission
+Date: 2023-03-03
+Sector: Health
+Decision: FOI 40(2): Not upheld, FOI 41: Not upheld
+Abstract: The complainant requested from the Care Quality Commission (CQC), information relating to a doctor and the names of the organisations contained in his dossier regarding Non-therapeutic male circumcision (NTMC). The CQC withheld the requested information under section 40(2) (personal information), section 41 (information provided in confidence) and section 44 (prohibitions of disclosure) of FOIA. The Commissioner’s decision is the CQC was entitled to rely on section 40(2) and section 41 of FOIA to refuse to provide the information requested. Therefore, the Commissioner does not require the CQC to take any steps as a result of this decision.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024513/ic-208149-l2w0.pdf

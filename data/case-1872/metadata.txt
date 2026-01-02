@@ -1,0 +1,6 @@
+Organisation: Wiltshire Council
+Date: 2024-12-09
+Sector: Local government
+Decision: EIR 11(4): Upheld, EIR 12(4)(d): Not upheld, EIR 12(5)(b): Not upheld
+Abstract: The complainant requested information relating to a specific planning application. Wiltshire Council (the “Council”) disclosed some information and withheld other information under the exceptions for information in the course of completion (regulation 12(4)(d)), the course of justice (regulation 12(5)(b)) and third party personal information (regulation 13). The Commissioner’s decision is that the Council correctly withheld the information under regulation 12(4)(d) and regulation 12(5)(b) but that it failed to provide its internal review in time and breached regulation 11(4). The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4032099/ic-321328-f5j6.pdf

@@ -1,0 +1,6 @@
+Organisation: Information Commissioner's Office
+Date: 2019-07-01
+Sector: Other
+Decision: FOI 31: Not upheld
+Abstract: The complainant has requested information about companies that instigated marketing email messages. The ICO has withheld the information under section 31(1)(g) of the FOIA (law enforcement). The Commissioner’s decision is that the ICO can rely on section 31(1)(g) to withhold the requested information and that the public interest favours maintaining the exemption.  The Commissioner does not require the ICO to take any remedial steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2615333/fs50804116.pdf

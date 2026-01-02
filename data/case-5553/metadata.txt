@@ -1,0 +1,6 @@
+Organisation: Care Quality Commission
+Date: 2023-04-12
+Sector: Health
+Decision: FOI 31: Not upheld
+Abstract: The complainant requested copies of specific audit review reports. The Care Quality Commission (the CQC) withheld the information under sections 31 (law enforcement) and 40(2) (personal data) of the FOIA. In their internal review, the complainant refined their request to one specific audit report. The CQC maintained that the one report was exempt under sections 31 and 40(2). During the course of the Commissioner’s investigation, the CQC also relied on sections 36(2)(b)(i) and (ii) (prejudice to the effective conduct of public affairs) to withhold the information. The Commissioner’s decision is that the CQC correctly applied section 31 to the withheld information. The Commissioner does not require any steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024907/ic-211965-q1p2.pdf

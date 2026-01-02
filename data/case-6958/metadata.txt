@@ -1,0 +1,6 @@
+Organisation: UK Health Security Agency
+Date: 2022-11-10
+Sector: Central government
+Decision: FOI 1: Not upheld, FOI 16: Not upheld
+Abstract: The Commissioner’s decision is that under section 1(3) of FOIA the UK Health Security Agency (UKHSA) was not obliged to comply with the request because the complainant had not provided it with the further information about the request that UKHSA had asked for. UKHSA provided adequate advice and assistance to the complainant in line with section 16(1).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022801/ic-159929-c1v8.pdf

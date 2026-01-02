@@ -1,0 +1,9 @@
+Organisation: Executive Office Northern Ireland
+Date: 2025-01-14
+Sector: Central government
+Decision: FOI 28: Partly upheld, FOI 35(1)(a): Not upheld
+Abstract: The complainant has requested information related to the 'Rwanda' policy and Northern Ireland. The Executive Office Northern Ireland (“the public authority”) relied upon, amongst another, the exemptions at section 28(1) FOIA and s35(1)(a) to withhold the requested information.The Commissioner’s decision is that the section 28(1) exemption was engaged for the majority of the withheld information and that the public interest favoured maintaining the exemption. Where the minority of the withheld information did not engage section 28(1), it did engage section 35(1)(a), however the public interest did not favour maintaining the exemption.  
+
+After the decision notice was issued, the public authority informed the Commissioner that the information identified in the confidential annex (ordered to be released to the complainant) had been previously disclosed to him. That is, it was not information withheld from the complainant. The Commissioner accepts this assertion and acknowledges a misappreciation of those facts
+
+PDF URL: https://ico.org.uk/media2/dfwhc2ij/dn-ic-320697-j5t3-website.pdf

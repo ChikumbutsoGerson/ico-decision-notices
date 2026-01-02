@@ -1,0 +1,6 @@
+Organisation: National Archives
+Date: 2024-07-24
+Sector: Central government
+Decision: FOI 38(1)(a): Not upheld, FOI 40(2): Not upheld
+Abstract: The complainant has requested information from a file held by the National Archives (TNA). TNA disclosed the majority of the information and withheld the remainder under sections 38(1)(a) and 40(2) of FOIA, which concern endangerment to mental health and personal data, respectively. The Commissioner’s decision is that TNA has correctly withheld the information to which it’s applied the two exemptions and it’s not necessary for it to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4030460/ic-298633-w0d1.pdf

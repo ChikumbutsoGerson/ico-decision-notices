@@ -1,0 +1,6 @@
+Organisation: Royal Parks
+Date: 2023-04-13
+Sector: Other
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested information relating to properties managed by the Royal Parks (‘TRP’). TRP disclosed information in response to the request but withheld some under section 40(2) (personal information) of FOIA. The Commissioner’s decision is that the withheld information engages section 40(2) as to disclose it would breach data protection principles. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024949/ic-223419-r4v3.pdf

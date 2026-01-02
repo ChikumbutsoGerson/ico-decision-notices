@@ -1,0 +1,6 @@
+Organisation: Medicines and Healthcare Products Regulatory Agency
+Date: 2022-07-21
+Sector: Health
+Decision: FOI 1: Not upheld, FOI 10: Upheld
+Abstract: The complainant has requested information about instances of hearing loss following COVID-19 vaccination. Medicines and Healthcare products Regulatory Agency (MHRA) provided some relevant information and indicated it was withholding other information to protect people’s privacy and because it was exempt information under section 35 of FOIA (formulation of government policy, etc). The Commissioner’s decision is as follows: On the balance of probabilities, at the time of the request MHRA did not hold the specific report the complainant requested.  However, MHRA breached section 10(1) as it did not comply with section 1(1)(a) – ie confirm to the complainant that it did not hold the requested information - within the required timescale. The Commissioner does not require MHRA to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4021237/ic-119011-r0m2-decision-notice-for-website.pdf

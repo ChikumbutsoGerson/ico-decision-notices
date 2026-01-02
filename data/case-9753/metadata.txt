@@ -1,0 +1,6 @@
+Organisation: Cabinet Office
+Date: 2021-03-30
+Sector: Central government
+Decision: FOI 1: Not upheld, FOI 21: Upheld
+Abstract: The complainant submitted a request to the Cabinet Office seeking information about the Broadlands Archive dating from 1987 to 1989. The Cabinet Office located one document falling within the scope of the request but sought to withhold this on the basis of section 21(1) (information reasonably accessible to the requester), albeit that it subsequently voluntarily provided the complainant with a copy of this. The complainant argued that the Cabinet Office was likely to hold more information falling within the scope of his request and disputed the Cabinet Office’s reliance on section 21(1) of FOIA. The Commissioner has concluded that on the balance of probabilities the Cabinet Office does not hold any further information falling within the scope of the request. She has also concluded that the Cabinet Office cannot rely on section 21(1) of FOIA however she has not ordered it provide the complainant with a copy of the information withheld on the basis of this exemption as it has already voluntarily provided him with a copy.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619608/ic-47493-j6j6.pdf

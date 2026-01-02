@@ -1,0 +1,6 @@
+Organisation: Department of Health (NI)
+Date: 2022-09-22
+Sector: Central government
+Decision: FOI 1: Not upheld, FOI 3: Not upheld
+Abstract: The complainant requested information from the Department of Health Northern Ireland (the ‘DoH’) about the algorithm used to determine the Reproduction or R Number for coronavirus (‘COVID-19’) in Northern Ireland. The DoH stated that it did not hold the requested information. The Commissioner’s decision is that, on the balance of probabilities, the DoH does not hold the requested information. The Commissioner is also satisfied that the requested information was not held on behalf of the DoH by the Northern Ireland COVID-19 Modelling Group (‘Modelling Group’) under section 3(2) of FOIA. However, the DoH failed to inform the complainant, within 20 working days, that it did not hold the requested information and therefore failed to comply with section 10(1) of FOIA. The Commissioner requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4021845/ic-135935-b5n5.pdf

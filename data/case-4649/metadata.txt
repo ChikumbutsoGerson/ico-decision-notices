@@ -1,0 +1,6 @@
+Organisation: Metropolitan Police Service
+Date: 2023-09-11
+Sector: Police and criminal justice
+Decision: FOI 40: Partly upheld
+Abstract: The complainant has requested information about Notices of Intended Prosecution (“NIPs”) from the Metropolitan Police Service (the “MPS”). The MPS disclosed some of the requested information, but withheld the remainder because it considered this to be the personal information of those concerned, therefore being exempt from disclosure under section 40 (Personal information) of FOIA. The Commissioner’s decision is that only some of the withheld data is personal information. The Commissioner requires the MPS to disclose the remaining requested information, unless it is sourced from a member of the public or the source is unknown. Information Tribunal FTT EA/2023/0430 appeal withdrawn.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4026451/ic-231356-f7p4.pdf

@@ -1,0 +1,6 @@
+Organisation: Ministry of Defence
+Date: 2020-03-06
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 14: Not upheld, FOI 17: Upheld
+Abstract: The complainant submitted a request to the Ministry of Defence (MOD) seeking a number of files concerning the nuclear programme. The MOD explained that it only held a number of the requested files, the remainder still being held at The National Archives pending their return to the MOD as part of a security review. Of the files that it did hold the MOD relied on section 14(1) of FOIA to refuse to disclose them because of the burden of complying with the request. The Commissioner has concluded that the MOD is entitled to refuse to comply with the request on the basis of section 14(1). However, she has also concluded that the MOD breached sections 10(1) and 17(5) of FOIA by failing to confirm what information it actually held within 20 working days of the request and by failing to provide a refusal notice citing section 14(1) within the same timescale.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2617413/fs50879093.pdf

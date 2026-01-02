@@ -1,0 +1,6 @@
+Organisation: Devon and Cornwall Police
+Date: 2024-05-09
+Sector: Police and criminal justice
+Decision: FOI 1: Not upheld, FOI 10: Upheld
+Abstract: The complainant has requested a copy of a Data Protection Impact Assessment (‘DPIA’) covering the use of artificial intelligence (‘AI’) technology to detect traffic offences. Devon and Cornwall Police (‘DCP’) said that it did not hold the requested information. The Commissioner’s decision is that, on the balance of probabilities, DCP does not hold the requested DPIA. However, by failing to respond to the request within the statutory time for compliance, DCP breached sections 1(1) and 10(1) of FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4029593/ic-280819-m7v8.pdf

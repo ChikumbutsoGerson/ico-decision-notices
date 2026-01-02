@@ -1,0 +1,6 @@
+Organisation: Kings College Hospital NHS Foundation Trust
+Date: 2023-03-16
+Sector: Health
+Decision: FOI 1: Not upheld, FOI 10: Upheld, FOI 17: Upheld, FOI 43: Not upheld
+Abstract: The complainant has requested information about a contract with the Good Governance Institute (GGI). The above public authority provided some information, but stated that no further information was held – with the exception of a proposal document that was exempt under section 43 of FOIA (commercial interests). The Commissioner’s decision is that the public authority has identified all the information it holds within the scope of the request. The proposal document engages section 43 of FOIA and the balance of the public interest favours maintaining the exemption. The public authority breached sections 10 and 17 of FOIA as it failed to disclose all the non-exempt information or issue an adequate refusal notice within 20 working days.The Commissioner does not require further steps to be taken.Keywords: procurement, Covid-19, third party consultation
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024743/ic-182610-g8q1.pdf

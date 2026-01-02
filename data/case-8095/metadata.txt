@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2022-05-30
+Sector: Other
+Decision: FOI 10: Upheld, FOI 17(3): Upheld, FOI 36: Upheld
+Abstract: The complainant has requested information regarding enforcement of licence fees. The British Broadcasting Corporation disclosed some information but relied on sections 31 (law enforcement) and 36 (prejudice to the effective conduct of public affairs) of FOIA to withhold the remainder. The Commissioner’s decision is that none of the limbs of section 36 are engaged and therefore the BBC is not entitled to rely on this exemption. The Commissioner also considers that the BBC failed to complete its public interest deliberations in respect of elements [D2], [E1] and [E2] within a reasonable timeframe and therefore breached sections 10(3) and 17(3) of FOIA. The Commissioner requires the BBC to take the following steps to ensure compliance with the legislation: disclose, to the complainant, the two reports it has withheld. The BBC may make appropriate redactions to remove personal data. Information Tribunal appeal EA/2022/0166 appeal withdrawn.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4022028/ic-121434-g0f7.pdf

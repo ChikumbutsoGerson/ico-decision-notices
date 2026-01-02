@@ -1,0 +1,6 @@
+Organisation: Department for Work and Pensions
+Date: 2023-03-13
+Sector: Central government
+Decision: FOI 31(1)(a): Not upheld
+Abstract: The complainant has requested the Data Protection Impact Assessments (DPIAs) conducted in relation to the Integrated Risk and Intelligence Service (IRIS) since 2019. The Department for Work and Pensions (DWP) disclosed redacted versions of the DPIAs citing section 31(1)(a) for the exempt information. The Commissioner’s decision is that DWP has correctly engaged section 31(1)(a) and balance of the public interest favours maintaining the exemption. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4024687/ic-160077-z7m0.pdf

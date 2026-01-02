@@ -1,0 +1,6 @@
+Organisation: Driver and Vehicle Licensing Agency
+Date: 2019-02-07
+Sector: Central government
+Decision: FOI 40(2): Not upheld
+Abstract: The complainant has requested the total number of individuals under the age of 17 that have been disqualified from driving in the past five years in West Yorkshire; broken down by year, age, length of disqualification, gender and area of residence. The DVLA disclosed disqualifications by year, age and length of disqualification and withheld information relating to gender and area of residence under section 40(2) of the FOIA (personal data). The Commissioner’s decision is that the DVLA is entitled to rely on section 40(2) of the FOIA for the non-disclosure of the remaining withheld information. The Commissioner does not require any steps to be taken as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2614311/fs50758402.pdf

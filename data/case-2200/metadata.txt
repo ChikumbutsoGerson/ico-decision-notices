@@ -1,0 +1,6 @@
+Organisation: Office of Gas and Electricity Markets (Ofgem)
+Date: 2024-10-16
+Sector: Other
+Decision: EIR 13: Not upheld, EIR 5(1): Not upheld, EIR 5(2): Upheld
+Abstract: The complainant has requested copies of all documentation and correspondence concerning evidence submitted by their client for an application to the Non-Domestic Renewable Heat Incentive (NDRHI) Scheme. The Office of Gas and Electricity Markets (‘Ofgem’) provided some of the requested information but applied redactions relying on regulation 13 of the EIR. The Commissioner’s decision is that Ofgem was entitled to rely on regulation 13 of the EIR to withhold some of the requested information. He also finds that, on the balance of probabilities, no further information is held within scope of the request. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4031497/ic-311188-h0v7.pdf

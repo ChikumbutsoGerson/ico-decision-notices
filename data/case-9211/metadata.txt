@@ -1,0 +1,6 @@
+Organisation: Public Health England
+Date: 2021-08-24
+Sector: Health
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 36: Partly upheld
+Abstract: The complainant has requested information about the decision to de-classify COVID-19 as a High Consequence Infectious Disease. Public Health England (“PHE”), provided some information but withheld the remainder, relying on section 36 of the FOIA (prejudice to the effective conduct of public affairs) to do so. The Commissioner’s decision is that PHE is not entitled to rely on section 36 in respect of two out of the three documents it has withheld. Where PHE is entitled to rely on section 36, the public interest favours maintaining the exemption. PHE also breached both section 10 and section 17 of the FOIA in responding to the request. The Commissioner requires PHE to take the following steps to ensure compliance with the legislation: disclose, to the complainant, the documents it has identified to the Commissioner as Annex B and C respectively.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4018404/ic-73557-b7f7.pdf

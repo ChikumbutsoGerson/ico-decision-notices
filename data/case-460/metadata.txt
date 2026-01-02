@@ -1,0 +1,6 @@
+Organisation: Ofcom
+Date: 2025-09-15
+Sector: Central government, Regulators
+Decision: FOI 44(2): Not upheld, FOI 44(1): Not upheld
+Abstract: The Commissioner’s decision is that Ofcom was entitled to withhold some information about online safety matters that the complainant has requested under section 44(1) of FOIA and was entitled to neither confirm nor deny it holds other information under 44(2). These exemptions concern prohibitions on disclosure. The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/eycdrh1n/ic-403651-j1l1.pdf

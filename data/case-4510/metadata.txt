@@ -1,0 +1,6 @@
+Organisation: Legal Ombudsman
+Date: 2023-10-03
+Sector: Other
+Decision: FOI 12: Not upheld, FOI 16: Not upheld
+Abstract: The Commissioner’s decision is that the Legal Ombudsman (LO) is entitled to refuse an aspect of the complainant’s request for information about service complaints under section 12(1) of FOIA. This is because it would exceed the appropriate cost limit to comply with it. There’s been no breach of section 16(1) of FOIA, which concerns advice and assistance. It’s not necessary for the LO to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4026990/ic-249448-b5k5.pdf

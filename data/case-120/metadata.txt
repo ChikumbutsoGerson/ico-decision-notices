@@ -1,0 +1,9 @@
+Organisation: NHS England
+Date: 2025-11-13
+Sector: Health
+Decision: FOI 40(2): Not upheld
+Abstract: The complainant submitted a request to NHS England (NHSE) for information regarding access to named Outlook inboxes.
+The Commissioner’s decision is that NHSE was correct to withhold the requested information under section 40(2) of FOIA.
+The Commissioner does not require further steps, as a result of the notice.
+
+PDF URL: https://ico.org.uk/media2/pvsjpyw5/ic-386948-s0n2.pdf

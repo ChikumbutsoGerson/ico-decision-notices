@@ -1,0 +1,6 @@
+Organisation: Lambeth London Borough Council
+Date: 2021-12-06
+Sector: Local government
+Decision: FOI 40(2): Not upheld
+Abstract: The complainant has requested information from the London Borough of Lambeth (the Council) in relation to council tax payments for a particular property during a specified period of time. The Council withheld the information requested citing section 40(2) (personal information) of FOIA as the basis for this refusal. The Commissioner’s decision is that the information requested at part one of the request falls within the definition of personal data. The Council was therefore entitled to withhold this information under section 40(2). The Commissioner does not require the Council to take any steps as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019231/ic-75469-t7c0.pdf

@@ -1,0 +1,6 @@
+Organisation: UK Health Security Agency
+Date: 2024-06-17
+Sector: Central government
+Decision: FOI 38: Not upheld
+Abstract: The complainant has requested information about deceased people who had been removed from the NHS Immunisation Management Service (NIMS) database since December 2020. The UK Health Security Agency (‘UKHSA’) provided some of the requested information but relied on section 38 of FOIA (health and safety) to withhold some of the information in the detail specified. The Commissioner’s decision is that UKHSA was entitled to rely on section 38(1)(a) of FOIA to withhold some of the requested information. The Commissioner does not require further steps. Information Tribunal FT/EA/2024/0267 under appeal.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4030099/ic-306332-x9c9.pdf

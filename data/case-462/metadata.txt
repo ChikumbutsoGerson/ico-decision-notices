@@ -1,0 +1,6 @@
+Organisation: University College London Hospitals NHS Foundation Trust
+Date: 2025-09-12
+Sector: Health
+Decision: FOI 1: Not upheld, FOI 40(2): Not upheld, FOI 43(2): Upheld
+Abstract: The complainant has requested information relating to the hereditary angioedema (HAE) service at University College London Hospitals NHS Foundation Trust (Trust). The Trust provided some information but redacted other information relying on section 40(2) (third party personal data) and section 43(2) (prejudice to commercial interests) of FOIA. The Commissioner’s decision is that the Trust has correctly relied on section 40(2) to withhold the third party personal data, has not demonstrated that section 43(2) of FOIA applies to the remaining withheld information; and on the balance of probabilities, does not hold any further information falling within the scope of the request. The Commissioner requires the Trust to disclose to the complainant the information that the Trust has relied on section 43(2) to withhold. 
+PDF URL: https://ico.org.uk/media2/dm5bd045/ic-370447-z0t8.pdf

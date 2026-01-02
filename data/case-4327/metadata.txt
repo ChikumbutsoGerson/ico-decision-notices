@@ -1,0 +1,6 @@
+Organisation: Kingston Hospital NHS Foundation Trust
+Date: 2023-11-07
+Sector: Health
+Decision: EIR 12(5)(e): Not upheld, EIR 14(2)(1): Upheld, EIR 14(3): Upheld
+Abstract: The complainant has requested information relating to the sale of land by Kingston Hospital NHS Foundation Trust (“the public authority”).The public authority withheld some of the information requested, citing section 43 of FOIA (commercial interests) as its basis for doing so.The Commissioner’s decision is that the commercial confidentiality exception under regulation 12(5)(e) of the EIR is engaged for the withheld information and that the public interest favours maintaining the exception.However, as the public authority failed to issue its refusal notice within 20 working days, and also incorrectly considered the request under the FOIA rather than the EIR, the Commissioner has found a breach of regulation 14(2) and 14(3) of the EIR respectively.The Commissioner does not require further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4027370/ic-251512-p4h8.pdf

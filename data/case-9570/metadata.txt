@@ -1,0 +1,6 @@
+Organisation: Civil Aviation Authority
+Date: 2021-06-02
+Sector: Other
+Decision: FOI 44: Not upheld
+Abstract: The complainant has requested details of applications made to the Civil Aviation Authority (CAA) to fly unmanned aerial vehicles (UAV) beyond the visual line of sight. This is what is known as BVLOS applications. The complainant specifically requested the BVLOS applications from January 2019 to the date of their request. The CAA refused to provide the requested information, citing section 44(1)(a) (prohibitions on disclosure) of the FOIA. The Commissioner’s decision is that the CAA has correctly applied section 44(1)(a) and the Commissioner does not require the public authority to take any steps to ensure compliance with the legislation.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619913/ic-72926-d3g7.pdf

@@ -1,0 +1,6 @@
+Organisation: NHS Wiltshire
+Date: 2023-06-19
+Sector: Health
+Decision: FOI 11: Not upheld, FOI 21: Not upheld
+Abstract: The complainant requested Wiltshire Police’s expenditure exceeding £500 for three specified time periods, to be provided in an Excel format. Wiltshire Police refused to provide the requested information, citing section 21 of FOIA – information accessible to applicant by other means and provided the complainant with the relevant URL. The complainant disputes that the information is available to him by other means because it is in PDF format rather than Excel. The Commissioner’s decision is that Wiltshire Police was entitled to rely on section 21 of FOIA. Given this decision, section 11 of FOIA which deals with the means of communicating the information is not relevant. The Commissioner does not require any steps as a result of this notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025629/ic-230069-m0v0.pdf

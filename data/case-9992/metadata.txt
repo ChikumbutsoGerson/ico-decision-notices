@@ -1,0 +1,6 @@
+Organisation: Financial Conduct Authority
+Date: 2021-01-18
+Sector: Other
+Decision: FOI 1: Not upheld, FOI 10: Upheld
+Abstract: The complainant has requested information about eIDAS – that is, electronic identification and trust services.  The Financial Conduct Authority (‘the FCA’) has said it does not hold the requested information. The Commissioner’s decision is as follows: On the balance of probabilities, the FCA does not hold the specific information requested and has complied with section 1(1)(a) of the FOIA. The FCA breached section 10(1) as it did not comply with section 1(1)(a) within 20 working days following the date of receipt of the request. The Commissioner does not require the FCA to take any remedial steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619127/ic-44679-l7x8.pdf

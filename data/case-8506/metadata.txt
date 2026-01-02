@@ -1,0 +1,6 @@
+Organisation: Information Commissioner
+Date: 2022-02-22
+Sector: Other
+Decision: FOI 42: Not upheld
+Abstract: The complainant has requested from the Information Commissioner’s Office (ICO) information specifically related to the Data sharing code of practice draft code for consultation, and the final Data Sharing Code of Practice. The ICO provided information via a series of links that was technically withheld because it was publicly accessible information (section 21) but withheld some information under section 42(1) legal professional privilege (LPP). The Commissioner’s decision is that the ICO has cited section 42(1) appropriately. The Commissioner does not require the public authority to take any further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019695/ic-116420-t8q9.pdf

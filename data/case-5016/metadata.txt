@@ -1,0 +1,6 @@
+Organisation: Historic England
+Date: 2023-07-06
+Sector: Other
+Decision: EIR 13: Not upheld, EIR 14: Not upheld, EIR 5: Not upheld
+Abstract: The Commissioner’s decision is that Historic England correctly withheld some information within scope of the complainant’s request about a property. The information is other’s personal information and is excepted from disclosure under regulation 13(1) of the EIR. There was no breach of regulation 5(2) or 14(2) in relation to the timeliness of Historic England’s response to the request. It’s not necessary for Historic England to take any corrective steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025808/ic-234400-b6q4.pdf

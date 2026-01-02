@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2025-04-17
+Sector: Health
+Decision: FOI 43(2): Partly upheld
+Abstract: The complainant has requested cost information relating to a particular NHS incentive. NHS England (“the public authority”) refused the request, citing section 43(2) (commercial interests). The Commissioner’s decision is that the part 1 information engages section 43(2) but the part 2 information doesn’t. The public interest lies in maintaining the exemption in relation to the part 1 information. The Commissioner requires the public authority to take the following steps to ensure compliance with the legislation: disclose the part 2 information.
+PDF URL: https://ico.org.uk/media2/xccdk1rm/ic-340520-w0p1.pdf

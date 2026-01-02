@@ -1,0 +1,6 @@
+Organisation: Department of Justice Northern Ireland
+Date: 2019-05-09
+Sector: Central government
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested specific staff related information from the Northern Ireland Prison Service (“NIPS”) which is part of the Department of Justice (Northern Ireland) (“DoJ”). DoJ explained that it was excepted from its duty to confirm or deny whether it held this information and cited section 40(5) as its basis for doing so – unlawful/unfair processing of personal data. It upheld this position at internal review. During the course of the Commissioner’s investigation, DoJ explained that Human Resources information was now held by the Department of Finance following a reorganisation of how certain Civil Service information is held in Northern Ireland. The Commissioner’s decision is that DoJ is the relevant public authority in this case but that it is entitled to rely on section 40(5) as its basis for refusing to confirm or deny whether it holds the request. No steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2614950/fs50776269.pdf

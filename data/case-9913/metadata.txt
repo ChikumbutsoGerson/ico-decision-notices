@@ -1,0 +1,6 @@
+Organisation: Information Commissioner's Office
+Date: 2021-02-05
+Sector: Other
+Decision: FOI 14: Not upheld, FOI 17: Upheld
+Abstract: The complainant requested an anonymised list of the caseworkers who had dealt with specific FOIA complaints. The ICO initially said that it did not hold the requested information, before later refusing the request as vexatious. The Commissioner’s decision is that the request was vexatious and therefore the ICO was entitled to rely on section 14(1) of the FOIA to refuse it. However, as it failed to issue its refusal notice, citing section 14 of the FOIA, within 20 working days, the ICO breached section 17(5) of the FOIA in responding to the request. The Commissioner does not require any further steps to be taken. Information Tribunal appeal EA/2021/0064 appeal dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2619284/ic-46031-r5z7.pdf

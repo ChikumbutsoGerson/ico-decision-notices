@@ -1,0 +1,6 @@
+Organisation: Bristol City Council
+Date: 2022-02-04
+Sector: Local government
+Decision: FOI 40(2): Not upheld
+Abstract: The complainant has requested details of how many houses had work carried out to specific parts of the property by Bristol City Council (the council), and the addresses of the properties where this work was carried out. The council provided an explanation in response to part of the request, and disclosed partial information in regard to the request for the addresses concerned. It redacted other parts under section 40(2) (personal data) of the FOIA. The Commissioner’s decision is that the council was correct to apply section 40(2) to redact partial addresses from the information it disclosed. The Commissioner does not require the council to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4019590/ic-98048-h7s6.pdf

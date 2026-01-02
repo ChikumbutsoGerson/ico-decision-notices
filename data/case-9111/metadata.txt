@@ -1,0 +1,6 @@
+Organisation: London Borough of Bromley
+Date: 2021-09-21
+Sector: Local government
+Decision: EIR 12(4)(e): Upheld, EIR 12(5)(b): Upheld
+Abstract: The complainant has requested information regarding a particular road in respect of its status as either a private or public right of way. The Commissioner’s decision is that the London Borough of Bromley (“the Council”) is not able to rely on regulation 12(5)(b) – The course of justice, to withhold the requested information because the exception is not engaged. The Commissioner finds the exception at regulation 12(4)(e) – Internal communications is engaged, however, the balance of the public interest favours disclosure. The Commissioner requires the public authority disclose the withheld information with the personal data of junior officers and named individuals redacted in accordance with regulation 13 – Personal data.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4018530/ic-47018-l2c9.pdf

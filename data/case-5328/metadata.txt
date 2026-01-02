@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2023-05-18
+Sector: Health
+Decision: FOI 22: Not upheld
+Abstract: The complainant has requested information from NHS England in relation to the number of places available for CT1 anaesthetics, along with the number of applicants. NHS England refused to provide the requested information, explaining that the information is published every year and cited section 22 of FOIA – information intended for future publication. The Commissioner’s decision is that NHS England has correctly applied section 22(1) of FOIA. The Commissioner does not require any steps to be taken as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4025329/ic-225453-w7l4.pdf

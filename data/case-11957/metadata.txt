@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2019-06-07
+Sector: Health
+Decision: FOI 40(5): Partly upheld
+Abstract: The complainant has requested any declarations of interests NHS England received from specific individuals and companies named in the request. NHS England refused to confirm or deny whether this information is held under section 40(5)(b)(i) of the FOIA. The Commissioner’s decision is that NHS England is entitled to refuse to confirm or deny whether the requested information is held in accordance with section 40(5)(b)(i) of the FOIA with the exception of the limited companies named in question 5(c) of the first set of questions and question 5(f) of the second set of questions. The Commissioner requires NHS England to disclose the information which is not exempt under section 40(5)(b)(i) of the FOIA to the complainant.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2615083/fs50775786.pdf

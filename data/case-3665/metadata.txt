@@ -1,0 +1,6 @@
+Organisation: Commissioner of the Metropolitan Police Service
+Date: 2024-02-16
+Sector: Police and criminal justice
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested confirmation as to whether a number of individuals are employed by the Metropolitan Police Service (the “MPS”) and whether it knew the location of one individual in particular. The Commissioner’s decision is that the MPS was entitled to rely on section 40(5B) (personal information) of FOIA when refusing to confirm or deny holding the requested information. To the extent that any of the data, if held, would relate to the requester, the MPS was entitled to rely on section 40(5A) to refuse to confirm or deny holding this potential element of the requested information. The Commissioner does not require further steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/4028522/ic-276447-h6m7.pdf
