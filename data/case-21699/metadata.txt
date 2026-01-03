@@ -1,0 +1,6 @@
+Organisation: Insolvency Service
+Date: 2010-10-25
+Sector: Central government
+Decision: FOI 21: Not upheld
+Abstract: The complainant submitted a request to the Insolvency Service for a copy of the most recent Individual Insolvency Register (IIR). The IIR is a public register listing all formal individual insolvencies in England and Wales. The Insolvency Service maintains three versions of the IIR: a hard copy version, a free to access online version which can be searched using simple criteria, and a subscription electronic version which can be searched using multiple criteria. In submitting her request the complainant specified a preference to be provided with the IIR in the format of the electronic version which is searchable using multiple criteria. The Insolvency Service refused to fulfil this request on the basis of the exemptions contained at sections 21(1) and 43(2) of the Act. The Commissioner has concluded that the Insolvency Service was entitled to rely on section 21(1) to refuse this request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/559216/fs_50284087.pdf

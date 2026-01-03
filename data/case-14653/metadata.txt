@@ -1,0 +1,6 @@
+Organisation: Foreign and Commonwealth Office
+Date: 2016-08-24
+Sector: Central government
+Decision: FOI 17: Not upheld, FOI 23: Not upheld
+Abstract: The complainant submitted a request to the Foreign and Commonwealth Office (FCO) for correspondence it had exchanged with British American Tobacco concerning allegations of corruption by the company in East Africa. The FCO refused to confirm or deny whether it held any information falling within the scope of the request on the basis of sections 23(5) (security bodies), 27(4) (international relations) and 31(3) (law enforcement). The Commissioner has concluded that the FCO is entitled to rely on section 23(5) to refuse to confirm or deny whether it holds the requested information. Furthermore, the Commissioner has also concluded that disclosure of the FCO’s rationale for relying on the three exemptions would involve the disclosure of information that is itself exempt and thus the FCO is entitled to rely on section 17(4) of FOIA as basis not to explain to the complainant why these exemptions apply.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1624870/fs50624633.pdf

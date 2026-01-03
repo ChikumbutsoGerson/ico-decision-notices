@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2010-03-18
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 43: Not upheld
+Abstract: The complainant requested information concerning cost benefit analyses on office closure proposals. Her Majesty’s Revenue and Customs (“HMRC”) provided some information however refused to provide the remainder, citing section 43(2) of the Freedom of Information Act 2000.  The Commissioner has relied on his decision in case FS50157117 in reaching the conclusion that the exemption is engaged and that the public interest in maintaining the exemption outweighs the public interest in disclosure. The Commissioner has noted some procedural breaches of the Act in respect of this case, however he does not require any further action to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/524230/FS_50248665.pdf

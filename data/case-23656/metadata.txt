@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2006-05-24
+Sector: Central government
+Decision: FOI 31: Not upheld
+Abstract: A request was made for copies of documents held in the department's files relating to a current enquiry into the corporation tax position of the company the complainant was requesting. The department refused to release the information, citing the exemption provided by section 31(1)(d) (Law Enforcement). The Commissioner has agreed that section 31(1)(d) was applied correctly to the information sought by the complainant, and that the public interest in maintaining the exemption outweighed the public interest in disclosing the information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/368998/DECISION_NOTICE_FS50089784.pdf

@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2006-10-19
+Sector: Central government
+Decision: FOI 44: Not upheld
+Abstract: The complainant asked the Valuation Office Agency (VOA) to provide information about both the sale price of two London properties and the dates on which they had been sold. Information on one property was not held, and that relating to the other was withheld under s.44, with the Commissioners for the Revenue and Customs Act 2005 (CRCA) and the Taxes Management Act 1970 acting as a statutory bar - VOA stated that this made it an offence for their officials to disclose information about an individual’s tax affairs without the taxpayer’s authority. The Commissioner’s decision is that the information is exempt from release, but that section 40 was more applicable to some of the information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/383894/DECISION_NOTICE_FS50090387.pdf

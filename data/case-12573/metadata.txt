@@ -1,0 +1,6 @@
+Organisation: Foreign and Commonwealth Office
+Date: 2018-03-28
+Sector: Central government
+Decision: FOI 24: Partly upheld, FOI 31: Partly upheld
+Abstract: The complainant requested information in relation to the number, nature, and effects of cyber-attacks on The Foreign and Commonwealth Office (FCO). The department neither confirmed nor denied whether it held information within scope of the request, relying on the exclusions at sections 24(2) and 31(3) FOIA. The Commissioner has concluded that the FCO was not entitled to neither confirm nor deny whether it held information within scope of the first part of the request, but was entitled to neither confirm nor deny whether it held information within the scope of the second part of the request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2258594/fs50663499.pdf

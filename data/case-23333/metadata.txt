@@ -1,0 +1,6 @@
+Organisation: Gwent Police Authority
+Date: 2007-05-14
+Sector: Police and criminal justice
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested from Gwent Police Authority a copy of a report written by West Mercia police into allegations made against serving police officers in the Gwent police force.  As the report contained information about the complainant, the request was made under both the Freedom of Information and Data Protection Acts.  A copy was provided to the complainant by the Police Authority, with some information redacted by virtue of section 40(2) of the Freedom of Information Act.  The basis of the complaint was that the information should not have been redacted.  However, the Commissioner decided that the Police Authority applied the Act appropriately in redacting the personal data of others.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/400456/DECISION_NOTICE_FS50081798.pdf

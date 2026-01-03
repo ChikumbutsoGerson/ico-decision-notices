@@ -1,0 +1,6 @@
+Organisation: Cabinet Office
+Date: 2011-03-10
+Sector: Central government
+Decision: FOI 10: Upheld
+Abstract: The complainant requested information concerning the decision to award a CBE to a named individual. The public authority refused the request and cited the following exemptions from the Freedom of Information Act (the “Act”): sections 37(1)(b) (information relating to the conferring by the Crown of any honour or dignity) and 40(2) / (4) (personal information exempt from the right of access provided by the Data Protection Act). The Commissioner finds that the public authority was correct to withhold some of the information, but that the exemptions were applied incorrectly in relation to the remainder of the information. The public authority is now required to disclose the information that the Commissioner has concluded was not exempt. The Commissioner also found that the public authority had breached its procedural obligations under the Act. Information Tribunal appeal number EA/2011/0115 dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/601356/fs_50318448.pdf

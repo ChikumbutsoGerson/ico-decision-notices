@@ -1,0 +1,6 @@
+Organisation: Information Commissioner
+Date: 2013-04-25
+Sector: Other
+Decision: FOI 1: Not upheld
+Abstract: The complainant has requested information on the number of complaints being processed under the Data Protection Act 1984 (DPA84) which are still being investigated by the ICO. The ICO informed the complainant that it did not hold any recorded information to answer the request but that the answer to the question was that no individuals who made complaints under the DPA84 are still having their complaints investigated under the Data Protection Act 1998 (DPA98). The Commissioner’s decision is that the ICO has complied with section 1(1) of the FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/828200/fs_50473803.pdf

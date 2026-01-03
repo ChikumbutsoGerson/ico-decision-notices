@@ -1,0 +1,6 @@
+Organisation: Nuclear Decommissioning Authority
+Date: 2008-07-31
+Sector: Education
+Decision: EIR 12(4)(d): Upheld
+Abstract: The complainant requested a copy of a draft report produced by the Nuclear Decommissioning Authority (NDA) which focused on storage methods for radioactive waste. (The final version of this report had already been placed in the public domain.) The NDA argued that the draft version was exempt by virtue of the exceptions contained at regulations 12(4)(d) and 12(4)(e) of the Environmental Information Regulations and that for both exceptions the public interest favoured withholding this information. The Commissioner has concluded that the draft report does not fall within the scope of 12(4)(d). However he has also decided that the draft report does fall within the scope of 12(4)(e) and is satisfied that in all the circumstances of the case the public interest in maintaining the exception outweighs the public interest in disclosing the information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/442596/FER_0178729.pdf

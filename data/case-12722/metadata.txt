@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2018-02-22
+Sector: Central government
+Decision: FOI 36: Not upheld
+Abstract: The complainant submitted a request to the public authority for copies of communications and minutes of meetings between the Chief Executive of the public authority and the Chief Executive of the Government Digital Service in relation to a recently introduced identity authentication service known as Verify. The public authority withheld the information held on the basis of the exemptions at section 36(2)(b)(ii) and section 36(2)(c) FOIA. The Commissioner has concluded that the public authority was entitled to rely on section 36(2)(b)(ii) FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2258254/fs50698799.pdf

@@ -1,0 +1,6 @@
+Organisation: Commission for Local Administration in England
+Date: 2008-01-16
+Sector: Central government
+Decision: FOI 1: Partly upheld
+Abstract: The complainant made a request to the public authority for information regarding complaints she had previously made against her local authority. The public authority refused the request under section 44 of the Act which provides for an exemption from the right to know where disclosure is prohibited under any other enactment. It said that the relevant statutory prohibition was section 32(2) of the Local Government Act 1974. The Commissioner has reviewed the information withheld from the complainant and has found that section 44 was correctly applied for the majority of the information. However the Commissioner has also found that the public authority breached section 1 of the Act by misapplying section 44 to the minority of the information not covered by the statutory prohibition.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/424270/FS_50091818.pdf

@@ -1,0 +1,6 @@
+Organisation: Coventry City Council
+Date: 2012-03-20
+Sector: Local government
+Decision: FOI 1: Partly upheld, FOI 10: Upheld
+Abstract: The complainant requested Coventry City Council (the council) to 	provide him with several court orders. The council refused the requested information under section 32 (court records) and section 40 (personal data). The Commissioner’s decision is that the council correctly applied the exemption for court records to the complainant’s request. He requires 	no steps to be taken. However, the council has breached the requirements of section 1(1) in relation to one part of the request where the information was ‘not held’ at the time of the request.  The council has also breached section 10(1) of FOIA because it failed to tell the complainant about this within 20 working days of his request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/712756/fs_50421900.pdf

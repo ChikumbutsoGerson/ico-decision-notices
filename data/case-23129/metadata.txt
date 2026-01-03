@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2007-11-19
+Sector: Central government
+Decision: FOI 31: Not upheld
+Abstract: The complainant requested copies of HMRC’s internal guidance on the issuing of determinations to taxpayers who had failed to submit a self-assessment tax return not already published on its website. HMRC refused to provide the complainant with withheld guidance because it considered it to be exempt from disclosure on the basis of section 31(1)(d) (assessment or collection of any tax or duty). Having reviewed the withheld information the Commissioner has decided that HMRC appropriately relied upon section 31 when refusing to supply the information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/420252/FS_50118390.pdf

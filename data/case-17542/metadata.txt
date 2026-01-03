@@ -1,0 +1,6 @@
+Organisation: Financial Conduct Authority
+Date: 2014-06-09
+Sector: Other
+Decision: FOI 31: Partly upheld, FOI 36: Upheld
+Abstract: The complainant has requested the Financial Conduct Authority’s (FCA) internal guidance on the use of attestations as a supervisory tool and in enforcement cases. The FCA explained that, as attestations were not used as part of the enforcement process, it did not hold any information about their use in such cases. It did provide some of its internal guidance on their use as a supervisory tool but withheld the reminder under section 36 – prejudice to the conduct of public affairs. During the Commissioner’s investigation the FCA also applied section 31 – law enforcement to the same information. The Commissioner’s decision is that the FCA was wrong to rely on section 36 to withhold the information. However it was entitled to rely on section 31 in respect of the majority of the information. In respect of a very limited amount of information the Commissioner finds that section 31 is not engaged. The FCA is required to disclose this information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1003196/fs_50529860.pdf

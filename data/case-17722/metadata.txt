@@ -1,0 +1,6 @@
+Organisation: Cornwall Council
+Date: 2014-04-22
+Sector: Local government
+Decision: FOI 30: Upheld, FOI 40: Upheld
+Abstract: The complainant has requested a list of non-licensable houses in multiple occupancy (HMOs) held by Cornwall Council. The Council withheld the list of addresses on the basis of the following sections of FOIA: 40(2) (personal data), 30(2)(a)(iii) (investigations) and 41(1) (information provided in confidence). The Commissioner has concluded that none of the addresses are exempt from disclosure on the basis of sections 40(2) and 41(1) and although some of the information is exempt from disclosure on the basis of section 30(2)(a)(iii) the public interest favours disclosure of this information. The Commissioner requires the public authority provide the complainant with a copy of the information he requested (ie ‘the idox report’ previously disclosed to the Commissioner).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/978206/fs_50513655.pdf

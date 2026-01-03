@@ -1,0 +1,6 @@
+Organisation: Dover District Council
+Date: 2007-07-03
+Sector: Local government
+Decision: EIR 5: Upheld
+Abstract: The complainant requested legal advice received by the public authority. The public authority applied section 42 of the Freedom of Information Act to withhold the information. The Commissioner found that the request should have been dealt with under the Environmental Information Regulations 2004. He considered that the exception under regulation 12(5)(b) of those Regulations did not apply as legal professional privilege had been waived due to the public authority publishing a summary of the legal advice in a report available on its website. Since regulation 12(5)(b) was not engaged, there was no need for the Commissioner to consider the public interest test under regulation 12(1)(b) of the Regulations. Therefore, the Commissioner ordered the public authority to disclose the information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/405846/FER_0082136.pdf

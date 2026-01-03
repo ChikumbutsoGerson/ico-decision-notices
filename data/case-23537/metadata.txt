@@ -1,0 +1,6 @@
+Organisation: House of Commons
+Date: 2006-09-07
+Sector: Central government
+Decision: FOI 40: Upheld
+Abstract: The complainant requested to know how many travel warrants were drawn and used by a specific MP between the end of 2002 and the end of 2004. The House of Commons withheld the information on the basis that it was exempt under section 40(2) of the Act. The Commissioner found that the requested information is personal information which can be disclosed without contravening any of the principles of the Data Protection Act 1998 and, consequently, that the exemption provided by section 40(2) of the Act does not apply. Therefore the Commissioner's decision is that the House has breached section 1(1) of the Act in that it incorrectly withheld the requested information on the basis that it was exempt under section 40(2). information on the basis that it was exempt under section 40(2). This decision is currently under appeal to the Information Tribunal.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/381346/DECISION_NOTICE_FS50090141.pdf

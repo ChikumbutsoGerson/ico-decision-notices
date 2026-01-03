@@ -1,0 +1,6 @@
+Organisation: Charity Commission
+Date: 2011-11-21
+Sector: Local government
+Decision: FOI 42: Not upheld
+Abstract: The complainant has requested the legal opinion provided to the Charity Commission by the Tate Gallery’s counsel about insurance monies relating to two stolen Turner paintings. The Charity Commission refused this request on the basis that the information was provided to them in confidence (section 41 of the FOIA). The Charity Commission then later also applied the legal professional privilege exemption (section 42) to withhold the information. The Information Commissioner’s decision is that the Charity Commission has correctly applied the legal professional privilege exemption to withhold the requested information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/675026/fs_50398765.pdf

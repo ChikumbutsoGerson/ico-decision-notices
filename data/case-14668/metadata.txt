@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service
+Date: 2016-08-18
+Sector: Other
+Decision: FOI 12: Not upheld
+Abstract: The complainant made a freedom of information request to the Financial Ombudsman Service (FoS) for information on the costs of its software licences. The FoS refused the request under the section 43 exemption (commercial interests). During the course of the Commissioner’s investigation the FoS also applied section 12(1) on the grounds that the costs of complying with the request would exceed the appropriate limit. The Commissioner’s decision is that section 12(1) was correctly applied and she requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1624854/fs50622711.pdf

@@ -1,0 +1,6 @@
+Organisation: Leicester City Council
+Date: 2009-09-23
+Sector: Local government
+Decision: FOI 17: Upheld, FOI 40: Not upheld
+Abstract: The complainant requested that the council provide details of the monies paid in settlement to employees of a specific division over a six month period before proceeding to a full hearing at Employment Tribunal. The council refused to disclose the information citing section 40(2) ‘personal data’. The Commissioner has investigated and is satisfied that the information is personal data and that disclosure would breach the first data protection principle and section 40(2) is therefore engaged.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/483070/FS_50229268.pdf

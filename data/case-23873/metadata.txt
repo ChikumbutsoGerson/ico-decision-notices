@@ -1,0 +1,6 @@
+Organisation: Bridgnorth District Council
+Date: 2005-05-17
+Sector: Local government
+Decision: FOI 17: Upheld
+Abstract: Complainant requested copy of a court case transcript involving former Council employees. Transcript obtained from Court and paid for by Council who stated that the information was exempt under section 32 (1) (c). Applicant argued that as the document was not created by a member of the administrative staff of the court, this exemption does not apply. Our view is that the information was taken from a record to which section 32 applies (the court tapes which were created by the court). If the authority only holds the information because it was obtained from a source to which section 32 applies, then the exemption will stand irrespective of the format into which the authority may later convert the information. However, the Council failed to provide details of its internal complaints procedure in its Refusal Notice and was therefore in breach of s.17. The Information Tribunal has ruled on this decision and has upheld this appeal.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/346524/65282 DN.pdf

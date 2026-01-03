@@ -1,0 +1,6 @@
+Organisation: NHS Litigation Authority
+Date: 2011-11-24
+Sector: Health
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested the names of the parties to each medical contract dispute resolution in 2010/11. The NHS Litigation Authority (the “NHSLA”) refused to disclose the information relying on section 40(2). During the course of the Commissioner’s investigation the NHSLA changed its policy regarding the publication of medical dispute decisions. It opted to publish the names of the parties to each dispute and redact personal sensitive information from the body of the text. Previously it had redacted the names of the parties to the dispute but retained the anonymised personal sensitive information in the body of the text. The NHSLA refused to apply this change retrospectively to previous decisions. The Commissioner’s decision is that the NHSLA was correct to refuse the request by relying on section 40(2).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/674144/fs_50391677.pdf

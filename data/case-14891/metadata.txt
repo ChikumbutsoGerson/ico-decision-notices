@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service
+Date: 2016-06-16
+Sector: Other
+Decision: FOI 12: Not upheld
+Abstract: The complainant has requested from the Financial Ombudsman Service (FOS) information about referrals to FOS from non-disabled and disabled complainants, and complaints that have been upheld and not upheld.  FOS says that it is not obliged to comply with the request under section 12(1) of the FOIA because to do so would exceed the appropriate cost/time limit. The Commissioner’s decision is that to comply with the request would exceed the appropriate limit and that FOS has correctly applied section 12(1) to the request.  He also finds that FOS met its obligation under section 16 to offer advice and assistance with regards to the request.  The Commissioner does not require FOS to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1624489/fs_50611202.pdf

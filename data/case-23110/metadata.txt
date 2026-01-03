@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2007-12-18
+Sector: Central government
+Decision: FOI 31: Not upheld
+Abstract: The complainant requested details of the quantity of drugs seized by HMRC in Devon and Cornwall for each year for the period 2001 to 2005. HMRC refused to disclose this information because it considered it to be exempt from disclosure on the basis of section 31(1)(a) (prevention or detection of crime). Having reviewed the withheld information the Commissioner has decided that HMRC appropriately relied upon section 31 when refusing the information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/421820/FS_50122063.pdf

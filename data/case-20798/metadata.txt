@@ -1,0 +1,6 @@
+Organisation: British Library
+Date: 2011-09-14
+Sector: Local government
+Decision: FOI 43: Not upheld
+Abstract: The complainant made a freedom of information request to the British Library for a full copy of the contract it entered into with the company BrightSolid for the digitisation of its Newspaper Archive. In response the British Library disclosed a redacted version of the contract with information withheld under the section 43 exemption (Commercial interests). The Commissioner has investigated the complaint and found that the British Library has correctly applied FOIA section 43 to the complainant’s request and that the public interest in maintaining the exemption outweighs the public interest in disclosure. The Commissioner requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/648174/fs_50361862.pdf

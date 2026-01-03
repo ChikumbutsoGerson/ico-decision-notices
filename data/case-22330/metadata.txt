@@ -1,0 +1,6 @@
+Organisation: House of Lords Appointments Commission
+Date: 2009-11-24
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 23: Not upheld, FOI 37: Partly upheld
+Abstract: The complainant requested information held by the House Lords Appointments Commission (HLAC) relating to the appointment of Lord Hameed to the peerage. The HLAC provided a small amount of information in response to this request but withheld further information on the basis of the exemptions contained at sections 37(1)(b) – conferring of a honour by the Crown; 40(2) – personal data; and 41(1) – information provided in confidence. The Commissioner is satisfied that the majority of the information is exempt from disclosure on the basis of section 37(1)(b) and the public interest favours maintaining the exemption. The Commissioner is also satisfied that a small amount of information is exempt from disclosure on the basis of section 23(1) – information supplied by or relating to security bodies. However, the Commissioner has also concluded that the public interest under section 37(1)(b) favours disclosing a small amount of information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/495124/FS_50194194.pdf

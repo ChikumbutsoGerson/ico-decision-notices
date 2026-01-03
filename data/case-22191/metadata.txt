@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2010-01-25
+Sector: Other
+Decision: FOI 1: Not upheld
+Abstract: The complainant made a request to the BBC for an email it received in response to a research email during the making of an edition of ‘Panorama’. The BBC stated that the requested information falls outside the scope of the Act because it is information relating complaints about programme content and is therefore held for the purposes of art, journalism or literature. The Commissioner’s decision is that the requested information relates to the journalistic and research process associated with programme content, and that the BBC correctly determined that the information is held to a significant extent for the purposes of art, journalism or literature. Therefore the BBC is not obliged to comply with Parts I to V of the Act.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/512274/FS_50265778.pdf

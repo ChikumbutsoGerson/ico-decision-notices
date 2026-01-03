@@ -1,0 +1,6 @@
+Organisation: Office of Fair Trading
+Date: 2008-12-11
+Sector: Central government
+Decision: FOI 12: Not upheld, FOI 16: Upheld
+Abstract: The complainants requested information from OFT regarding its investigation into credit card default charges. OFT explained that it held the requested information but to provide it would exceed the appropriate cost limit under section 12 ‘cost limit’. The Commissioner found that OFT was entitled to aggregate the cost of responding to the request under section 12(4) of the Act and that OFT correctly relied upon section 12(1) as a basis for not providing some of the information. However, the Commissioner found that in failing to inform the complainant that the information requested in part 1 of the request is not held OFT breached the requirements of section 1(1)(a). OFT also breached the requirements of section 1(1)(b) and section 10(1) by failing to disclose the information requested in parts 2 and 4 of the request within twenty working days of the request. In addition, the Commissioner found that OFT did not provide adequate advice and assistance in accordance with the requirements of section 16(1).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/455238/FS_50173284.pdf

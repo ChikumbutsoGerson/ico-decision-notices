@@ -1,0 +1,6 @@
+Organisation: HM Treasury
+Date: 2018-03-12
+Sector: Central government
+Decision: FOI 35: Not upheld
+Abstract: The complainant submitted a request to HM Treasury (HMT) seeking communications and minutes of meetings between ministers and the Association of British Bookmakers concerning the review into fixed odds betting terminals. HMT confirmed that it held information falling within the scope of the request but it considered this to be exempt from disclosure on the basis of the exemptions contained at sections 35(1)(a) (formulation and development of government policy), 40(2) (personal data) and 43(2) (commercial interests) of FOIA. The Commissioner has concluded that the withheld information is exempt from disclosure on the basis of section 35(1)(a) and that in all the circumstances of the case the public interest favours maintaining the exemption.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2258465/fs50703279.pdf

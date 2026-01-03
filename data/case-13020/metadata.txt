@@ -1,0 +1,6 @@
+Organisation: West Hampshire Clinical Commissioning Group
+Date: 2017-11-29
+Sector: Health
+Decision: FOI 1: Not upheld, FOI 43: Partly upheld
+Abstract: The complainant made a freedom of information request to the West Hampshire Clinical Commissioning Group (“the CCG”) for a number of separate pieces of information regarding Orthopaedic services. The CCG disclosed some of the information, explained that some information was not held and withheld some information under the section 43(2) (commercial interests) exemption. The Commissioner’s decision is that where the CCG has said that some of the requested information is not held she is satisfied that this is correct and that the CCG has complied with section 1 of FOIA. The Commissioner also found that most of the information withheld under section 43(2) was not exempt and should be disclosed. For a small amount of information the Commissioner accepted that section 43(2) was engaged and that the public interest in maintaining the exemption outweighed the public interest in disclosure.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2172862/fs50652566.pdf

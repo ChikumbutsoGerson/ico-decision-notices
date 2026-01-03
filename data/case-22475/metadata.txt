@@ -1,0 +1,6 @@
+Organisation: Durham County Council
+Date: 2009-10-05
+Sector: Local government
+Decision: FOI 17: Upheld, FOI 42: Upheld
+Abstract: On 10 September 2008 the complainant submitted a Freedom of Information request to Durham County Council (the ‘council’). This asked ‘to see all legal advice to support the Authorities [sic] public policy regarding the processing of confidential correspondence – Code of Conduct members, Human Rights Act etc’. This was part of an ongoing exchange between the complainant and the council concerning a letter which was opened in accordance with council procedure and read by their Monitoring Officer despite it being marked “private and confidential” and addressed to the Chairman of the Standards Committee. At internal review, the council refused to supply the information and cited section 42(1) of the Freedom of Information Act. The Commissioner considers that the council were correct to cite section 42(1) and has determined that the information does attract legal professional privilege and that the public interest favours maintaining the exemption. However, the Commissioner has found that in failing to provide the full public interest arguments, the council has breached section 17(3).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/489244/FS_50238030.pdf

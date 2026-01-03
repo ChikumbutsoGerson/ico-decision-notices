@@ -1,0 +1,16 @@
+Organisation: HM Revenue and Customs
+Date: 2018-05-21
+Sector: Central government
+Decision: FOI 36: Not upheld, FOI 40: Not upheld
+Abstract: The complainant requested emails, notes, documents or files from or to a named official of HM Revenue and Customs (“HMRC”) covering certain matters and dates, which relate to two previous information requests submitted by the complainant. HMRC refused to provide the information relying on section 40(2) (personal information). During the course of the Commissioner’s investigation HMRC decided to also invoke section 36(2)(b) and (c) of the FOIA as it considered that disclosure would inhibit the free and frank provision of advice or exchange of views, or would otherwise prejudice the effective conduct of public affairs.
+
+
+
+
+The Commissioner’s decision is that HMRC correctly applied section 36(2)(b) and section 40(2) of the FOIA to the withheld information.
+
+
+
+
+The Commissioner does not require HMRC to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2259062/fs50700314.pdf

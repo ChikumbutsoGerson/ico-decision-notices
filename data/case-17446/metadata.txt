@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2014-07-07
+Sector: Central government
+Decision: FOI 14: Not upheld, FOI 31: Not upheld
+Abstract: The complainant submitted a two-part information request seeking information about which carriers have transmitted passenger data to the UK in respect of flights within the territory of the European Union (EU). The Commissioner’s decision is that the Home Office (HO) wrongly refused the first part of the request by incorrectly relying on section 14(2) FOIA. He decided that HO had correctly withheld the information requested in the second part of the information request by relying on the section 31(1)(e) FOIA exemption and that the balance of the public interest favoured maintaining the exemption. He further found that HO had not complied with the section 45 FOIA code of practice in that it took too long to respond to the request for an internal review. To ensure compliance with the legislation, the Commissioner requires HO to provide a fresh response in respect of the first part of the request; no other steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1011918/fs_50527478.pdf

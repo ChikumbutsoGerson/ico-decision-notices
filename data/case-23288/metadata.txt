@@ -1,0 +1,6 @@
+Organisation: Health and Safety Executive
+Date: 2007-06-19
+Sector: Other
+Decision: FOI 30: Not upheld
+Abstract: The complainant asked HSE for a full and factual report of a fatal accident at the premises of Leyland Trucks. HSE provided some information, redacted to remove personal information under section 40, but withheld the analysis section of the report of its Inspector’s investigation under section 30 and certain other information provided by the company under section 41. It also cited those exemptions as grounds for withholding witness statements. The complainant subsequently asked HSE for a copy of the company’s internal report of the accident, but HSE said that it did not hold one. The Commissioner held that HSE had correctly applied sections 30, 40 and 41 to the withheld information, and accepted that HSE did not hold the company’s report and were thus not required to release it.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/403788/FS_50089844.pdf

@@ -1,0 +1,6 @@
+Organisation: Independent Police Complaints Commission
+Date: 2016-04-27
+Sector: Police and criminal justice
+Decision: FOI 40: Partly upheld
+Abstract: The complainant requested information relating to a murder case. The Independent Police Complaints Commission (IPCC) disclosed some of the requested information, but withheld the remainder under the exemption provided by section 40(2) (personal information) of the FOIA. The Commissioner’s decision is that section 40(2) was cited correctly in relation to some of the withheld content, but that the remainder of the withheld content was not exempt. The IPCC is now required to disclose the non-exempt content. Information Tribunal appeal EA/2016/0133 withdrawn.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1624098/fs50612437.pdf

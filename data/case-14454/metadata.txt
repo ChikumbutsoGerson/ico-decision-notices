@@ -1,0 +1,6 @@
+Organisation: Information Commissioner's Office
+Date: 2016-10-19
+Sector: Other
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested information relating to a workshop organised by the ICO to gather views on the implications of the new EU directive on data protection. The ICO provided some information and denied holding other information. Although it provided a list of the organisations invited to send a representative, the ICO withheld the actual names of those invited to attend under regulation 40(2) – personal information. The Commissioner’s decision is that the ICO has correctly withheld the names of those invited under section 40(2). The Commissioner does not require the ICO to take any further action in this matter.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1625294/fs_50623221.pdf

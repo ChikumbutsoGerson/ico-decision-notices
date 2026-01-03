@@ -1,0 +1,6 @@
+Organisation: Ministry of Justice
+Date: 2014-01-21
+Sector: Central government
+Decision: FOI 31: Upheld, FOI 38: Upheld
+Abstract: The complainant requested information relating to a security incident at a named court. The MoJ confirmed that it holds relevant information but refused to disclose it citing sections 31 (law enforcement), 38 (health and safety) and 40 (personal information) of FOIA. The Commissioner’s decision is that the MoJ correctly applied section 40 to most of the information withheld by virtue of that exemption. However, he does not find the exemptions at sections 31 and 38 to be engaged. The Commissioner requires the public authority to take the following steps to ensure compliance with the legislation: disclose to the complainant the information incorrectly withheld by virtue of sections 31, 38 and 40(2).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/941246/fs_50504064.pdf

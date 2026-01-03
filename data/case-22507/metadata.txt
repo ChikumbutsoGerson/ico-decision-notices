@@ -1,0 +1,6 @@
+Organisation: London Borough of Haringey
+Date: 2009-09-14
+Sector: Local government
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 36: Not upheld
+Abstract: The complainant requested information from Haringey Council (“the Council”) relating to an investigation carried out by the Councils Monitoring Officer into allegations the complainant had made regarding the Chief Executive of the Council. The Council initially stated that the request was for personal data about the complainant must be treated as a subject access request under the Data Protection Act 1998 but altered it’s position following an internal review of the case when it stated that the information is exempt under section 36 and section 42 of the Freedom of Information Act 2000 Act (the “Act”). The Commissioner has reviewed the requested information and has decided that the Council correctly applied section 36 in this case. During the investigation the Council retracted it’s reliance on the exemption at section 42 and disclosed the information previously withheld under that exemption. The Council also committed a number of procedural breaches but the Commissioner does not require any steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/482090/FS_50202969.pdf

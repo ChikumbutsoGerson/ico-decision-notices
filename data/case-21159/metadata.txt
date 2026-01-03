@@ -1,0 +1,6 @@
+Organisation: Kingston University
+Date: 2011-05-26
+Sector: Education
+Decision: FOI 17: Upheld
+Abstract: The complainant requested under the Freedom of Information Act 2000 (the ‘Act’) all of the workplace email addresses of the University’s staff. The University confirmed that it held the information, but believed that it was exempt. It argued that the information was exempt by virtue of section 40(2) [third party personal data]. The complainant requested an internal review and it maintained its position. The complainant then referred this case to the Commissioner. During the course of his investigation, the University provided evidence that it was now relying on section 36(2)(c) [information would prejudice the effective conduct of public affairs]. The Commissioner finds that section 36(2)(c) was engaged and in all the circumstances of the case the public interest favoured the maintenance of the exemption over the disclosure of the information.  He has therefore not been required to make a formal decision about the operation of section 40(2). He has found procedural breaches of sections 17(1)(b) and section 17(3), but requires no remedial steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/610736/fs_50315973.pdf

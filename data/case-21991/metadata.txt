@@ -1,0 +1,6 @@
+Organisation: Department for Environment Food and Rural Affairs
+Date: 2010-05-20
+Sector: Central government
+Decision: EIR 11: Upheld, EIR 13: Not upheld
+Abstract: The complainant submitted a request to the Department for Environment, Food &amp; Rural Affairs (“DEFRA”) for a six-figure map reference of a spillage of oilseed rape. This was refused by DEFRA by the use of Regulation 13(1) of the Environmental Information Regulations 2004 (EIR). DEFRA stated that it had considered the public interest in the matter but that revelation of the map co-ordinates would breach the first principle of the Data Protection Act 1998 (DPA). The Commissioner’s decision is that DEFRA has applied the regulations correctly and requires no action to be taken. Information Tribunal appeal number EA/2010/0112 dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/529228/FER_0260420.pdf

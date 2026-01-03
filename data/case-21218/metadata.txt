@@ -1,0 +1,6 @@
+Organisation: Ofcom
+Date: 2011-04-19
+Sector: Central government
+Decision: FOI 17: Upheld
+Abstract: The complainant made a request to Ofcom for copies of correspondence relating to a complaint it had received from Lord Ashcroft KCMG about unfair treatment in an edition of BBC Radio 4’s Today programme. The public authority initially refused the request under section 44 of the Act (Prohibitions on disclosure) by virtue of section 393(1) of the Communications Act 2003. After carrying out an internal review Ofcom released some of the information but other information continued to be withheld under section 44, section 36(2)(b)(ii) (Free and frank exchange of views) and section 40(2) (personal information). The Commissioner has investigated the complaint and has found that section 44 applies to most of the withheld information. For the remaining information the Commissioner found that section 36(2)(b)(ii) was not engaged but that section 40(2) did apply. Therefore the Commissioner has decided that the information should be withheld. The Commissioner also found that in its handling of the request the public authority breached section 17(1) (refusal of a request) but requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/607432/fs_50328208.pdf

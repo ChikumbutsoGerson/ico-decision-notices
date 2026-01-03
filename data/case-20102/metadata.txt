@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2012-04-02
+Sector: Central government
+Decision: FOI 16: Upheld, FOI 23: Not upheld, FOI 24: Not upheld
+Abstract: The complainant requested information relating to an attempted murder. The Home Office refused to confirm or deny whether it held this information and cited the exemptions provided by sections 23(5) (information relating to, or supplied by, security bodies) and 24(2) (national security). The Information Commissioner’s decision is that the Home Office applied sections 23(5) and 24(2) correctly and so it is not required to confirm or deny if it holds information falling within the scope of the complainant’s request. However, the Commissioner also finds that the Home Office breached the requirement to provide advice and assistance imposed by section 16(1) in that it did not advise the complainant that requests for government information held elsewhere than the Home Office should be made to the appropriate government departments.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/719910/fs_50425384.pdf

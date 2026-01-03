@@ -1,0 +1,6 @@
+Organisation: Parliamentary and Health Service Ombudsman
+Date: 2017-08-07
+Sector: Other
+Decision: FOI 10: Upheld, FOI 44: Not upheld
+Abstract: The complainants submitted a request to the Parliamentary and Health Service Ombudsman (PHSO) for details of two clinicians who had reported to the PHSO in connection with its investigation of a complaint about a medical trust. The complainant had previously received a redacted copy of the reports. The PHSO refused the request, citing as its basis for doing so the exemptions provided by sections 44 (statutory prohibitions) and 40(2) (third party personal data) of the FOIA. The Commissioner has determined that section 44 was applied correctly and does not therefore require any steps to be taken in response to this notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2014650/fs50673691.pdf

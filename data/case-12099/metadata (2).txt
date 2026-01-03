@@ -1,0 +1,6 @@
+Organisation: Nursing and Midwifery Council
+Date: 2018-08-21
+Sector: Health
+Decision: FOI 31: Upheld, FOI 43: Upheld
+Abstract: The complainant requested information from the Nursing and Midwifery Council (“the NMC”) about a competence test. The test, which comprises a computer-based test (“CBT”) and an objective structured clinical examination (“OSCE”), is compulsory for applicants who have trained in nursing or midwifery outside the UK and wish to register with the NMC. The NMC disclosed some information to the complainant, but withheld information relating to the number of candidates, the pass rate and the number of complaints, broken down by test site, under section 43(2) of the FOIA – prejudicial to commercial interests – and under section 31(1)(g) of the FOIA – prejudicial to the exercise of specific law enforcement functions. The Commissioner’s decision is that neither exemption is engaged in this case and that the NMC withheld the information incorrectly. The Commissioner requires the NMC to take the following step to ensure compliance with the legislation: disclose the withheld information to the complainant.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2259683/fs50717570.pdf

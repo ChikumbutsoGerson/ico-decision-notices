@@ -1,0 +1,6 @@
+Organisation: Cabinet Office
+Date: 2009-04-30
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 23: Not upheld
+Abstract: The complainant submitted a request to the Cabinet Office which sought details of the information provided to the UK by the Saudi Government, prior to the July 7 2005 terrorist attacks, about expected terrorist attacks in the UK. The Cabinet Office confirmed that it held information falling within the scope of the request but it considered it to be exempt from disclosure by virtue of section 23(1) of the Act. The Commissioner is satisfied that the Cabinet Office was correct to withhold this information on the basis of section 23(1). However, the Commissioner has also concluded that the Cabinet Office breached section 10(1) by failing to confirm within 20 working days that it held this information and furthermore also breached section 17(1) by failing to issue a refusal notice citing section 23 within the same time period.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/466312/FS_50193945.pdf

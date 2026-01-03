@@ -1,0 +1,6 @@
+Organisation: University of Cambridge
+Date: 2007-07-30
+Sector: Education
+Decision: FOI 17: Upheld
+Abstract: The complainant requested information concerning successful applicants to the public authority, broken down by school or college, gender and course. The public authority provided the majority of the information requested, but withheld information showing less than 5 successful applicants to the same course of the same gender and from the same school or college under section 40(2). The Commissioner finds that the information withheld is personal data, but also finds that disclosure of this material would not breach any of the data protection principles. The public authority is required to disclose the information withheld. The Commissioner also finds that the refusal notice did not fulfil the procedural requirements of section 17, but that this breach does not necessitate remedial action.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/408394/FS_501108851.pdf

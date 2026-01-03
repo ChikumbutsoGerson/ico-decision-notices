@@ -1,0 +1,6 @@
+Organisation: Transport for London
+Date: 2009-01-27
+Sector: Other
+Decision: EIR 12(5)(b): Upheld
+Abstract: The complainant made a request to Transport for London (“TfL”) for copies of the legal advice and correspondence it had received in relation to the introduction of the London Low Emission Zone. TfL refused to disclose this information as it believed that regulation 12(5)(b) of the EIR applied, and the public interest in maintaining the exception outweighed the public interest in disclosure. After investigating the case the Commissioner decided that regulation 12(5)(b) was engaged, and that the public interest in maintaining the exception outweighed the public interest in disclosing the information. Therefore he has decided that TfL was correct to withhold the information in question.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/456120/FER_0178169.pdf

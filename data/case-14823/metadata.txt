@@ -1,0 +1,6 @@
+Organisation: Royal Berkshire NHS Foundation Trust
+Date: 2016-07-11
+Sector: Health
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested information about particular mileage expenses. Berkshire NHS Foundation Trust (‘the Trust’) disclosed some relevant information and withheld other information.  The Trust says the withheld information is the personal data of a third person and so exempt from disclosure under section 40(2) of the FOIA. The Commissioner’s decision is that the Trust has correctly applied section 40(2) to the information it is withholding.  He does not require the Trust to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1624631/fs50614317.pdf

@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2011-08-30
+Sector: Central government
+Decision: FOI 42: Not upheld
+Abstract: HM Revenue and Customs (HMRC) was asked to disclose information comprising the minutes of any meetings held during an identified eight week period where the retrospective measure dealing with double taxation treaty abuse, as announced in Budget Note 66, was discussed. HMRC initially refused the request citing section 12(1) of the Act on the basis that the cost of compliance would exceed the appropriate limit. However following representations from the complainant and an internal review, HMRC refused the request under section 42(1) of the Act on the grounds that the information was subject to legal privilege. The Commissioner has concluded that the withheld information in this case was exempt under the provisions of section 42(1) of the Act and that the public interest favoured maintenance of the exemption.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/636932/fs_50345002.pdf

@@ -1,0 +1,6 @@
+Organisation: Ministry of Justice
+Date: 2016-11-22
+Sector: Central government
+Decision: FOI 31: Not upheld
+Abstract: The complainant requested information relating to computer virus issues recorded by the IT department at Grimsby Magistrates court within a specified timeframe. The Ministry of Justice (MoJ) ultimately neither confirmed nor denied holding the requested information citing section 31(3) (law enforcement) of the FOIA. The Commissioner’s decision is that the MoJ was entitled to rely on section 31(3) FOIA as the basis for not complying with the duty to confirm or deny whether it held the requested information. The Commissioner requires no steps to be taken as a result of this decision. Information Tribunal appeal EA/2016/0303 dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1625529/fs50636926.pdf

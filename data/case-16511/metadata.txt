@@ -1,0 +1,6 @@
+Organisation: Monitor
+Date: 2015-03-19
+Sector: Health
+Decision: FOI 21: Not upheld, FOI 33: Not upheld
+Abstract: The complainant has requested information about South London and Maudsley NHS Foundation Trust.  Monitor is withholding the information, which it says is exempt from disclosure under section 21 (information accessible by other means), section 33 (audit functions), section 40 (personal information) and section 41 (information provided in confidence) of FOIA. The Commissioner’s decision is that Monitor has correctly applied section 21 and section 33 to the information it has withheld. He does not require Monitor to take any further actions.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1043588/fs_50564555.pdf

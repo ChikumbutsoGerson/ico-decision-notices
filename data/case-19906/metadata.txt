@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2012-06-25
+Sector: Central government
+Decision: FOI 31: Not upheld
+Abstract: The complainant requested redacted information from VAT registration guidance published by Her Majesty’s Revenue &amp; Customs.  The information was withheld by Her Majesty’s Revenue &amp; Customs under section 31(1)(d). The Commissioner’s decision is that Her Majesty’s Revenue &amp; Customs was correct to apply section 31(1)(d) to the request as disclosure of the information would, or would be likely to, prejudice the assessment or collection of VAT. He also agrees that the balance of the public interest favours the maintenance of the exemption. Information Tribunal appeal number EA/2012/0146 dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/733042/fs_50389909.pdf

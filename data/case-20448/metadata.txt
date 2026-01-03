@@ -1,0 +1,6 @@
+Organisation: Kent Police
+Date: 2011-12-19
+Sector: Police and criminal justice
+Decision: FOI 31: Not upheld
+Abstract: The complainant requested information from Kent Police about automatic number plate recognition (ANPR) cameras. Kent Police provided some of the requested information but withheld the location of the cameras, citing national security and law enforcement reasons (sections 24(1) and 31(1)(a), (b) and (c)).The Information Commissioner’s decision is that Kent Police was entitled to rely on section 31 as its reason for withholding the requested information. The Information Commissioner does not require Kent Police to take any action as a result of his decision.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/684630/fs_50416596.pdf

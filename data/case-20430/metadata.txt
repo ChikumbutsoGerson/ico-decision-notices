@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2011-12-20
+Sector: Other
+Decision: FOI 10: Upheld, FOI 17: Upheld
+Abstract: The complainant has requested all communications in the Director General’s personal email account sent to certain individuals over a specified period of time. The BBC explained that it considered that some qualified exemptions may apply to this information, but it needed more time to consider where the balance of public interest lies. However, it did not provide the result of those deliberations up to the date of this Notice. The Commissioner finds that the BBC breached section 10(1) and 17(3)(b) of FOIA because it was unreasonable in the all the circumstances to not issue a complete response under the FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/685022/fs_50420795.pdf

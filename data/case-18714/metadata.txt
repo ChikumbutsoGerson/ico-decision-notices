@@ -1,0 +1,6 @@
+Organisation: London Borough of Southwark
+Date: 2013-07-18
+Sector: Local government
+Decision: EIR 12(5)(c): Upheld, EIR 12(5)(e): Upheld
+Abstract: The complainant has requested a copy of a financial viability assessment relating to a large housing development at the Elephant and Castle in London. London Borough of Southwark (the “council”) refused the request, withholding the information under the exception for the confidentiality of commercial or industrial information. During the course of the Commissioner’s investigation the council applied additional exceptions, namely those relating to intellectual property rights and the interests of the person providing the information. The Commissioner’s decision is: the exception for commercial confidentiality is engaged but the public interest favours disclosure; the exception for intellectual property rights is not engaged; and the exception for interests of the person providing the information is engaged but the public interest favours disclosure. The Commissioner requires the public authority to disclose the requested information to the complainant, excluding any personal data as defined in section 1(1) of the Data Protection Act 1998 (DPA). Information Tribunal appeal EA/2013/0162 allowed in part.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/877070/fer_0461281.pdf

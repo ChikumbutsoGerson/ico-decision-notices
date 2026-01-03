@@ -1,0 +1,6 @@
+Organisation: Ministry of Defence
+Date: 2018-03-28
+Sector: Central government
+Decision: FOI 24: Not upheld
+Abstract: The complainant requested information in relation to the number, nature, and effects of cyber-attacks. The Ministry of Defence (MOD) refused to disclose the information held within the scope of the request on the basis of the exemptions at sections 31(1)(a), 24(1), 26(1)(a) and (b) FOIA. The Commissioner concluded that the MOD was entitled to rely on the exemption at section 24(1).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2258597/fs50664587.pdf

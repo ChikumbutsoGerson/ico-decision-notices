@@ -1,0 +1,6 @@
+Organisation: General Medical Council
+Date: 2013-11-18
+Sector: Health
+Decision: FOI 40: Not upheld
+Abstract: The complainant made a request for information concerning doctors and case examiners employed at the GMC. The request included the number of doctors and case examiners employed at the GMC, their age and their racial and ethnic origin. The GMC responded and provided most of the requested information to the complainant. It refused to provide some information and relied upon section 40(2) of the FOIA. It stated that the information was personal data and its release would breach principle 1 of the Data Protection Act 1998 (the “DPA”). The Commissioner’s decision is that the GMC is entitled to rely on section 40(2) of the FOIA as a basis for refusing to provide the complainant with the outstanding requested information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/919882/fs_50496276.pdf

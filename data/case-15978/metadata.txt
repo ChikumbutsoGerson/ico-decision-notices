@@ -1,0 +1,6 @@
+Organisation: Foreign and Commonwealth Office
+Date: 2015-09-03
+Sector: Central government
+Decision: FOI 17: Upheld, FOI 23: Not upheld
+Abstract: The complainant submitted a request to the Foreign and Commonwealth Office (FCO) to see the content of a file described as ‘Project Propel: papers’ on the authority’s online inventory of its Special Collections. The FCO originally sought to withhold the requested information on the basis of section 24 (national security) and section 27 (international relations) of FOIA. It subsequently sought to rely on section 23 (security bodies) of FOIA rather than section 24. The Commissioner’s decision is that the requested information is exempt from disclosure on the basis of section 23(1) of FOIA. However, the Commissioner has also concluded that the FCO breached section 17(3) by failing to conduct its public interest considerations with a reasonable timeframe.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1432469/fs_50575993.pdf

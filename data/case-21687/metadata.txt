@@ -1,0 +1,6 @@
+Organisation: Ministry of Justice
+Date: 2010-11-02
+Sector: Central government
+Decision: FOI 10: Upheld
+Abstract: The complainant asked the Ministry of Justice (the “public authority”) to provide information relating to representations made by The Queen or the Royal Household regarding UK Freedom of Information law. The public authority withheld the disputed information on the basis of the exemptions at sections 35(1)(a) (formulation or development of government policy), 37(1)(a) (communications with Her Majesty), 40(2) (personal data) and 41(1) (information provided in confidence) of the Freedom of Information Act 2000 (the “Act”). The Commissioner’s decision is that the exemption in section 37(1)(a) is engaged and that the public interest in maintaining the exemption outweighs that in disclosure. Therefore, he has not considered the applicability of the other exemptions. The public authority’s handling of the request also resulted in a breach of a procedural requirement of the Act as identified in this Notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/564704/fs_50285971.pdf

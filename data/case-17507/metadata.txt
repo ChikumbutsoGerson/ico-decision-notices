@@ -1,0 +1,6 @@
+Organisation: Derbyshire Constabulary
+Date: 2014-06-19
+Sector: Police and criminal justice
+Decision: FOI 31: Not upheld
+Abstract: The complainant requested all IP addresses used by Derbyshire Constabulary to access the internet. The Constabulary refused to disclose this information under the exemptions provided by the following sections of the FOIA: 24(1) (national security), 31(1)(a) (prejudice to the prevention or detection of crime), 31(1)(b) (prejudice to the apprehension or prosecution of offenders). The Commissioner’s decision is that Derbyshire Constabulary cited section 31(1)(a) correctly and so it was not required to disclose this information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/999962/fs_50521406.pdf

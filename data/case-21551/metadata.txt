@@ -1,0 +1,6 @@
+Organisation: Norfolk Constabulary
+Date: 2010-12-16
+Sector: Police and criminal justice
+Decision: FOI 40: Not upheld
+Abstract: The complainant asked Norfolk Constabulary (the “public authority”) to provide information relating to complaints about a specified vehicle. The public authority refused to confirm or deny whether it held the information falling within the scope of the request, citing the exemption provided by section 40(5)(b)(i) of the Freedom of Information Act 2000 (the “Act”). The Commissioner finds that confirmation or denial would disclose personal data and that the disclosure of this personal data would be in breach of the first data protection principle. The exemption provided by section 40(5)(b)(i) is therefore engaged and the public authority is not required to take any steps. The complaint is not upheld.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/576268/fs_50315766.pdf

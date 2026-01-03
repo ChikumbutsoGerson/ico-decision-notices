@@ -1,0 +1,6 @@
+Organisation: Financial Services Authority
+Date: 2007-07-24
+Sector: Other
+Decision: FOI 12: Not upheld
+Abstract: The complainant requested information related to the investigation of possible insider trading leading up to September 11 2001. The FSA withheld the information under section 44 and section 12. The Commissioner investigated the application of the two exemptions and found that section 44 was engaged and upheld the FSA’s assertion that to provide some of the information would exceed the appropriate cost limit. The Commissioner found that in failing to inform the complainant of its reliance on section 12 in the refusal notice the FSA was in breach of section 17 of the Act.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/408688/FS50118129.pdf

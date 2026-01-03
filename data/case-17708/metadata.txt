@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service
+Date: 2014-04-24
+Sector: Other
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested information about individuals employed by the Financial Ombudsman Service. The Financial Ombudsman Service withheld the information, citing the exemption under section 40(2) of the FOIA (third party personal data) as its basis for doing so. The Commissioner’s decision is that the Financial Ombudsman Service has correctly applied this exemption and does not need to take any further action.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/982518/fs_50527542.pdf

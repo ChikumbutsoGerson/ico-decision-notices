@@ -1,0 +1,6 @@
+Organisation: Sussex Police
+Date: 2018-06-11
+Sector: Police and criminal justice
+Decision: FOI 1: Upheld, FOI 10: Upheld
+Abstract: The complainant requested information on the seizure and processing of digital devices. Sussex Police disclosed some information and said that it did not hold information about instances in which the results of individual forensic examinations were used to prosecute device owners. The complainant challenged this assertion. The Commissioner’s decision is that, on the balance of probabilities, Sussex Police does hold the requested information. She also found that by failing to respond to the request within the statutory 20 working day timescale, Sussex Police breached section 1 and section 10 of the FOIA. The Commissioner requires Sussex Police to issue a fresh response to the request to know, for the periods specified by the complainant, in how many instances the results of forensic examinations were used to prosecute the device owner. The fresh response should not rely on a claim that the requested information is not held.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2259241/fs50706898.pdf

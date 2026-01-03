@@ -1,0 +1,6 @@
+Organisation: Cabinet Office
+Date: 2009-12-22
+Sector: Central government
+Decision: FOI 17: Upheld, FOI 36: Upheld, FOI 42: Upheld
+Abstract: The complainant asked the public authority for ‘all data pertaining to’ a freedom of information request which he had made previously. The public authority withheld some information under section 42 of the Freedom of Information Act 2000 (‘the Act’) and the rest under section 36. The Commissioner decided that information had been correctly withheld under section 42. Of the remaining information, he decided that it was exempt under section 36(2) but the public interest favoured disclosure, although part of the information relating to the identity of officials dealing with the complainant’s request together with references to other individuals’ freedom of information requests was exempt under section 40. The Commissioner also decided that the public authority did not comply with its obligations under section 17(1) in that it had failed to provide an adequate explanation of the public interest factors applicable to the exemption in section 36(2).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/504728/FS_50173585.pdf

@@ -1,0 +1,6 @@
+Organisation: Sussex Police
+Date: 2010-07-19
+Sector: Police and criminal justice
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested copies of documents that a deputy district judge had determined should not be withheld under public interest immunity regulations during the prosecution of protestors against EDO MBM, an arms company. Sussex Police refused to confirm or deny whether it held the information falling within the scope of the request, citing the exemption provided by section 40(5)(b)(i) of the Freedom of Information Act 2000 (the “Act”). The Commissioner finds that confirmation or denial would disclose personal data and that the disclosure of this personal data would be in breach of the first data protection principle. The exemption provided by section 40(5)(b)(i) is therefore engaged and the public authority is not required to take any steps. Information Tribunal appeal number EA/2010/0144 withdrawn.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/542262/FS_50246362.pdf

@@ -1,0 +1,6 @@
+Organisation: Northumbria Police
+Date: 2012-02-16
+Sector: Police and criminal justice
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested information relating to complaints he has made about the public authority. Having initially declared the request to be ‘vexatious’ the public authority subsequently advised that it was exempt by virtue of sections 40(1) and 40(2). The Information Commissioner considers that any information would be the complainant’s ‘personal data’ as it would all relate to complaints he has made about the public authority. It is therefore exempt by virtue of the exemption at section 40(1). Furthermore the exemption provided by section 40(5)(b)(i) should have been applied which means that the public authority was not required to confirm or deny whether it holds any information under the Act. The Information Commissioner does not require the public authority to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/704426/fs_50425893.pdf

@@ -1,0 +1,6 @@
+Organisation: Ministry of Justice
+Date: 2017-01-23
+Sector: Central government
+Decision: FOI 1: Not upheld, FOI 40: Not upheld
+Abstract: The complainant requested information from the Ministry of Justice (the ‘MOJ’) about the Joint Asset Recovery Database. Following clarification of the request, the MOJ provided the information it held with redactions for personal information under section 40(2) of FOIA. It said it did not hold the remainder of the requested information. The Commissioner’s decision is that, on the balance of probabilities, the MOJ has provided the information it holds, subject to the redactions made under section 40(2) of FOIA, which she finds to be engaged. She does not require the MOJ to take any steps to comply with the legislation.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1625845/fs50632671.pdf

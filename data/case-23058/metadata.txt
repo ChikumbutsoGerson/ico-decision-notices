@@ -1,0 +1,6 @@
+Organisation: Cabinet Office
+Date: 2008-02-04
+Sector: Central government
+Decision: FOI 17: Upheld
+Abstract: The complainant asked the public authority for information about steel trade tariffs. The Cabinet Office withheld the information as exempt under section 44 of the Freedom of Information Act 2000 (‘the Act’), citing a statutory bar created by Article 19(5) of the basic European Community Anti-Dumping Regulation (Regulation (EC) No 384/96). As a result of the Commissioner’s investigation the public authority released some information, but added section 27(1)(a) and (c) as an exemption in relation to part of the remainder. The Commissioner decided that section 44 did not apply to the information which the public authority was continuing to withhold because the information did not fall within the cited Regulation. He also decided that section 27(1)(a) and (c) was not engaged because there was no reasonable likelihood of prejudice. He therefore required the public authority to release the remaining information. The Commissioner also decided that the public authority had breached section 17(1) of the Act because it took 69 working days to respond to the request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/427406/FS_50093445.pdf

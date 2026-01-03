@@ -1,0 +1,6 @@
+Organisation: Liverpool City Council
+Date: 2016-02-01
+Sector: Local government
+Decision: FOI 10: Upheld, FOI 40: Not upheld
+Abstract: The complainant has made a request to Liverpool City Council (“the council”) for information about payments made to barristers for legal advice. The council disclosed some information, but withheld the names of the barristers under the exemption provided by section 40(2). The Commissioner’s decision is that the council has correctly withheld the information under section 40(2). However, the Commissioner finds that the council has failed to comply with part of the request, and has breached the requirement of section 10(1). The Commissioner requires the council issue a fresh response under the terms of the FOIA to the part of the complainant’s request that seeks copies of relevant invoices.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1560627/fs50591795.pdf

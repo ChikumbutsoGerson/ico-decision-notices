@@ -1,0 +1,6 @@
+Organisation: Commissioner of the Metropolitan Police Service
+Date: 2011-03-03
+Sector: Police and criminal justice
+Decision: FOI 10: Upheld
+Abstract: The complainant requested information from the Metropolitan Police Service (MPS) about people convicted under the refusal to decrypt legislation. The MPS ultimately confirmed it held information within the scope of the request but withheld it citing the exemptions in sections 40(2) (personal information) and 30(1) (investigations and proceedings). It also neither confirmed nor denied that it held any other relevant information citing the exemptions in sections 23(5) (information supplied by or relating to bodies dealing with security matters) and 24(2) (national security). The Commissioner focussed his investigation on the personal information exemption. He found that the exemption at section 40(2) is engaged and requires no steps to be taken. However, the Commissioner identified a series of procedural shortcomings on the part of the public authority relating to delay (section 10) and failure to explain application of exemptions (section 17).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/595868/fs_50295253.pdf

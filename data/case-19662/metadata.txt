@@ -1,0 +1,6 @@
+Organisation: Information Commissioner
+Date: 2012-09-18
+Sector: Other
+Decision: FOI 40: Not upheld, FOI 44: Not upheld
+Abstract: The complainant requested information from the ICO contained in a case file of an investigation into the unauthorised accessing of her medical records by an employee of a health body. The ICO disclosed some information but withheld information contained in a report provided to it by the health body which related to the employee and the action taken by the health body in relation to that employee. The information was withheld under sections 40(2) and 44. The Commissioner’s decision is that the ICO has correctly applied sections 40(2) and 44 to the withheld information. He therefore does not require the ICO to take any steps to ensure compliance with the legislation.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/761266/fs_50447361.pdf

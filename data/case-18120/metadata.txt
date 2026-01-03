@@ -1,0 +1,6 @@
+Organisation: Bolton Council
+Date: 2014-01-14
+Sector: Local government
+Decision: FOI 40: Not upheld
+Abstract: The complainant submitted a request to Bolton Council (the Council) for the names of the five councillors who had received reminders for non-payment of council tax since May 2011 (two of these councillors had also received court summons for non-payment). The Council refused to disclose the names of the five councillors on the basis of section 40(2) of FOIA (the personal data exemption). In the particular circumstances of this case the Commissioner is satisfied that disclosure of the names of the five councillors would be unfair and breach the first data protection principle of the Data Protection Act. The names are therefore exempt from disclosure on the basis of section 40(2) of FOIA. Information Tribunal appeal GIA/4597/2014 allowed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/939678/fs_50499885.pdf

@@ -1,0 +1,6 @@
+Organisation: NHS Litigation Authority
+Date: 2006-09-27
+Sector: Health
+Decision: FOI 40: Not upheld
+Abstract: The complainant made a request for the name and address of the public authority staff member who had made a specific decision in the processing of her case with them.  The public authority refused this information citing the exemption provided at section 40 of the Act for personal data.  The Commissioner’s decision is to uphold the public authority’s application of section 40 to withhold the information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/381052/FS50085780_DN.pdf

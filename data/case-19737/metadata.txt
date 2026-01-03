@@ -1,0 +1,6 @@
+Organisation: Portsmouth City Council
+Date: 2012-08-16
+Sector: Local government
+Decision: FOI 40: Not upheld, FOI 41: Upheld
+Abstract: The complainant has requested information relating to a complaint about a specific councillor made to the Standards Assessment Sub-Committee. Portsmouth City Council (‘the council’) relied on the exemption at section 41(1) of the FOIA that the information cannot be disclosed as it would constitute an actionable breach of confidence. The Commissioner’s decision is that the council incorrectly withheld the information under section 41(1) of the FOIA. However, despite the council not citing the exemption for personal data at section 40(2) of the FOIA, the Commissioner‘s decision is that the personal data exemption applies and therefore the requested information should not be disclosed. The Commissioner does not require any steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/753034/fs_50440932.pdf

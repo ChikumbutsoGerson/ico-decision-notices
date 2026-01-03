@@ -1,0 +1,6 @@
+Organisation: Ofqual
+Date: 2013-09-24
+Sector: Education
+Decision: FOI 31: Not upheld, FOI 42: Not upheld
+Abstract: The complainant has requested a copy of documents and other information relating to an investigation by the Office of Qualifications and Examinations Regulation (“Ofqual”) concerning a complaint she had made. Ofqual provided some of the information requested. However it applied section 42 of the FOIA to correspondence regarding legal advice and it applied section 31(1)(g) by virtue of 31(2)(c) to two withheld letters which were submitted during the course of the investigation. The Commissioner’s decision is that Ofqual has correctly applied section 42 to the withheld legal advice and it has correctly applied section 31(1)(g) and 31(2)(c) to the two withheld letters. He does not require any further steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/902928/fs_50494432.pdf

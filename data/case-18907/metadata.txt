@@ -1,0 +1,6 @@
+Organisation: Essex County Council
+Date: 2013-05-16
+Sector: Local government
+Decision: FOI 40: Not upheld
+Abstract: complainant has requested a copy of a report considered by Essex County Council’s (the council) Standards Committee in relation to the suspension of a named councillor, and the minutes of the decision. The council provided the complainant with access to the publically available minutes of the decision but with regard to the report it refused the request, relying on section 40(2) as the information was personal data and it would be unfair to disclose it. The council also stated that in the event that section 40(2) did not apply to any of the requested information, it considered that section 41 also applied. The Commissioner’s decision is that the council has correctly applied section 40(2) to the outstanding withheld information. The Commissioner does not therefore require the council to take any steps in this case.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/833002/fs_50468300.pdf

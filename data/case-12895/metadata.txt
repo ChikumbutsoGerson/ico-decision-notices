@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service
+Date: 2018-01-15
+Sector: Other
+Decision: FOI 12: Not upheld, FOI 16: Not upheld
+Abstract: In four requests, the complainant requested particular communications and documents. The Financial Ombudsman Service (FOS) appeared to aggregate the requests, refusing to comply with them as to do so would exceed the appropriate cost/time limit provided at section 12(1) of the FOIA. The Commissioner’s decision is that FOS: is correct to aggregate the requests and was entitled to rely on section 12(1) of the FOIA, and offered the complainant adequate advice and assistance under section 16(1). The Commissioner does not require FOS to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2173084/fs50692855.pdf

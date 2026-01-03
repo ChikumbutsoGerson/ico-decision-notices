@@ -1,0 +1,6 @@
+Organisation: City of York Council
+Date: 2015-03-23
+Sector: Local government
+Decision: EIR 12(5)(b): Not upheld
+Abstract: The complainant has requested legal advice regarding the trial closure of a bridge in the centre of York to private motor vehicles. The City of York Council (the Council) withheld the legal advice under section 42 of FOIA, on the basis that it was subject to legal professional privilege. During the course of his investigation the Council advised the Commissioner that it believed the request should have been dealt with under the EIR. It therefore withdrew its application of section 42 and now cited regulation 12(5)(b) – course of justice, as its basis for refusing the request. The Commissioner’s decision is that the advice does attract legal professional privilege and its disclosure would have an adverse effect on the course of justice. The Council is entitled to refuse the request under regulation 12(5)(b). The Commissioner does not require the Council to take any further action in this matter.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1043618/fer_0561530.pdf

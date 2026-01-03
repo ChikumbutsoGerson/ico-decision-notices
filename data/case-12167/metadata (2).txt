@@ -1,0 +1,6 @@
+Organisation: NHS England
+Date: 2018-08-02
+Sector: Health
+Decision: FOI 21: Not upheld, FOI 43: Not upheld
+Abstract: The complainant has requested rent, lease and ownership information about properties housing GP practices in Birmingham. NHS England (NHSE) provided a link to where some relevant information is published. It withheld other information under section 41(1) of the FOIA (information provided in confidence) and section 43(2) (commercially sensitive information). During the investigation, NHSE withdrew its reliance on section 41(1) with regard to some of the information and applied section 21(1) to this information (information already accessible to the applicant). The Commissioner’s decision is as follows: The information requested in requests 5 and 6 is exempt information under section 21(1). NHSE is correct to withhold the information requested in requests 1, 4 and 7 under section 43(2) and the public interest favours maintaining the exemption. The Commissioner does not require the public authority to take any steps to ensure compliance with the legislation.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2259564/fs50717561.pdf

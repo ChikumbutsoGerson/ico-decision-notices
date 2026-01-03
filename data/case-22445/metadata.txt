@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2009-10-21
+Sector: Central government
+Decision: FOI 17: Upheld, FOI 44: Not upheld
+Abstract: The complainant’s request was handled by the Freedom of Information department and a response was sent withholding the information citing section 44 of the Freedom of Information 2000 Act (“the Act”). The public authority later clarified that it was relying specifically on section 44(2) to neither confirm nor deny if the requested information was held. The public authority argued that section 23 of the Commissioners for Revenue and Customs Act 2005 gave it an absolute exemption from the duty to confirm or deny. The Commissioner finds that the statutory bar was correctly applied and agrees with the public authority’s reliance on section 44(2). The Commissioner recorded some procedural breaches of the Act. This decision notice is currently under appeal to the Information Tribunal.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/489440/FS_50238448.pdf

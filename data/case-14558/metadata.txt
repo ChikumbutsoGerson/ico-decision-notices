@@ -1,0 +1,6 @@
+Organisation: Local Government Ombudsman
+Date: 2016-09-21
+Sector: Central government
+Decision: EIR 12(5)(d): Not upheld, FOI 44: Not upheld
+Abstract: The complainant has requested information about his complaint about a particular planning matter.  The Local Government Ombudsman (LGO) has withheld some information under section 44(1)(a) of the FOIA (prohibitions on disclosure).  It considers that section 40(2) (third person personal data) and section 42 (legal professional privilege) would also apply to this information.  The LGO has withheld other information under regulation 12(5)(d) (confidentiality of proceedings). The Commissioner’s decision is that the LGO has correctly applied section 44(1)(a) to some of the information it is withholding.   The Commissioner is satisfied that the remainder of the withheld information engages regulation 12(5)(d) of the EIR and that the public interest favours maintaining this exception. The Commissioner does not require the LGO to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1625062/fs50626270.pdf

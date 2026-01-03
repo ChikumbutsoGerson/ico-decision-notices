@@ -1,0 +1,6 @@
+Organisation: Hampshire Probation Board
+Date: 2010-04-26
+Sector: Police and criminal justice
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested from Hampshire Probation Board (HPB) the age, grade and pay scale of an individual who was granted early retirement. Hampshire Probation Area (HPA) responded on behalf of HPB and stated that the information requested was the personal data of the individual concerned and was exempt from disclosure under section 40(2) of the Freedom of Information Act 2000 (the Act). The Commissioner finds that the information requested is the personal data of the individual concerned as it is sufficient to identify them when considered with other information in the public domain. Furthermore, the Commissioner finds that disclosure of this information would be unfair under the Data Protection Act 1998 (the DPA) and it is therefore exempt under section 40(2) of the Act.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/528346/FS_50275054.pdf

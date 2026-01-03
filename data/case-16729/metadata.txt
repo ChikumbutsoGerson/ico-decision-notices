@@ -1,0 +1,6 @@
+Organisation: Derby Hospitals NHS Foundation Trust
+Date: 2015-01-22
+Sector: Health
+Decision: FOI 40: Partly upheld, FOI 41: Upheld, FOI 42: Partly upheld
+Abstract: The complainant has requested the full PFI contract and associated documentation between Derby Hospitals NHS Trust and Derby Healthcare Plc. Derby Hospitals NHS Trust provided the complainant with some information but withheld some information under section 40(2), section 41(1) and section 42(1) of the Freedom of Information Act (FOIA). The Commissioner’s decision is that the Trust has correctly applied section 40(2) and section 42(1) FOIA. The Trust incorrectly applied section 41(1) FOIA. The Commissioner requires the public authority to disclose the information withheld under section 41(1) FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1043149/fs_50537207.pdf

@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2012-10-23
+Sector: Central government
+Decision: FOI 44: Not upheld
+Abstract: The complainant requested information about Inland Revenue advice concerning tax liabilities of the Sovereign and the Duke and Duchy of Cornwall. HMRC withheld the information under s44(1)(a), s42(1) and s35(1)(c) FOIA. The Commissioner’s decision is that the information is exempt from disclosure under s44(1)(a). The Commissioner requires no steps to be taken. Information Tribunal appeal number EA/2012/0241 withdrawn.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/768616/fs_50444734.pdf

@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2011-08-22
+Sector: Central government
+Decision: FOI 42: Not upheld
+Abstract: As a follow on to a previous information request about a tax avoidance scheme referred to in Budget Note 66, the complainant requested information from HM Revenue &amp; Customs (HMRC) relating to the use of retrospective legislation that was first broached at a meeting on 1 November 2007. HMRC refused the request citing sections 35(1)(a) and 42(1) of the Act and during the Commissioner’s investigation, introduced section 40(2) in respect of certain junior officials named in the withheld information. The Commissioner has concluded that all of the information is exempt under section 42(1) and has therefore not considered the application of sections 35(1)(a) and 40(2).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/636344/fs_50323899.pdf

@@ -1,0 +1,6 @@
+Organisation: Information Commissioner's Office
+Date: 2018-06-27
+Sector: Other
+Decision: FOI 44: Not upheld
+Abstract: The complainant made a Freedom of Information request to the ICO for correspondence with the Home Office regarding its handling of FOI requests. The ICO disclosed some of the requested information but also withheld some information under the exemptions in section 44 (prohibitions on disclosure), section 31 (law enforcement) and section 40 (personal information). The Commissioner’s decision is that the section 44 exemption applies to all of the withheld information and the ICO dealt with the request in accordance with FOIA. The Commissioner requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2259334/fs50721508.pdf

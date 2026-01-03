@@ -1,0 +1,6 @@
+Organisation: Office of Gas and Electricity Markets (Ofgem)
+Date: 2006-05-08
+Sector: Other
+Decision: FOI 44: Not upheld
+Abstract: The complainant's request for complete and unabridged information on the accuracy of domestic and non-domestic meters was refused under section 44 of the Act (prohibitions on disclosure). The public authority argued that section 105 of the Utilities Act 2000 provided a statutory bar on disclosing the information, and after a careful review of the relevant statutes and submissions received from both parties the Commissioner has agreed with Ofgem that the statutory prohibition cited was applicable. The information is therefore exempt under section 44.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/367724/DECISION_NOTICE_FS50070198.pdf

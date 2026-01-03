@@ -1,0 +1,6 @@
+Organisation: Charity Commission
+Date: 2011-11-15
+Sector: Local government
+Decision: FOI 31: Not upheld, FOI 32: Not upheld
+Abstract: The complainant requested information held by the Charity Commission regarding an investigation into a particular charity. The Charity Commission refused the request under sections 21 (available accessible by other means), 31 (law enforcement), 32 (inquiries), and 40 (personal data). The Information Commissioner’s decision is that the Charity Commission correctly applied section 32 to most of the information it withheld and that it correctly applied section 31 to the remainder of the withheld information. The Information Commissioner (“the Commissioner”) does not therefore require the Charity Commission to take any steps in relation to this complaint.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/672282/fs_50382270.pdf

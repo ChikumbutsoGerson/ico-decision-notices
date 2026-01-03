@@ -1,0 +1,6 @@
+Organisation: Ministry of Justice
+Date: 2017-11-06
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 12: Not upheld, FOI 16: Upheld
+Abstract: The complainant requested statistical information relating to the number of people convicted of particular types of offence who had been released by the Parole Board having completed a specific accredited programme. The Ministry of Justice (MoJ) ultimately confirmed that it held information within the scope of the request but that it could not be provided without exceeding the costs limit under section 12 of the FOIA (cost of compliance exceeds appropriate limit). The Commissioner’s decision is that the MoJ correctly applied section 12(1) to the requested information. However, she found breaches of section 10(1) (time for compliance) and section 16(1) (duty to provide advice and assistance) of the FOIA. She does not require any steps to be taken as a result of this decision.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2172726/fs50667220.pdf

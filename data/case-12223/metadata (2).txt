@@ -1,0 +1,6 @@
+Organisation: Mid and East Antrim Borough Council
+Date: 2018-07-18
+Sector: Local government
+Decision: EIR 12(4)(d): Not upheld, EIR 13: Partly upheld, EIR 5: Not upheld
+Abstract: The complainant requested information about a Public Rights of Way investigation. Mid and East Antrim Borough Council (‘the Council’) provided some information but withheld other information under section 31 of the FOIA. The Commissioner’s decision is that the request should have been handled under the EIR. The Commissioner has found that some of the withheld information constitutes the complainant’s own personal data and therefore exempt under regulation 5(3) of the EIR, the Council correctly applied regulation 12(4)(d) to other information and the Council correctly withheld some information under regulation 13 whilst having misapplied it to other information. The Commissioner requires the Council to disclose the documents withheld under regulation 13, with the exception of any third party personal data relating to members of the public or junior officials contained within them.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2259478/fs50688082.pdf

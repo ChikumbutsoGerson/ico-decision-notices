@@ -1,0 +1,6 @@
+Organisation: Information Commissioner
+Date: 2011-03-10
+Sector: Other
+Decision: FOI 31: Not upheld
+Abstract: The complainant requested a copy of the Information Commissioner’s Office’s (ICO) Enforcement Referral Log. This was disclosed by the ICO with certain information redacted under section 31(1)(g) by virtue sections 31(2)(a) and (c) of the Freedom of Information Act 2000 (the Act). The redacted information comprised of live enforcement cases from 2007 where disclosure would be likely to prejudice the ICO’s regulatory functions and all cases (whether live or not) where disclosure of the information provided by the public authority would be likely to prejudice the open dialogue of relevant enforcement issues. The Commissioner finds that the exemption in section 31(1)(g) is engaged and the public interest in maintaining it outweighs the public interest in disclosure.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/594790/fs_50271526.pdf

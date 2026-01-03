@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2012-07-30
+Sector: Central government
+Decision: FOI 12: Not upheld, FOI 16: Upheld, FOI 17: Upheld
+Abstract: The complainant has requested information from HM Revenue &amp; Customs (HMRC) relating to responses it sent to subject access requests (SARs) made under the Data Protection Act 1998 (DPA). The Commissioner’s decision is that HMRC correctly applied section 12(1) of the FOIA to the request. However, he also finds that it breached section 16 by failing to provide advice and assistance and section 17 by failing to communicate to the complainant its reason for refusing the request. The Commissioner does not require HMRC to take any steps with regard to this case.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/743332/fs_50432695.pdf

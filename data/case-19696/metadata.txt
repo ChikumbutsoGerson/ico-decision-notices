@@ -1,0 +1,6 @@
+Organisation: NHS North Yorkshire and York Primary Care Trust
+Date: 2012-09-04
+Sector: Health
+Decision: FOI 17: Upheld, FOI 40: Not upheld
+Abstract: The complainant requested information regarding allegations made against a GP at a practice in Richmond, North Yorkshire.  The NHS North Yorkshire &amp; York Primary Care Trust (“the Trust”) disclosed the majority of the requested information, however it withheld the remainder, citing sections 30, 31 and 40 of FOIA as a basis for non-disclosure.  The Commissioner’s decision is that section 40(2) by virtue of section 40(3)(a)(i) applies to the entirety of the withheld information.  Therefore the Commissioner orders no steps to be taken. The Commissioner also finds that the Trust breached section 17(1) of FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/758130/fs_50430137.pdf

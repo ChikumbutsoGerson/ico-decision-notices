@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service
+Date: 2014-09-15
+Sector: Other
+Decision: FOI 12: Not upheld, FOI 16: Partly upheld
+Abstract: The complainant requested the training material provided to adjudicators on Payment Protection Insurance (PPI) adjudication. The Financial Ombudsman Service (FOS) refused the request under section 12 on the basis that the cost of locating all the information would exceed the appropriate limit. The Commissioner’s decision is that the FOS was entitled to rely on section 12 to refuse the request.  However the Commissioner is not satisfied that the FOS advised the complainant whether there was any information which could be provided within the appropriate limit, and if so, how to refine his request to capture that information. This is a breach of the duty to provide advice and assistance under section 16. The Commissioner requires the public authority to provide appropriate advice and assistance.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1039134/fs_50544998.pdf

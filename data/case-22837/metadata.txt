@@ -1,0 +1,6 @@
+Organisation: Commissioner of the Metropolitan Police Service
+Date: 2008-09-24
+Sector: Police and criminal justice
+Decision: FOI 1: Upheld, FOI 17: Upheld, FOI 30: Upheld
+Abstract: The complainant requested all information held by the public authority relating to the discovery of a body in January 2006. The public authority initially refused the request under section 32 (court records) and stated that all relevant information had been passed to the Coroner. Following the intervention of the Commissioner, the public authority issued a reconsidered response in which it refused the request under sections 30 (investigations), 38 (health and safety), 40 (personal information) and 44 (statutory prohibition). The Commissioner finds that the public authority was correct in refusing the request under section 30. As this applies to the information falling within the scope of the request in its entirety, no conclusion was formed in relation to the other exemptions cited by the public authority.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/447692/FS_50124180.pdf

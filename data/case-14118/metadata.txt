@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service
+Date: 2017-02-02
+Sector: Other
+Decision: FOI 12: Not upheld, FOI 16: Not upheld
+Abstract: In a two part request, the complainant has requested information about complaints to the Financial Ombudsman Service (FOS).  FOS says that section 12(2) of the FOIA applies to part 1 of the request as the cost of confirming whether it holds the requested information would exceed the appropriate limit.  FOS released information in response to part 2 of the request. The Commissioner’s decision is that FOS has correctly applied section 12(2) to part 1 of the request.  The Commissioner also considers that FOS has complied with its obligation under section 16 to offer advice and assistance to the complainant. The Commissioner does not require the public authority to take any steps. Information Tribunal appeal EA/2017/0034 dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2013407/fs50641740.pdf

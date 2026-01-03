@@ -1,0 +1,6 @@
+Organisation: East Sussex Hospitals NHS Trust
+Date: 2006-06-30
+Sector: Health
+Decision: FOI 40: Not upheld
+Abstract: The complainant made a request for all information held in relation to complaints about various medical professionals and employees of the Trust. The Trust explained that information on some of the individuals was exempt under section 40. The Commissioner decided that the information requested constituted personal data, some of it being sensitive personal data, about various patients who made complaints to the Trust and disclosure would be in breach of the Data Protection Act. The Commissioner has decided that section 40 was applied correctly to the information sought by the complainant. However he has decided that the Trust failed to comply with s.10 and s.17 of the Act.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/370762/FS_50071494 DN.pdf

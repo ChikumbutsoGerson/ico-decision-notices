@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2012-09-12
+Sector: Central government
+Decision: FOI 1: Partly upheld, FOI 12: Not upheld, FOI 16: Not upheld
+Abstract: The complainant has requested information from HM Revenue &amp; Customs (“HMRC”) relating to responses it sent to subject access requests (“SAR”) made under the Data Protection Act 1998 (the “DPA”) and when those were delivered within certain timescales. HMRC refused to deal with this request, stating that to comply with it would exceed the cost limit under section 12 of the FOIA. The Commissioner’s decision is that HMRC has correctly applied section 12(1) to the request. However, he finds that HMRC breached section 1 of the FOIA by not confirming that it held information which was relevant to the request within the statutory time for compliance. The Commissioner does not require HMRC to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/763716/fs_50456092.pdf

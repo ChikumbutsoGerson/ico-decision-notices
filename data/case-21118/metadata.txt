@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2011-06-09
+Sector: Central government
+Decision: FOI 21: Upheld
+Abstract: The complainant asked Her Majesty’s Revenue and Customs (the “public authority”) to provide information about VAT liability of UK-based businesses which undertake betting exchange transactions for third parties. The public authority withheld the information using the exemptions in sections 31(1) (law enforcement), 42(1) (legal professional privilege) and 44(1) (statutory prohibition) of the Freedom of Information Act (the “Act”). During the investigation the public authority introduced the exemption in section 21 in respect of a small amount of the information. The Commissioner concludes that it is not engaged as the public authority did not apprise the complainant that the information concerned was available to him. In respect of the remaining information the Commissioner’s decision is that the exemption in section 44 is properly engaged. He has not therefore considered the applicability of the other exemptions.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/627594/fs_50372982.pdf

@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2008-10-22
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 44: Not upheld
+Abstract: The complainant requested copies of the information HMRC holds in relation to the civil action it instigated against KPMG concerning its administration of Leeds United, specifically the information formally served into the court. Although HMRC confirmed to the complainant that it held this information, it considered it to be exempt from disclosure on the basis of section 44(1)(a) of the Act because of the prohibition on disclosure provided by the Commissioners for Revenue and Customs Act 2005. The Commissioner has concluded that the requested information is exempt on the basis of section 44(1)(a). However, the Commissioner has concluded that HMRC breached sections 10(1) and 17(1) of the Act by failing to provide the complainant with a refusal notice within 20 working days of his request. Information Tribunal appeal number (EA/2008/0091) has been dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/451220/FS_50181641.pdf

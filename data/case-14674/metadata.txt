@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2016-08-16
+Sector: Central government
+Decision: FOI 23: Not upheld, FOI 24: Not upheld
+Abstract: The complainant requested information relating to individuals who had returned to the UK after fighting for terrorist groups in Iraq and Syria. The Home Office refused to confirm or deny whether it held information within the scope of this request and cited the exemptions provided by sections 23(5) (information relating to, or supplied by, security bodies) and 24(2) (national security) of the FOIA. The Commissioner’s decision is that sections 23(5) and 24(2) were cited correctly so the Home Office was not obliged to confirm or deny whether the requested information was held.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1624857/fs50626814.pdf

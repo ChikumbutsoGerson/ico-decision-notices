@@ -1,0 +1,6 @@
+Organisation: NHS Improvement
+Date: 2017-01-05
+Sector: Health
+Decision: FOI 31: Not upheld
+Abstract: The complainant has requested information regarding the provision of primary medical services at Sudbury Primary Care Centre.  NHS Improvement holds information falling within the scope of the request and is withholding it under section 31(1)(g) of the FOIA (prejudice to the exercise of a public authority’s functions). The Commissioner’s decision is that the requested information is exempt from disclosure under section 31(1)(g) and that the public interest favours maintaining this exemption. The Commissioner does not require the public authority to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1625660/fs50643575.pdf

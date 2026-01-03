@@ -1,0 +1,6 @@
+Organisation: Medicines and Healthcare Products Regulatory Agency
+Date: 2018-02-15
+Sector: Health
+Decision: FOI 43: Not upheld
+Abstract: The complainant has requested correspondence between a named individual and the Medicines and Healthcare Products Regulatory Agency (MHRA) along with any records of meetings between the parties. The MHRA identified 27 emails containing information relevant to the request but considered that information in them was exempt on the basis of section 43(2). The Commissioner’s decision is that the MHRA has correctly applied the provisions of section 43(2) to withhold information within the emails. However, she finds there is information that the MHRA itself has identified which does not engage the exemption and this should be disclosed. The Commissioner requires the public authority to disclose redacted copies of the emails providing the information which does not engage the section 43(2) exemption and is not personal data.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2258224/fs50690676.pdf

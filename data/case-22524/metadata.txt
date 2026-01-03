@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2009-09-01
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 31: Upheld
+Abstract: The complainant requested information from HMRC about the impact of Missing Trader Intra-Community fraud. Some information was provided but the remainder was withheld by virtue of section 31(1)(d).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/481992/FS_50201305.pdf

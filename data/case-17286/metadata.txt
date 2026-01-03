@@ -1,0 +1,6 @@
+Organisation: Long Sutton Parish Council
+Date: 2014-08-18
+Sector: Local government
+Decision: FOI 17: Upheld, FOI 40: Not upheld
+Abstract: The complainant has requested details of three PAYE/NI payments to HRMC which were made between 2009 and 2013. Long Sutton Parish Council (the “Council”) provided three redacted HMRC statements. It later explained to the Commissioner that the withheld data is third party personal data. The Commissioner’s decision is that the Council has correctly applied section 40(2) to the withheld information in this case. However in failing to provide a valid refusal notice the Council is in breach of section 17 of the FOIA. No steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1023118/fs_50534720.pdf

@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2012-06-25
+Sector: Central government
+Decision: FOI 31: Not upheld
+Abstract: The complainant requested information regarding the frequency of random checks on applications for passports. Though it held the information, the Home Office relied on sections 31(1)(a) and (e) of FOIA not to communicate it to him. These provide that information can be withheld where disclosure would or would be likely to prejudice the prevention and detection of crime and the operation of immigration controls. The Commissioner’s decision is that the exemption afforded by section 31(1)(a) is engaged and the public interest test favoured the maintenance of the exemption.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/736374/fs_50432815.pdf

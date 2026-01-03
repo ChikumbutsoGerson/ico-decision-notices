@@ -1,0 +1,6 @@
+Organisation: London Borough of Southwark
+Date: 2013-01-31
+Sector: Local government
+Decision: FOI 40: Not upheld, FOI 41: Upheld, FOI 42: Not upheld
+Abstract: The complainant has requested a copy of a report (“the report”) prepared by a named officer of Southwark Council (“the council”) following representations made by a member of its staff acting as a whistleblower. The Information Commissioner (the Commissioner) decided that the council correctly withheld some information relying on the exemptions in section 42(1) FOIA (legal professional privilege) and  section 40(1) FOIA (personal information). The council incorrectly withheld further information relying on the exemption in section 41(1) FOIA (information obtained in confidence). He did not find it necessary to consider the council’s application of the section 40(2) exemption. The Commissioner requires the council to disclose the report in full but redacting the information listed in the annex to this decision.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/790960/fs_50444438.pdf

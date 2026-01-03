@@ -1,0 +1,6 @@
+Organisation: Health and Safety Executive
+Date: 2011-03-28
+Sector: Other
+Decision: FOI 1: Not upheld
+Abstract: The complainant requested a copy of the public authority’s report into an accident involving their client. Although some information was provided to the complainant under the Data Protection Act 1998 (the “DPA”), the public authority refused to provide some information on the grounds that it was exempt under section 30(1)(b) of the Freedom of Information Act 2000 (the “Act”). It also stated that it no longer held some emails that were referred to in documentation relating to its investigation into the accident. After investigating the case the Commissioner found that the withheld information was actually the personal data of the complainant’s client. This information is therefore exempt from disclosure under the Act under section 40(1), and should instead be considered for disclosure under the DPA. In relation to the outstanding emails identified by the complainant, the Commissioner found that this information was not held by the public authority at the time of the request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/603610/fs_50347198.pdf

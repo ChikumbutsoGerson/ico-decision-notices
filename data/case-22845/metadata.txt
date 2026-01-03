@@ -1,0 +1,6 @@
+Organisation: Child Support Agency
+Date: 2008-09-11
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 40: Not upheld
+Abstract: The complainant requested the name and address of the solicitor who had provided advice to the Child Support Agency (the CSA) in relation to an application for a special payment referral.  The CSA provided the name of the corporate section in which the solicitor worked and its address, but refused to disclose the actual name of the solicitor citing the exemptions at sections 36(2)(c) and 38 of the Act.  During the Commissioner’s investigation the public authority also cited the exemption at section 40(2) of the Act.  The Commissioner finds that the information is the personal data of the solicitor, the disclosure of which would breach the first data protection principle.  Accordingly, the Commissioner finds that the public authority applied the Act appropriately in citing the section 40(2) exemption.  However, the Commissioner decided that the authority initially breached sections 10 and 17 of the Act.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/448476/FS_50156539.pdf

@@ -1,0 +1,6 @@
+Organisation: UK Border Agency
+Date: 2011-10-03
+Sector: Central government
+Decision: FOI 1: Upheld, FOI 31: Not upheld
+Abstract: The complainant requested information regarding instructions given to the UK Border Agency (UKBA) by the Police to stop and question people when entering the UK. UKBA initially refused to disclose the requested information in reliance of section 31(1)(e) of the Act, on the basis that its disclosure would be likely to prejudice the operation of immigration controls. During the course of the Commissioner’s investigation the UKBA determined that it should primarily rely on section 31(1)(a) in order to withhold the requested information. It considered that its disclosure would be likely to prejudice the prevention and detection of crime. The Commissioner has decided that section 31(1)(a) is correctly applied to the information sought by the complainant and that the balance of public interest lies in favour of the maintaining this exemption. In not confirming whether the requested information was held in its refusal notice, UKBA breached section 1(1)(a) of the Act. Information Tribunal appeal EA/2011/0256 withdrawn.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/659052/fs_50352209.pdf

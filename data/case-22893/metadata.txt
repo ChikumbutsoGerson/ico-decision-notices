@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2008-07-10
+Sector: Central government
+Decision: FOI 1: Not upheld, FOI 1: Upheld, FOI 12: Not upheld
+Abstract: e complainant requested statistical information from Her Majesty’s Revenue and Customs (HMRC) regarding tax credit claims. HMRC responded explaining that the requested information was not held as it did not collate the statistical information requested. The Commissioner has investigated and found that the information is held but that to comply with the request would exceed the cost limit.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/444752/FS_50174489.pdf

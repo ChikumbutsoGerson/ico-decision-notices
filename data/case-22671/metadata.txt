@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2009-03-31
+Sector: Other
+Decision: FOI 17: Upheld, FOI 40: Not upheld
+Abstract: The complainant asked the British Broadcasting Corporation (the BBC) for information about the number of TV licenses that were collected for a number of specific addresses in his immediate neighbourhood, including his own. The public authority withheld the information, citing the exemption contained in sections 40 (1) and (2) of the Freedom of Information Act 2000 (“the Act”). The BBC confirmed to the requester that, under the Data Protection Act 1998 (“the DPA”), it was required to supply them with their personal information and would do so upon payment of an administration fee.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/462294/FS_50165472.pdf

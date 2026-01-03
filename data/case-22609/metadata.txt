@@ -1,0 +1,6 @@
+Organisation: Kent Police
+Date: 2009-06-24
+Sector: Police and criminal justice
+Decision: FOI 17: Upheld, FOI 40: Not upheld
+Abstract: The complainant requested the details of complaints made about two named police officers. The public authority refused to confirm or deny whether it held information falling within the scope of this request and cited the exemption provided by section 40(5)(b)(i). The Commissioner finds that confirmation or denial would disclose personal data and that the disclosure of this personal data would be in breach of the first data protection principle. The exemption provided by section 40(5)(b)(i) is, therefore, engaged and the public authority is not required to take any steps. Information Tribunal appeal number EA/2009/0057 has been dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/471408/FS_50210434.pdf

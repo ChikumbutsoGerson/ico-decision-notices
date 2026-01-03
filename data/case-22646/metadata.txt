@@ -1,0 +1,6 @@
+Organisation: Buckinghamshire Council
+Date: 2009-05-18
+Sector: Local government
+Decision: FOI 10: Partly upheld, FOI 16: Not upheld, FOI 17: Not upheld
+Abstract: The complainants requested data and studies/reports/analyses about the operation of the 11+ system in Buckinghamshire schools. The Council provided some information but refused to provide raw data on the grounds that it was third party personal information, the release of which would contravene the Data Protection Act (section 40(2)). It also provided some reports/analyses, but failed to confirm or deny whether or not it held any other similar information. The Commissioner decided that the Council was not entitled to rely on section 40(2) to withhold the requested data, where there were more than 5 pupils taking the 11+ test at the school. He also found that the Council did not hold any other studies/reports/analyses which fell within the terms of the information request. However, he found that the Council had committed a number of procedural errors, and was in breach of sections 1(1)(a), and 10(1), of the Act. Information Tribunal appeal number EA/2009/0048 withdrawn.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/467292/FS_50160381.pdf

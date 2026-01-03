@@ -1,0 +1,6 @@
+Organisation: Bristol NHS Primary Care Trust
+Date: 2006-04-10
+Sector: Health
+Decision: FOI 10: Upheld
+Abstract: The complainants requested a copy of CCTV footage relating to an alleged incident of vandalism in one of the PCT's car parks. The trust refused access to the information under section 40 of the Act, stating that it was personal data and release would breach the data protection principles. The Commissioner then investigated the nature and purpose of the CCTV cameras involved and reviewed the CCTV footage itself. Having done this, it was decided that the images were personal data and their disclosure would breach the first data protection principle, and so the exemption applied was held to be valid. As a result the Decision Notice does not identify any steps to be taken; however, when first refusing the complainants' request for information the PCT did not respond within 20 working days, and the Commissioner has therefore found that this breached section 10 of the Act.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/365176/DECISION_NOTICE_FS50066908.pdf

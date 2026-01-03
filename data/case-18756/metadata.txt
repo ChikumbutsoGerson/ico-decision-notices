@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2013-07-10
+Sector: Central government
+Decision: FOI 17: Upheld, FOI 31: Not upheld
+Abstract: The complainant requested figures for each of the past five years about the number of counterfeit goods seized at the UK borders and action taken against individuals importing them. HO provided some information but also withheld some information relying on section 31(1)(a) FOIA and the associated public interest balancing test. Before the Commissioner, HO additionally relied upon the section 31(1)(b) exemption. The Commissioner’s decision is that HO correctly relied on the exemptions in section 31(1)(a) and (b) FOIA and decided correctly that the balance of the public interest lay in maintaining the exemptions. HO breached section 17(1)(b) in not relying on section 31(1)(b) earlier. The Commissioner does not require HO to take any action to comply with the legislation.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/883132/FS50486054.pdf

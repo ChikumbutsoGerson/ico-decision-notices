@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2010-08-05
+Sector: Other
+Decision: FOI 3: Not upheld
+Abstract: The complainant made a request to the BBC for a series of statistical information relating to annual payments made by its pension scheme and copies of all correspondence between the BBC’s human resources department and BBC Pension Trust relating to the financial state of the pension fund. The BBC responded that the statistical information was held on behalf of the BBC Pension Trust and therefore falls outside the definition of information held by a public authority under section 3(2)(a) of the Act. It also responded that it does not hold information falling within the scope of the request for correspondence. The Commissioner’s decision is that the BBC handled the request in accordance with the Act.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/550004/FS_50266932.pdf

@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2012-07-31
+Sector: Other
+Decision: FOI 31: Not upheld
+Abstract: The complainant has requested information as to whether the BBC undertakes surveillance aimed at detecting the unlicensed reception of live television broadcasts which are transmitted via the internet, and received by a person using a computer or similar device. The BBC withheld this information under section 31(a), (b), (d) and (g) and 31(2)(a) of the Freedom of Information Act 2000 (FOIA). The Commissioner’s decision is that the BBC has correctly applied section 31(1)(a), (b), (d) and (g) with subsection 31(2)(a) in this case. Information Tribunal appeal number EA/2012/0168 dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/743038/fs_50431580.pdf

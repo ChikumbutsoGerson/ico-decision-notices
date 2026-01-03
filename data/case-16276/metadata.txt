@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2015-06-09
+Sector: Central government
+Decision: FOI 31: Not upheld
+Abstract: The complainant requested a document titled “Country Returns Documentation Guide” that lists the documentation requirements other countries have in place in order to accept the return of their citizens. The Home Office disclosed this document, but withheld some of the content under the exemption provided by section 31(1)(e) (prejudice to the operation of the immigration controls) of the FOIA. The Commissioner’s decision is that the Home Office cited section 31(1)(e) correctly and so it was not obliged to disclose the withheld content. Information Tribunal appeal EA/2015/0155 disposed of by consent order.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1431919/fs_50575601.pdf

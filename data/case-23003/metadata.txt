@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2008-02-25
+Sector: Central government
+Decision: FOI 17: Upheld
+Abstract: The complainant requested part of HMRC’s internal guidance on processing tax returns submitted by self-assessment taxpayers under the construction industry scheme. HMRC refused to provide a particular section of this guidance because it considered it to be exempt from disclosure on the basis of section 31(1)(d) (assessment or collection of any tax or duty). Having reviewed the withheld information the Commissioner has decided that HMRC appropriately relied upon section 31 when refusing to supply the information. However, the Commissioner has also concluded that HMRC breached section 17 by failing to provide the complainant with an adequate refusal notice within 20 working days of his request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/428680/FS_50138964.pdf

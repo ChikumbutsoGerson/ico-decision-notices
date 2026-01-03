@@ -1,0 +1,6 @@
+Organisation: London Borough of Tower Hamlets
+Date: 2011-09-12
+Sector: Local government
+Decision: EIR 5: Upheld, FOI 10: Upheld, FOI 12: Upheld, FOI 17: Upheld, FOI 44: Upheld
+Abstract: The complainant requested information relating to a development lease granted by the public authority. The public authority withheld the relevant information on the basis of section 44(1)(a) (statutory prohibition on disclosure) of the Act and also alternatively relied on the exception at regulation 12(5)(e) of the EIR. The Commissioner found that part of the information was environmental information. He however found both sections 44(1)(a) and regulation 12(5)(e) did not apply and further found the public authority in procedural breach of the Act and the EIR.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/649742/fs_50368614.pdf

@@ -1,0 +1,6 @@
+Organisation: Financial Conduct Authority
+Date: 2016-06-08
+Sector: Other
+Decision: FOI 21: Not upheld
+Abstract: The complainant has requested information about the names of companies with a particular consumer credit licence.  The Financial Conduct Authority (FCA) released information relating to firms to which the FCA has given interim permission.  It has applied the exemption at section 21(3) of the FOIA to information it holds about firms with full permission.  The FCA is withholding this information because it says it is already reasonably accessible to the complainant. The Commissioner’s decision is that the FCA has correctly applied section 21(3) to the withheld information.  He does not require the FCA to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1624370/fs50603373.pdf

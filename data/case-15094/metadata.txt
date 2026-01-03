@@ -1,0 +1,6 @@
+Organisation: London Fire Brigade
+Date: 2016-04-21
+Sector: Local government
+Decision: FOI 1: Not upheld, FOI 10: Upheld, FOI 17: Upheld
+Abstract: The complainant has requested details about fire officers who attended an address as a result of a 999 call. Following clarification, London Fire Brigade (“LFB”) refused to provide its officer’s details on the basis that to do so would breach section 40(2)(personal information) of the FOIA. However, during the course of the Commissioner’s investigation, LFB determined that it had no recorded information by which to identify the relevant officers and did not therefore hold the requested information. The Commissioner’s decision is that, on the balance of probabilities, no information is held. However, he does find procedural breaches regarding the handling of the request. No steps are required. Information Tribunal appeal GIA/0233/2017 (permission to appeal) refused. Information Tribunal appeal EA/2016/0122 dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1624056/fs_50606156.pdf

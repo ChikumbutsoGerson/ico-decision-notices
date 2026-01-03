@@ -1,0 +1,6 @@
+Organisation: Harlow Council
+Date: 2007-02-12
+Sector: Local government
+Decision: EIR 12: Not upheld
+Abstract: The complainant asked the public authority for a copy of legal advice supplied to it by its legal adviser in connection with a planning issue. The public authority withheld it under section 42 of the Freedom of Information Act 2000 claiming legal professional privilege and that the public interest in maintaining the exemption outweighed the public interest in disclosing the information. The Commissioner found that the requested information should have been considered under the Environmental Information Regulations 2004. Nevertheless the claim that the information was subject to legal professional privilege still applied and the information was exempt from disclosure by virtue of regulation 12(5)(b).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/392224/DECISION_NOTICE_FS50091315.pdf

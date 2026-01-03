@@ -1,0 +1,11 @@
+Organisation: Derbyshire County Council
+Date: 2015-04-13
+Sector: Local government
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested information from Derbyshire County Council (the council) regarding the purchase of a specific property. The council refused to provide some of the requested information relying on section 38 of the FOIA as disclosure would prejudice the health and safety of individuals. It also relied on section 41 as it considered that the information was confidential.
+
+
+
+
+In his role as dual regulator of both the FOIA and the Data Protection Act 1998 (the DPA), the Commissioner has a duty to protect personal data where necessary. He finds that the information in this case is personal data, and that the council should have applied section 40(2). His decision therefore is that although the council was correct to withhold the information, the reason for doing so is section 40(2) rather than section 38 or section 41. The Commissioner does not require the council to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1043747/fs_50567848.pdf

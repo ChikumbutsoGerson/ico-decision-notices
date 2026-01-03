@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2015-11-30
+Sector: Central government
+Decision: FOI 44: Not upheld
+Abstract: The complainant submitted a request to the public authority for information relating to the Department for Works and Pensions’ referral of a number of its off payroll contractors to the public authority for investigation following their failure to provide income tax assurances. The public authority disclosed some information relevant to the request. It however withheld some figures within the scope of the request in reliance on the exemptions at sections 31(1)(d) and 44(1)(a) FOIA. The Commissioner’s decision is that the public authority was entitled to rely on section 44(1)(a) to withhold the information described as “the disputed information” in this notice. No steps are required. Information Tribunal appeal EA/2015/0286 withdrawn.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1560319/fs_50579642.pdf

@@ -1,0 +1,6 @@
+Organisation: Yorkshire Water Ltd
+Date: 2015-12-03
+Sector: Private companies
+Decision: EIR 13: Upheld, EIR 5(2): Upheld
+Abstract: The complainant has requested access to databases listing properties at risk of low water pressure (DG2) and properties at risk of internal sewer flooding (DG5). Yorkshire Water Ltd applied the exception at regulation 13(1) EIR to the DG2 and DG5. The Commissioner’s decision is that Yorkshire Water Ltd has correctly withheld the requested information under the exception for personal data at regulation 13. It did not however provide its response within the statutory time for compliance, it therefore breached regulation 5(2) EIR. The Commissioner does not require any steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1560315/fer_0590277.pdf

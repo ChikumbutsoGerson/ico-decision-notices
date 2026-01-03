@@ -1,0 +1,6 @@
+Organisation: Bolton Council
+Date: 2009-12-02
+Sector: Local government
+Decision: FOI 42: Not upheld
+Abstract: On 18 May 2009 the complainant submitted a Freedom of Information request to Bolton Council (the ‘council’) for a copy of the legal advice documents it received in 2007 regarding its current parking regulations. Certain sections of this advice had been discussed at a public meeting. The council concluded that legal privilege had been waived in relation to these sections, and therefore disclosed them to the complainant. However, the council claimed that the rest of the legal advice was exempt from disclosure under section 42 of the Freedom of Information Act. At internal review, the council upheld its refusal to supply the withheld information on the basis of section 42(1). The Commissioner considers that the council was correct to cite section 42(1) and that the public interest favours maintaining the exemption.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/508648/FS_50263148.pdf

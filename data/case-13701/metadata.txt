@@ -1,0 +1,6 @@
+Organisation: Thames Valley Police
+Date: 2017-06-08
+Sector: Police and criminal justice
+Decision: FOI 30: Upheld, FOI 40: Upheld
+Abstract: The complainant has requested information about police attendance at a specific address from Thames Valley Police (“TVP”). TVP initially refused to confirm or deny holding this information citing sections 40(5) (personal information) and 30(3) (investigations and proceedings) as its basis for doing so. During the Commissioner’s investigation this was revised to 40(2) and 30(1). The Commissioner’s decision is that neither exemption is engaged and she requires TVP to either disclose the requested information or issue a fresh response which does not rely on either section 30 or 40.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2014291/fs50653763.pdf

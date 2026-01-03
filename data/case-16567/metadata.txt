@@ -1,0 +1,6 @@
+Organisation: General Medical Council
+Date: 2015-03-09
+Sector: Health
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested information relating to the performance assessment of a doctor carried out by the General Medical Council (GMC). During that assessment the complainant provided a statement which the doctor then commented on. It is the doctor’s comments on her statement that the complainant has requested. The GMC refused to provide the information under section 40(2) on the basis the comments constituted the personal data of the doctor and the disclosure would breach the principles of the Data Protection Act 1998 (DPA). The Commissioner’s decision is that section 40(2) is engaged and that the GMC was entitled to refuse the request. The Commissioner does not require the public authority to take any further action in this matter.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1043513/fs_50558655.pdf

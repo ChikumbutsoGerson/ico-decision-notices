@@ -1,0 +1,6 @@
+Organisation: Oakengates Town Council
+Date: 2012-10-04
+Sector: Local government
+Decision: FOI 17: Upheld, FOI 40: Not upheld
+Abstract: The complainant has requested information relating to the suspension of the former Town Clerk of Oakengates Town Council (the “council”).  The council refused the request, withholding the information under the exemptions for law enforcement, commercial interests and personal data. The Commissioner’s decision is that all the requested information  constitutes the personal data of a third party and that disclosure of the information would be unfair under the terms of the Data Protection Act 1998 (DPA).  He has concluded that the information is, therefore, exempt under section 40(2) of the FOIA. The Commissioner also finds that the council failed to issue a proper refusal notice. The Commissioner does not require the public authority to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/767146/fs_50440921.pdf

@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2009-11-03
+Sector: Other
+Decision: FOI 1: Not upheld
+Abstract: The complainant requested information relating to the BBC’s use of systems to block particular callers from going on air during ‘phone-in’ broadcasts. The BBC refused to comply with the requests under section 12 of the Act on the grounds that doing so would exceed the ‘appropriate limit’. However, in light of a recent decision by the High Court, the Commissioner’s decision is that the request fell outside the scope of the Act because it relates to information held for the purposes of journalism, art or literature. Therefore the BBC is not obliged to comply with Parts I to V of the Act.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/494438/FS_50188859.pdf

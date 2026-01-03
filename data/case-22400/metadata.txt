@@ -1,0 +1,6 @@
+Organisation: Financial Services Authority
+Date: 2009-11-03
+Sector: Other
+Decision: FOI 10: Upheld, FOI 44: Not upheld
+Abstract: The complainant requested information from the Financial Services Authority (FSA) about details concerning complaints provided to the FSA in 2006 and 2007 by the top 125 most complained about companies.  The FSA refused to disclose the requested information by virtue of the exemption in section 44 of the Act (‘prohibitions on disclosure’). The Commissioner has investigated and found that the requested information would be exempt by virtue of section 44(1)(a) of the Act.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/496594/FS_50212106.pdf

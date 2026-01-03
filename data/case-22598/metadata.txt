@@ -1,0 +1,6 @@
+Organisation: Heart of England NHS Foundation Trust
+Date: 2009-07-08
+Sector: Health
+Decision: FOI 10: Upheld, FOI 12: Not upheld, FOI 17: Upheld
+Abstract: The complainant requested the mortality figures for a (named Doctor). The public authority refused to comply with the request by virtue of the provisions of section 12(1) of the Act. The Commissioner finds the public authority correctly relied on section 12(1). He however also finds that the public authority in breach of section 10(1) for failing to inform the complainant it held the information requested within 20 working days, and 17(5) for failing to specify within 20 working days that it was not complying with the request by virtue of the provision at section 12(1).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/475034/FS_50209825.pdf

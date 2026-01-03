@@ -1,0 +1,6 @@
+Organisation: Surrey County Council
+Date: 2015-07-22
+Sector: Local government
+Decision: EIR 11(4): Upheld, EIR 13(5a): Not upheld
+Abstract: The complainant has requested an inspection report relating to a named business. Surrey County Council (the “Council”) refused to provide it under Regulation 13 (Unfair disclosure of personal data) and upheld this at internal review. The Commissioner’s decision is that the Council should have refused to confirm or deny whether it held the requested report under Regulation 13(5)(a). In failing to conduct an internal review within the statutory period it contravened the requirements of Regulation 11(4). No steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1432176/fer_0571497.pdf

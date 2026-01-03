@@ -1,0 +1,6 @@
+Organisation: London Borough of Ealing
+Date: 2012-01-30
+Sector: Local government
+Decision: FOI 36: Upheld
+Abstract: The complainant has requested a copy of Ealing Council’s (the “council”) report into the theft of a laptop, which led to the issuing of a Civil Monetary Penalty Notice by the Information Commissioner’s Office (“ICO”). The Commissioner’s decision is that the council has correctly applied the ‘prejudice to effective conduct of public affairs’ exemption to the report but that it wrongly concluded that the public interest in maintaining the exemption outweighed the public interest in disclosure. The Commissioner requires the public authority to disclose the withheld information to the complainant.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/690412/fs_50399720.pdf

@@ -1,0 +1,11 @@
+Organisation: Home Office
+Date: 2017-06-05
+Sector: Central government
+Decision: FOI 23: Not upheld, FOI 24: Upheld, FOI 31: Upheld, FOI 35: Upheld, FOI 36: Partly upheld, FOI 38: Upheld, FOI 40: Partly upheld
+Abstract: The complainant has requested copies of three sets of minutes from the Home Office (the “HO”). The HO refused to provide these citing sections  24(1) (national security), 31(1)(a) &amp; (b) (law enforcement) and 36(2)(b)(ii) (prejudice to effective conduct of public affairs) of the FOIA. It also refused to confirm or deny holding further information citing section 23(5) (security bodies). During the Commissioner’s investigation it added reliance on sections 35(1)(a) (formulation of government policy) and 38(1) (health and safety), it also revised its position regarding section 23(5) instead stating section 23(1).
+
+
+
+
+The Commissioner’s decision is that, where cited, section 23(1) is engaged. She finds sections 24(1), 31(1), 35(1) and 38(1) not to be engaged. As personal data falls within the remit of the investigation the Commissioner has also considered section 40(2) but found that it is only partially engaged. She finds that section 36(2) is engaged but that the public interest in maintaining the exemption is only partly met and that some of the information should be disclosed.  The Commissioner requires the public authority to disclose the information which is identified in a confidential annex.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2014244/fs50659118.pdf

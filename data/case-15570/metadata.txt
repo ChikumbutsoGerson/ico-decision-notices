@@ -1,0 +1,6 @@
+Organisation: NHS Business Services Authority
+Date: 2015-12-17
+Sector: Health
+Decision: FOI 30: Not upheld
+Abstract: The complainant made a freedom of information request to the NHS Business Services Authority (NHS BSA) for information relating to a specific NHS Protect report. The NHS BSA refused the request under the exemptions in section 30(1)(a)(i) (investigations) and section 40(2) (personal information). The Commissioner has investigated the complaint and found that section 30(1)(a)(i) exemption is engaged and the public interest in maintaining the exemption outweighs the public interest in disclosure. The Commissioner requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1560408/fs_50590388.pdf

@@ -1,0 +1,6 @@
+Organisation: Ministry of Defence
+Date: 2019-01-17
+Sector: Central government
+Decision: FOI 27: Not upheld, FOI 40: Not upheld, FOI 42: Not upheld
+Abstract: The complainant submitted a request to the Ministry of Defence (MOD) for information about a ship, HMS Fantome, which was wrecked off the coast of Nova Scotia in 1814. The MOD provided the complainant with some information falling within the scope of his request but sought to withhold further information on the basis of sections 27(1)(a), 27(2) (international relations) 40(2) (personal data), and 42(1) (legal professional privilege). The Commissioner has concluded that the MOD is entitled to rely on the various exemptions which it has cited. However, she has also concluded that the MOD breached section 17(3) by not completing its public interest considerations within a reasonable time period.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2614187/fs50778725.pdf

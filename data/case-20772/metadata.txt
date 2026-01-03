@@ -1,0 +1,6 @@
+Organisation: Greater Manchester Police
+Date: 2011-09-20
+Sector: Police and criminal justice
+Decision: FOI 21: Upheld, FOI 22: Upheld, FOI 36: Not upheld
+Abstract: The complainant asked Greater Manchester Police (the “public authority”) to provide emails relating to police pension regulations. The public authority initially withheld the information using the exemption in section 22(1)(c)of the Freedom of Information Act (the “Act”). This was later varied to add sections 21(1), 36(2)(b)(ii), 40(2) and 42(1). The Commissioner’s decision is that the exemptions in section 21 and 22 are not engaged. However, he does find that section 36(2) is engaged and that the public interest in maintaining the exemption outweighs that in disclosure. He has not therefore considered the applicability of the other exemptions. The complaint is partly upheld.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/655916/fs_50398876.pdf

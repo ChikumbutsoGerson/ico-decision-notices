@@ -1,0 +1,6 @@
+Organisation: Local Government & Social Care Ombudsman
+Date: 2018-04-05
+Sector: Central government
+Decision: FOI 44: Not upheld
+Abstract: The complainant has requested information associated with a complaint he had submitted to the Local Government &amp; Social Care Ombudsman (LGO) about Eden District Council. LGO withheld the majority of the information under section 40(1) of the FOIA as it is the complainant’s own personal data.  It released this information to the complainant under the Data Protection Act, having redacted the personal data of third persons.  LGO has withheld some information under section 44(1)(a) of the FOIA (prohibitions on disclosure). The Commissioner’s decision is that: LGO is entitled to rely on section 44(1)(a) with respect to the information it has withheld under this exemption. The Commissioner does not require LGO to take any steps. Information Tribunal appeal EA/2018/0085 dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2258659/fs50705564.pdf

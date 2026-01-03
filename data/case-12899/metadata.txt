@@ -1,0 +1,6 @@
+Organisation: Metropolitan Police Service
+Date: 2018-01-15
+Sector: Police and criminal justice
+Decision: FOI 40: Not upheld
+Abstract: The complainant asked the Metropolitan Police Service (the “MPS”) to confirm or deny whether it was conducting, or intending to conduct, a particular investigation. The MPS would neither confirm nor deny any such investigation citing the exemptions at section 30(3) (investigations and proceedings) and 40(5)(b)(i) (personal information) of the FOIA. The Commissioner’s decision is that it was entitled to rely on section 40(5)(b)(i) to neither confirm nor deny the existence of any investigation; she did not therefore consider the citing of section 30(3). No steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2173089/fs50688381.pdf

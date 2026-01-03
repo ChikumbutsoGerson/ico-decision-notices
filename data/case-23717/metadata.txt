@@ -1,0 +1,6 @@
+Organisation: Avon and Somerset Police
+Date: 2006-03-07
+Sector: Police and criminal justice
+Decision: FOI 30: Not upheld
+Abstract: The complainant requested 'all information you possess relating to the trial of Jeremy Thorpe in 1979 for alleged conspiracy to murder'. The scope of the initial request was later narrowed to a copy of the Senior Investigating Officer's report. The police authority considered the requested information to be exempt from disclosure under section 30 (investigations and proceedings conducted by public authorities), section 40 (personal information) and section 38 (health and safety). The Commissioner considered the public interest arguments both for and against disclosure and agreed that Avon and Somerset Constabulary was entitled to rely on section 30 to withhold all the requested information. Additionally, some of the requested information constituted personal data relating to living individuals and its disclosure would be unfair and involve contravention of the first Data Protection principle. However, the Commissioner did not accept that section 38 was appropriately engaged. The Decision Notice does not require any further steps to be taken by the Police Authority.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/363608/DECISION_NOTICE_FS50081409.pdf

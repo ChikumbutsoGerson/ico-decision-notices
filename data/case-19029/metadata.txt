@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2013-03-26
+Sector: Central government
+Decision: FOI 24: Not upheld, FOI 31: Upheld, FOI 38: Upheld, FOI 40: Partly upheld
+Abstract: The complainant requested details of funding provided by the Home Office to ACPO (the Association of Chief Police Officers).  After protracted correspondence, the Home Office provided some information and withheld the remainder under sections 24(1), 31(1)(a), 38(1)(b), 40(2) and 43(2) of the FOIA. The Commissioner finds that the Home Office was entitled to withhold some of the requested information but that some of the information ought to have been disclosed to the complainant at the time of his request. The Commissioner requires the Home Office to disclose the information specified in the attached confidential schedule.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/812716/fs_50429761.pdf

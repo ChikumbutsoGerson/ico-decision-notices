@@ -1,0 +1,6 @@
+Organisation: Oxfordshire County Council
+Date: 2018-06-04
+Sector: Local government
+Decision: EIR 12(5)(b): Upheld, EIR 12(5)(e): Not upheld, EIR 5(2): Upheld
+Abstract: The complainant has requested information relating to Oxitec UK Limited.  Oxfordshire County Council refused the request, citing the exception for the course of justice (regulation 12(5)(b)) and commercial confidentiality (regulation 12(5)(e)).  The Commissioner’s decision is that Oxfordshire County Council failed to provide some of the requested information in time and breached regulation 5(2), and that it has correctly withheld information under regulation 12(5)(b) and 12(5)(e) of the EIR.  The Commissioner does not require the public authority to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2259188/fer0711370.pdf

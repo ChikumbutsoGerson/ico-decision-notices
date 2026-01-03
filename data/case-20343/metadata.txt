@@ -1,0 +1,6 @@
+Organisation: Office for National Statistics
+Date: 2012-01-30
+Sector: Central government
+Decision: FOI 1: Upheld, FOI 10: Upheld
+Abstract: The complainant made a number of requests for information to the Office of National Statistics (‘the ONS’) about how it and subcontractors handle the personal data that is generated during the census. The ONS provided partial responses. As the complainant was not happy with them he made a complaint to the Information Commissioner (‘the Commissioner’). During the course of the Commissioner’s investigation, the ONS reconsidered the requests and issued more appropriate responses to them. After further discussion, the complainant asked for the Commissioner to issue a formal decision notice about the defects in the original responses to his request. The Commissioner has determined that the ONS failed to comply with section 1(1)(a) and 10(1) of FOIA in its original handling of the complainant’s various requests. However, the Commissioner requires no remedial steps to be taken as the ONS remedied those defects during his investigation.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/692470/fs_50411522.pdf

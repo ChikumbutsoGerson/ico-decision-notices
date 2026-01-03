@@ -1,0 +1,6 @@
+Organisation: Homes for Haringey
+Date: 2018-10-15
+Sector: Other
+Decision: FOI 40: Not upheld
+Abstract: The complainant submitted a request to Homes of Haringey (HfH) for a copy of a report compiled by the audit and accountancy firm Mazars into the performance of Move 51, a commercial lettings agency which was a subsidiary of HfH. HfH provided the complainant with a copy of the report but redacted certain parts of it on the basis of section 40(2) (personal data) of FOIA. The Commissioner has concluded that the majority of redacted information is exempt from disclosure on the basis of section 40(2), although a small portion of this information is not. The Council must disclose this latter information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2260089/fs50742178.pdf

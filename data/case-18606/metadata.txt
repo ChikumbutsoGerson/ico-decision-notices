@@ -1,0 +1,6 @@
+Organisation: Commissioner of the Metropolitan Police Service
+Date: 2013-08-19
+Sector: Police and criminal justice
+Decision: FOI 40: Not upheld
+Abstract: The complainant submitted a request to the Metropolitan Police Service (MPS) for information concerning complaints and appeals he had made to both the MPS and Independent Police Complaints Commission. The MPS refused to confirm or deny whether it held the requested information relying on section 40(5) of FOIA. The Commissioner has concluded that the MPS is entitled to refuse to confirm or deny whether it holds the requested information. This is because at least some of the requested information, if held, would constitute the complainant’s own personal data and under section 40(1) of FOIA a requester’s own personal data is exempt from disclosure. Furthermore under section 40(5) of FOIA a public authority does not have to confirm or deny whether it holds a requester’s own personal data.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/895872/fs_50497763.pdf

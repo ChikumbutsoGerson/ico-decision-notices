@@ -1,0 +1,6 @@
+Organisation: Transport for London
+Date: 2006-05-05
+Sector: Other
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested access to files on the prosecutions brought for fare dodging on London buses. The information was withheld under the exemptions provided by section 40(2) - personal information about third parties, and section 21 - information accessible to the applicant by other means. The Commissioner found that the information constituted sensitive personal data about third parties and that to disclose the information would contravene the first data protection principle. Therefore, all the information that had been withheld was exempt information. However, in relation to the application of section 21, Transport for London initially argued that, as some of the information had been discussed in open court, it would be accessible via the relevant court record. However, the Commissioner found that the applicant would not easily be able to identify the court records that interested him and, even if he could, he would not necessarily be granted access to those records.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/367920/DECISION_NOTICE_FS50075171.pdf

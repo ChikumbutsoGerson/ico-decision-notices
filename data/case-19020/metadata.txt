@@ -1,0 +1,6 @@
+Organisation: London Borough of Haringey
+Date: 2013-03-26
+Sector: Local government
+Decision: FOI 40: Partly upheld, FOI 43: Partly upheld
+Abstract: The complainant has requested information about a contract the public authority has for the supply of staff. The public authority has provided some information but has withheld the remainder citing section 43(2) of the FOIA. The Commissioner’s decision is that the public authority was only entitled to withhold a small amount of the information under section 43(2). Having found the contract to include some ‘personal data’ he also considered this but found that section 40(2) was not engaged. He also found procedural breaches. The Commissioner requires the public authority to disclose the information requested except for some pricing details in Schedules Two, Three, Four, Fifteen and Seventeen, and some personal data in Schedule One.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/817224/fs_50462682.pdf

@@ -1,0 +1,6 @@
+Organisation: University of Manchester
+Date: 2012-03-22
+Sector: Education
+Decision: FOI 40: Upheld, FOI 43: Upheld
+Abstract: The complainant made a request to the University of Manchester (the University) for details of the salary agreed between the University and Professor Colm Toibin, Professor of Creative Writing at the University’s Centre for New Writing.  The University withheld all salary information relating to Professor Toibin using the exemption in section 40(2) (personal information) and, latterly, the exemption section 43(2) (commercial interests). The Information Commissioner’s decision is that the University incorrectly applied both the section 40(2) exemption and the section 43(2) exemption to the information in this case.  The complaint is therefore upheld. The Information Commissioner (the Commissioner) requires the University to disclose to the complainant the amount of Professor Toibin’s salary to within the nearest £5,000.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/708052/fs_50398285.pdf

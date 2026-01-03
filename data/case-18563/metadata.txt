@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service
+Date: 2013-09-03
+Sector: Other
+Decision: FOI 1: Not upheld
+Abstract: The complainant has requested information on behalf of his nephew regarding two complaints he made to the Financial Service Ombudsman (the “FOS”) concerning a High Street Bank (the “Bank”). He wanted a copy of the documentation held by the FOS in relation to its investigation of his complaints. The FOS has provided the complainant with his nephew’s personal data held in relation to this matter under the Data Protection Act 1998 (the “DPA”). That part of the requested information which falls under the FOIA concerns the account Terms and Conditions and this has also been provided to the complainant. The Commissioner’s decision is that the FOS does not hold further information with respect to the requested account Terms and Conditions and that it correctly handled the request in accordance with the FOIA. He does not require any further steps to be taken. Information Tribunal appeal (EA/2013/0204) struck out.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/903614/fs_50498118.pdf

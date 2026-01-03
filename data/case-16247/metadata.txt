@@ -1,0 +1,6 @@
+Organisation: Kingston Hospital NHS Foundation Trust
+Date: 2015-06-18
+Sector: Health
+Decision: FOI 41: Not upheld, FOI 43: Not upheld
+Abstract: The complainant made a freedom of information request to Kingston Hospital NHS foundation Trust for all documents submitted by the winning bidder in a tender for outpatient pharmacy, retail and Homecare services at the Trust. The Trust refused the request under the exemption in section 40(2) (personal information), section 41 (information provided in confidence) and 43(2) (commercial interests) of FOIA. The Commissioner’s decision is that both the section 41 and section 43(2) exemptions are engaged and in the case of section 43(2), the public interest in maintaining the exemption outweighs the public interest in disclosure. The Commissioner requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1431954/fs_50567022.pdf

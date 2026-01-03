@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2009-05-20
+Sector: Central government
+Decision: FOI 44: Not upheld
+Abstract: The complainants requested information from HMRC about the tax affairs of a named individual. HMRC refused to confirm or deny if the requested information was held by virtue of section 44 of the Act ‘prohibitions on disclosure’. The Commissioner has investigated and found that the requested information, if held would be exempt by virtue of section 44(1)(a) of the Act. Further HMRC were correct to rely on section 44(2) to neither confirm nor deny if the requested information is held. Information Tribunal appeal number EA/2009/0049 has been dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/468370/FS_50220497.pdf

@@ -1,0 +1,6 @@
+Organisation: Driver and Vehicle Licensing Agency
+Date: 2017-10-05
+Sector: Central government
+Decision: FOI 12: Upheld, FOI 16: Upheld
+Abstract: The complainant has requested information on database design and columns in all of the DVLA’s databases. The DVLA refused the request, relying on section 12 of the FOIA as it considered that to provide the information would exceed the appropriate limit. The Commissioner’s decision is that section 12 of the FOIA is not engaged in this case. She also found that the DVLA has breached section 16 of the FOIA as it provided no advice or assistance. The Commissioner requires the public authority to issue a fresh response to the complainant in accordance with section 1 of the FOIA without relying on section 12 of the FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2172514/fs50672711.pdf

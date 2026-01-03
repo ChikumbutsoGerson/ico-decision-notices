@@ -1,0 +1,6 @@
+Organisation: Islington Council
+Date: 2013-09-04
+Sector: Local government
+Decision: FOI 40: Partly upheld, FOI 43: Upheld
+Abstract: The complainant requested a copy of an agreement between the Council and a property maintenance contractor. The Council withheld some of the content of this agreement under the exemptions provided by sections 40(2) (personal information of a third party) and 43(2) (prejudice to commercial interests). The Commissioner’s decision is that some of this information was withheld correctly under section 40(2) and, although this subsection was not cited by the Council, 40(1) (personal information of the requester). He has also found, however, that other information was incorrectly withheld under sections 40(2) and 43(2).    The Commissioner requires the Council to disclose schedule 1, in relation to which the Commissioner found that section 40(2) was not engaged, and paragraphs 2.6.1 and 2.6.2, in relation to which the Commissioner found that section 43(2) was not engaged.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/902046/fs_50492004.pdf

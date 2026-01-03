@@ -1,0 +1,6 @@
+Organisation: Cabinet Office
+Date: 2012-02-06
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 36: Partly upheld
+Abstract: The complainant requested information relating to the amount of money saved by the government from the renegotiation of contracts with its major service suppliers. The public authority disclosed the total amount and the amount broken down by department. It however withheld the amount broken down by supplier on the basis of the exemptions at sections 36(2)(c) (prejudice to the effective conduct of public affairs) and 43(2) (commercial interests). The Commissioner found that the total amount saved from the renegotiation of a contract with one of the suppliers should have been disclosed but upheld the application of section 36(2)(c) to the remainder of the information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/697664/fs_50387067.pdf

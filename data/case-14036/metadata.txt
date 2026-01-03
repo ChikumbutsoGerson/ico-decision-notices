@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2017-03-01
+Sector: Other
+Decision: FOI 12: Not upheld, FOI 16: Not upheld
+Abstract: The complainant requested information about website visits to the BBC. The BBC provided some information but refused to comply fully with the request because it says to do so would exceed the appropriate limit, under section 12 of the FOIA. The Commissioner’s decision is that the BBC correctly applied section 12 of the FOIA and found that there is no breach of section 16(1). The Commissioner does not require the BBC to take any further steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2013573/fs50644902.pdf

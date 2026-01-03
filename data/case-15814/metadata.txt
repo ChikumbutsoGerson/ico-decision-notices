@@ -1,0 +1,6 @@
+Organisation: Northumbrian Water Limited
+Date: 2015-10-14
+Sector: Private companies
+Decision: EIR 13(1): Not upheld
+Abstract: The complainant has requested access to databases listing properties at risk of low water pressure (DG2) and properties at risk of internal sewer flooding (DG5). Northumbrian Water Ltd applied the exceptions at regulations 13(1), 12(4)(b), 12(5)(c) and 12(5)(f) of the EIR to the DG5 database and said that the DG2 database does not constitute environmental information but if the Commissioner decides that it does, the same exceptions apply. The Commissioner’s decision is that the DG2 database does constitute environmental information and that Northumbrian Water Ltd has correctly withheld the requested information under the exception for personal data at regulation 13. He does not require any steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1433041/fer_0588641.pdf

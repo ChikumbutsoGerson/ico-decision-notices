@@ -1,0 +1,6 @@
+Organisation: Eden District Council
+Date: 2016-10-18
+Sector: Local government
+Decision: FOI 1: Not upheld, FOI 10: Upheld, FOI 40(2): Not upheld
+Abstract: The complainant has requested information from Eden District Council about a complaint that they have made. The Council disclosed some information under the terms of the Data Protection Act and withheld some under the exemption provided by section 40(2) of the Freedom of Information Act. The complainant subsequently contested the Council’s application of this exemption, and whether further information was held which should be disclosed under the FOIA. The Commissioner’s decision is that the Council has correctly applied the exemption provided by section 40(2), and that no further information is likely to be held which should be disclosed under the FOIA. However in failing to issue a response within the time for compliance, the Council breached section 10(1). The Commissioner does not require any steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1625266/fs50622128.pdf

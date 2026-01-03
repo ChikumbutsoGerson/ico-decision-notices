@@ -1,0 +1,6 @@
+Organisation: Compensation Agency
+Date: 2012-07-11
+Sector: Central government
+Decision: FOI 17: Upheld, FOI 40: Not upheld
+Abstract: The complainant requested information from the Compensation Agency relating to a claim for criminal injury compensation by a certain individual. The Compensation Agency refused to disclose this information, citing section 40(2) of FOIA (personal data of third parties). The Commissioner’s decision is that the Compensation Agency has correctly applied section 40(2) (by virtue of section 40(3)(a)(i) to the requested information. Therefore the Commissioner orders no steps to be taken. The Commissioner also finds that the Compensation Agency breached section 17(1) of the Act. Information Tribunal appeal EA/2012/0159 struck out.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/744900/fs_50440131.pdf

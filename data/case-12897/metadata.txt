@@ -1,0 +1,6 @@
+Organisation: NHS Norwich Clinical Commissioning Group
+Date: 2018-01-15
+Sector: Health
+Decision: FOI 1: Upheld, FOI 43: Not upheld
+Abstract: The complainant has requested from Norwich Clinical Commissioning Group (‘the CCG’) a functioning version of a particular spreadsheet. The CCG has withheld the information under section 43(1) of the FOIA (trade secrets) and 43(2) (prejudice to commercial interests). The Commissioner’s decision is that: the CCG can be said to hold the requested information in line with section 1(1)(a) of the FOIA; and that the requested information is exempt from disclosure under section 43(2), with the public interest favouring maintaining the exemption. The Commissioner does not require the public authority to take any steps to ensure compliance with the legislation. This decision notice is currently under appeal to the Tribunal. First-tier Tribunal (General Regulatory Chamber) Information Rights appeals EA/2018/0015 and NJ/2018/0007 no right of appeal.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2173082/fs50690104.pdf

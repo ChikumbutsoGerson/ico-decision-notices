@@ -1,0 +1,6 @@
+Organisation: Ministry of Justice
+Date: 2014-01-21
+Sector: Central government
+Decision: FOI 31: Upheld
+Abstract: The complainant requested information about a high security prison, including information about ‘lockdowns’. The MoJ provided some information within the scope of the request, refusing the remainder on the basis that it considered sections 31(1)(f) (law enforcement) and 40 (personal information) of the FOIA applied. The Commissioner has investigated and his decision is that most of the information was correctly withheld. However, he does not find the section 31 exemption engaged in respect of a small amount of information, namely, Annex A (Searching of Living Accommodation), paragraphs 1-4 inclusive and paragraph 8, and; Annex G of Annex I (Notice to prisoners). It follows that he orders disclosure of that information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/939776/fs_50499912.pdf

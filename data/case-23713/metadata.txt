@@ -1,0 +1,6 @@
+Organisation: Southend on Sea NHS Primary Care Trust
+Date: 2006-03-15
+Sector: Health
+Decision: FOI 10: Upheld
+Abstract: The complainant requested information from PCT regarding a GP practice of which he had been a member. The information included minutes of PCT meetings, notes of discussions and copies of correspondence with partners in the practice and with other NHS bodies. The Commissioner found that there had been some delay in response to the request and that the refusal notice should have contained details of the mechanism for seeking a review of the refusal. The Commissioner concluded that the PCT was for the most part justified in relying upon exemptions relating to personal data, legal professional privilege and confidentiality. However, the Commissioner did consider that some information, in particular some minutes of PCT meetings and some standard parts of GP contracts should have been released.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/361844/DECISION_NOTICE_FS0064579.pdf

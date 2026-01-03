@@ -1,0 +1,6 @@
+Organisation: Financial Services Authority
+Date: 2010-06-30
+Sector: Other
+Decision: FOI 10: Upheld, FOI 31: Upheld, FOI 44: Not upheld
+Abstract: The complainant requested information from the Financial Services Authority (FSA) about instructions and suggestions it had sent to HFC Bank about an agreed remedial action plan.  The FSA disclosed a limited amount of information but withheld the rest on the basis of exemptions in sections 31 and 44 of the Freedom of Information Act (the Act).  In response to a request for internal review of its decision, the FSA upheld its original decision to withhold information as exempt under sections 31 and 44 of the Act.  The Information Commissioner has investigated the complaint and has decided the FSA was entitled to rely on the exemption at section 44 to withhold some of the requested information but that it was not entitled to rely on the exemption at section 31 to withhold the rest of the information, which should be disclosed to the complainant.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/537558/FS_50220708.pdf

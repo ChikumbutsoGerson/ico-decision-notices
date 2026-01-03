@@ -1,0 +1,6 @@
+Organisation: West Yorkshire Police
+Date: 2016-05-12
+Sector: Police and criminal justice
+Decision: FOI 23: Not upheld, FOI 24: Not upheld
+Abstract: The complainant has requested information about an alleged informant. West Yorkshire Police neither confirmed nor denied holding the information, citing the exemptions at section 23(5) (security bodies) and section 24(2) (national security) in the alternative as its basis for doing so. It also cited 30(3) (investigations) and 40(5) (personal information) of the FOIA. The Commissioner’s decision is that West Yorkshire Police has applied sections 23(5) and 24(2) in the alternative, appropriately to the requested information. The Commissioner does not require West Yorkshire Police to take any further steps as a result of this decision.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1624202/fs_50583871.pdf

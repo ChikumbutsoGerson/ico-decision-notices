@@ -1,0 +1,6 @@
+Organisation: Ministry of Defence
+Date: 2010-01-28
+Sector: Central government
+Decision: FOI 17: Upheld, FOI 40: Not upheld
+Abstract: The complainant requested all communications held between MOD and other government departments relating to a previous FOI request he had made held within the MOD ‘FOI Case Management System (‘CMS’). The complainant also requested details of the internal review relating to that request. The MOD exempted this information under section 36(2)(b) and (c) of the Act as well as section 40(2) of the Act. The Commissioner has found that all of the information requested is the personal data of the complainant and as such is exempt by virtue of section 40(1) of the Act and should have been considered as a request for personal information under section 7 of the Data Protection Act 1998. Information Tribunal appeal EA/2010/0048 withdrawn.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/510412/fs_50123289.pdf

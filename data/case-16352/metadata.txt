@@ -1,0 +1,6 @@
+Organisation: Forestry Commission England
+Date: 2015-05-12
+Sector: Central government
+Decision: EIR 13: Not upheld
+Abstract: The complainant has requested the forestry licence for a piece of land, including the name and address of the licence applicant. The Forestry Commission (the FC) provided the licence but redacted the personal details of the licensee under Regulation 13(1) of the EIR. The Commissioner’s decision is that the FC has correctly applied regulation 13(1) to this redacted personal data. There are no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1431722/fer_0573217.pdf

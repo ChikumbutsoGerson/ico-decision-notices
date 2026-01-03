@@ -1,0 +1,6 @@
+Organisation: Department for Work and Pensions
+Date: 2013-06-11
+Sector: Central government
+Decision: FOI 1: Partly upheld, FOI 40: Not upheld
+Abstract: The complainant has requested information about the testing of the Logical Integrated Medical Assessment (LiMA) system used by the Department for Work and Pensions (DWP). The DWP stated that information for items 2 and 3 of the request were not held, and withheld relevant information for the first item as it considered that disclosure would prejudice its commercial interests (section 43). The Commissioner’s decision is that the DWP correctly stated that information was not held for item 3, and that section 43 was correctly applied to the information withheld in relation to item 1. However, the Commissioner requires the DWP to issue a fresh response to item 2 of the complainant’s request as the DWP was incorrect to state that no relevant information was held.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/871484/fs_50470383.pdf

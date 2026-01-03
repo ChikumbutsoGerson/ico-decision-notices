@@ -1,0 +1,6 @@
+Organisation: East Riding of Yorkshire Council
+Date: 2014-12-15
+Sector: Local government
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested the salary details for all staff employed by East Riding of Yorkshire Council. As the Council only holds exact salaries and not pay scales for each employee it withheld the information on the basis of section 40(2). The Commissioner accepts that the information constitutes personal data and that disclosing this information would breach the first principle of the Data Protection Act 1998. The Commissioner’s decision is therefore that the section 40(2) exemption has been correctly applied to withhold this information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1042968/fs_50558589.pdf

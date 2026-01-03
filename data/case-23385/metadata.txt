@@ -1,0 +1,6 @@
+Organisation: Bretforton Parish Council
+Date: 2007-03-14
+Sector: Local government
+Decision: FOI 14: Upheld
+Abstract: The complainant requested a copy of a cemetery plan which was refused by the Council under section 14 of the FOIA on the basis that it had already communicated the information and the request was therefore vexatious. The Commissioner considered the exclusions under section 14 (1) and section 14 (2) but was not satisfied that these exclusions applied. The Council subsequently applied section 40 (2) because it considered that information in the plan relating to living people who have purchased cemetery plots is third party personal data. The Commissioner agreed that this information is exempt but the Council are required to release a copy of the redacted plan to the complainant within 35 days.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/395850/FS_50109184.pdf

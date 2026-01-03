@@ -1,0 +1,6 @@
+Organisation: Royal Orthopaedic Hospital NHS Foundation Trust
+Date: 2009-12-03
+Sector: Health
+Decision: FOI 17: Upheld, FOI 40: Not upheld
+Abstract: The complainant made a request under the Freedom of Information Act 2000 (the “Act”) to the Royal Orthopaedic Hospital NHS Foundation Trust (the “Trust”) for specific information relating to an incident involving a patient. The Trust confirmed or denied whether it held that information under section 1(1)(a) of the Act. After considering the case, the Commissioner’s decision is that the Trust was excluded even from its duty to respond to the request under section 1(1)(a) by virtue of the provisions of section 40(5)(b)(i) because, in responding to the request, it had to disclose information which constitutes sensitive personal data of the patient. The Commissioner does believe, however, that the Trust failed to meet the requirements of section 17(1). The Commissioner does not require the Trust to take any further steps in relation to the complainant’s request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/508256/FS_50259158.pdf

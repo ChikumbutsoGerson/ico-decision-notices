@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2006-07-27
+Sector: Other
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested a copy of a report prepared by the Chief Operating Officer of the BBC into expenses claimed by Alan Yentob. The BBC withheld the information on the basis that it was exempt from disclosure under terms of sections 40(2) and (3) of the Act (personal information). The Commissioner found that the release of the information in the report would contravene sections 40(2)(a) and (3)(a) because the first data protection principle relating to fairness would be breached by disclosure. He concluded that the BBC had acted in accordance with the Act in withholding the information in the report.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/374192/DECISION_NOTICE_FS50068026.pdf

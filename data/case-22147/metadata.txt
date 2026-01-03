@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2010-02-17
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 44: Not upheld
+Abstract: The complainant requested a copy of a project licence or licences, involving certain, specified, animal experimentation. This was refused under section 44 of the Freedom of Information Act as the disclosure is prevented under another enactment, section 24 of the Animals (Scientific Procedures) Act 1986 (ASPA). A previous case, for similar project licences, was also refused under section 44 of the Act, and that refusal was upheld by the Court of Appeal, and the Commissioner has therefore decided that the information in this case was correctly withheld by reference to section 44. The Home Office did, however, breach sections 10(1) and 17(1) of the Freedom of Information Act. Information Tribunal appeal EA/2010/0062 withdrawn.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/514332/FS_50202112.pdf

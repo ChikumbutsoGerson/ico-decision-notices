@@ -1,0 +1,6 @@
+Organisation: Ordnance Survey
+Date: 2018-11-20
+Sector: Other
+Decision: EIR 12(4)(b): Not upheld
+Abstract: Summary wording for website: The complainant has requested information regarding the mapping of his local area. The Commissioner’s decision is that Ordnance Survey should have dealt with the request under the EIR, but that the request itself is Manifestly Unreasonable. OS was therefore entitled to rely on Regulation 12(4)(b) of the EIR to refuse the request. The Commissioner does not require any further steps to be taken in respect of this request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2614049/fer0800428.pdf

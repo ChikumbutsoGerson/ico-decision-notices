@@ -1,0 +1,6 @@
+Organisation: Driver and Vehicle Licensing Agency
+Date: 2017-10-19
+Sector: Central government
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested information about a department of the Driver and Vehicle Licensing Agency (DVLA).  DVLA released some information and has withheld the remainder which it says is exempt from release under section 40(2) of the FOIA because it is the personal data of third persons. The Commissioner’s decision is that the withheld information is the personal data of third persons and exempt from release under section 40(2). The Commissioner does not require DVLA to take any steps to ensure compliance with the legislation.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2172594/fs50693471.pdf

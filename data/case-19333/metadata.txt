@@ -1,0 +1,6 @@
+Organisation: Sheffield City Council
+Date: 2013-01-16
+Sector: Local government
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested details of correspondence sent to the secretary of a bowling club between particular dates. Sheffield City Council (“the council”) said that it held one letter falling within the scope of the request, but it was exempt under section 40(2) of the Freedom of Information Act 2000 (“the FOIA”), the exemption relating to third party personal data. The Commissioner’s decision is that the council correctly withheld the information using section 40(2), except for that information which was the personal data of the complainant. That information was exempt under section 40(1). The Commissioner does not require any steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/795076/fs_50460271.pdf

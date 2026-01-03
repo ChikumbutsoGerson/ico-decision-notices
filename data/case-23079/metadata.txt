@@ -1,0 +1,6 @@
+Organisation: House of Commons
+Date: 2008-01-21
+Sector: Central government
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested a copy of the interview notes and CVs of the other candidates for a job for which he was unsuccessful. The House of Commons refused to disclose this information on the basis that it was the personal data of the other candidates and that disclosure would breach the first data protection principle; the House stated it was therefore exempt under section 40 of the Act. The Commissioner investigated and found that the House was correct in its application of section 40 as the information is personal data and disclosure would breach the first data protection principle.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/425936/FS_50139317.pdf

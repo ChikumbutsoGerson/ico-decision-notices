@@ -1,0 +1,6 @@
+Organisation: Northern Ireland Office
+Date: 2007-02-27
+Sector: Central government
+Decision: FOI 31: Partly upheld
+Abstract: The Information Commissioner’s (the Commissioner) decision in this matter is that the Northern Ireland Office (the ‘NIO’) has failed to deal with the complainant’s request in accordance with the requirements of Part I of the Freedom of Information Act (the ‘Act’). That is because the Commissioner considers that the NIO incorrectly applied the section 31(1)(a) exemption to the requested information as a “blanket” exemption to the request.  In addition, the NIO failed to provide an adequate refusal notice under section 17 of the Act.  Also the NIO failed to provide to the applicant adequate advice and assistance in order to clarify his request in accordance with section 16 of the Act. However, as a result of the intervention of the Commissioner, some of the requested information has now been disclosed. In relation to the remaining information (the ‘withheld information’), the Commissioner is satisfied that the NIO has correctly withheld this information and that it is exempt by virtue of sections 23, 24, 31, 36, 40(2), 41 and 42 of the Act.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/391342/FS_50074788.pdf

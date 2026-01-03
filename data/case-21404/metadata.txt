@@ -1,0 +1,6 @@
+Organisation: UK Border Agency
+Date: 2011-02-17
+Sector: Central government
+Decision: FOI 10: Upheld
+Abstract: The complainant asked the UK Border Agency (the “public authority”) to provide information relating to suspicious marriages and partnerships. The public authority provided some information but refused to disclose the remainder under sections 40(2) (personal information), 30(1) (investigations and proceedings) and 31(1) (law enforcement) of the Freedom of Information Act 2000 (the “Act”). During the Commissioner’s investigation it also sought to reply on section 12 (the appropriate limit) in respect of part of the request, latterly amending this to cover all outstanding parts of the request. The Commissioner’s decision is that section 12 does apply to all the outstanding parts of the request. The complaint is therefore not upheld. The public authority’s handling of the request also resulted in breaches of certain procedural requirements of the Act as identified in this Notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/587930/fs_50306312.pdf

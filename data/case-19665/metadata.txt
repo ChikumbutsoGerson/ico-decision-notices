@@ -1,0 +1,6 @@
+Organisation: London Borough of Haringey
+Date: 2012-09-18
+Sector: Local government
+Decision: FOI 40: Upheld
+Abstract: The complainant has requested copies of minutes of a meeting held between Haringey Council and a residents’ campaign group on 8 September 2011. Also requested were records of meetings and emails between Haringey Council’s Resident Involvement Group and the parties involved in that campaigning group in January and February 2012. Haringey Council responded, disclosing the minutes of the specified meeting but refusing to disclose the emails on the grounds that these are personal data, and exempt from disclosure under section 40(2) of FOIA. The Commissioner’s decision is that the requested information is personal data, but Haringey Council has incorrectly withheld the emails as disclosure would not contravene the data protection principles. The Commissioner requires the public authority disclose the withheld information. The names and contact details of private individuals may remain withheld and should be redacted, but names and business contact details for the public authority’s own staff should be disclosed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/759502/fs_50437448.pdf

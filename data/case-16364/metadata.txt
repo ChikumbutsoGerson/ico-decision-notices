@@ -1,0 +1,6 @@
+Organisation: Disclosure and Barring Service
+Date: 2015-05-05
+Sector: Central government
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested information from the Disclosure and Barring Service (DBS) in relation to an individual who had been convicted of offences. DBS refused to confirm or deny whether it held this information and cited the exemption provided by section 40(5) (personal information) of the FOIA. The Commissioner’s decision is that DBS cited section 40(5) correctly and so it was not obliged to confirm or deny whether it held the information requested by the complainant.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1431692/fs_50578246.pdf

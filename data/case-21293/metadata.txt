@@ -1,0 +1,6 @@
+Organisation: Parliamentary and Health Service Ombudsman
+Date: 2011-03-17
+Sector: Other
+Decision: FOI 10: Upheld
+Abstract: The complainant requested, under the Freedom of Information Act 2000, all the relevant correspondence generated in respect of two complaints that she had submitted to the public authority. The public authority replied that some of the information requested amounted to her own personal data and was exempt by virtue of section 40(1) [first party personal data]. This information was then considered under the Data Protection Act 1998. The remainder of the information was withheld under section 44(1) [statutory bar]. The Commissioner has carefully considered this case. He has concluded that the information that was the personal data of the complainant was exempt by virtue of section 40(1). For the remainder, he has determined that the public authority was entitled to apply section 44(1) to some, but not all of information. The information that was withheld incorrectly has now been disclosed. The Commissioner has noted procedural breaches of sections 1(1)(b), 10(1) and 17(1), but requires no remedial steps to be taken in this case.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/599298/fs_50310727.pdf

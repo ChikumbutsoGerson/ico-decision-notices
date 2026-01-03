@@ -1,0 +1,6 @@
+Organisation: Durham University
+Date: 2017-07-20
+Sector: Education
+Decision: FOI 10: Upheld, FOI 43: Not upheld
+Abstract: The complainant made a freedom of information request to the University of Durham for details of candidates’ test marks for 11+ exams set by the University’s Centre for Evaluation and Monitoring. The University disclosed some of the requested information but withheld other information under the section 43(2) (commercial interests) exemption. The Commissioner’s decision is that the remaining withheld information is exempt from disclosure under section 43(2) and the public interest in maintaining the exemption outweighs the public interest in disclosure. The Commissioner also found that the University breached section 10(1) (time for compliance) in its handling of the request but requires no steps to be taken. Information Tribunal appeal EEA/2017/0166 dismissed.  Information Tribunal appeal GIA/2539/2018 allowed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2014504/fs50661288.pdf

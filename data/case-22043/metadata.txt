@@ -1,0 +1,6 @@
+Organisation: Royal Mail
+Date: 2010-04-08
+Sector: Private companies
+Decision: FOI 17: Upheld, FOI 36: Not upheld
+Abstract: The complainant made a request to Royal Mail for the minutes of the Stamp Advisory Committee (the “SAC”). Royal Mail withheld the minutes of the SAC under sections 36(2)(b)(i) and 36(2)(c). After investigating the case the Commissioner decided that the information was correctly withheld under section 36(2)(b)(i). However, the Commissioner also decided that Royal Mail did not meet the requirements of section 17(3).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/528052/FS_50256704.pdf

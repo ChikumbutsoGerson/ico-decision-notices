@@ -1,0 +1,6 @@
+Organisation: Environment Agency Wales
+Date: 2012-01-30
+Sector: Central government
+Decision: EIR 12: Not upheld, EIR 13: Not upheld
+Abstract: The complainant requested information relating to an investigation into a specific instance of illegal tipping. The Environment Agency Wales (the “EAW”) confirmed that it held some relevant information but refused to disclose it under the third party personal information exception (regulations 12(3) and 13). The EAW argued that this information was sensitive personal data as it related to statutory enforcement action taken against both the named County Council and the landowner. The Commissioner’s decision is that the EAW correctly relied upon regulations 12(3) and 13 in order to withhold the information. The Commissioner requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/686002/fer_0395249.pdf

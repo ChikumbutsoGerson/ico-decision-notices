@@ -1,0 +1,6 @@
+Organisation: Ministry of Defence
+Date: 2016-06-22
+Sector: Central government
+Decision: FOI 17: Upheld, FOI 26: Not upheld
+Abstract: The complainant has requested information from the Ministry of Defence (MOD) regarding ownership of the intellectual property for the Watchkeeper unmanned aerial vehicle. The MOD provided the complainant with some information but sought to withhold the remainder on the basis of the exemptions contained at sections 26(1)(b) (defence), 41(1) (information provided in confidence) and 43(2) (commercial interests) of FOIA. The Commissioner has concluded that the withheld information is exempt from disclosure on the basis of section 26(1)(b). However, in handling the request the MOD breached section 17(1) of FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1624537/fs_50619698.pdf

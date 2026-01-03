@@ -1,0 +1,6 @@
+Organisation: Hampshire County Council
+Date: 2008-01-02
+Sector: Local government
+Decision: FOI 12: Upheld
+Abstract: The complainant asked the council for information concerning the operations and finances of the River Hamble Harbour Authority. The council withheld the requested information under s21 (accessible by other means), s12 (appropriate limit), s40 (personal information) and s31 (law enforcement).  The Commissioner found that the council was not entitled to rely on s12 to withhold the information. He found that the council incorrectly applied the exemptions at s21, s31 and s40 to the information. A proportion of the information is exempt under s40.  The Commissioner decided that the requested information should be released to the complainant after redaction of third party personal data.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/426132/FS_50150536.pdf

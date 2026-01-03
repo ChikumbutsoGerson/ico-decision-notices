@@ -1,0 +1,6 @@
+Organisation: House of Commons
+Date: 2007-08-06
+Sector: Central government
+Decision: FOI 34: Not upheld
+Abstract: The complainant made a request to the House of Commons Treasury Committee for access to three files. The House refused to disclose all the information in two of the three files and some of the information in the third file as to disclose the information would infringe parliamentary privilege and is therefore exempt under section 34 of the Act. The House produced a certificate signed by the Speaker of the House of Commons certifying this, production of a certificate under section 34 is conclusive evidence that disclosure would infringe parliamentary privilege and so the Commissioner finds that section 34 (an absolute exemption) is engaged.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/411726/FS_50116013.pdf

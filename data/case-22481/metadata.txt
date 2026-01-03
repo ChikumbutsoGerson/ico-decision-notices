@@ -1,0 +1,6 @@
+Organisation: Barnet London Borough Council
+Date: 2009-09-28
+Sector: Local government
+Decision: EIR 12(5)(b): Not upheld, EIR 14: Upheld
+Abstract: The complainant requested copies of the instructions to counsel and the corresponding legal opinion obtained by the London Borough of Barnet Council (‘the Council’) in regards to its decision to rescind a deed of agreement and the associated restrictive covenant. The Council refused the request pursuant to section 42(1) of the Freedom of Information Act (‘the Act’), claiming that the public interest favoured maintaining the legal professional privilege exemption. However, the Commissioner has found that the withheld information should have been considered under the Environmental Information Regulations 2004 (‘EIR’). As a result, the Commissioner considers that the Council breached regulation 14(3) in failing to provide a refusal notice in accordance with the EIR. Nevertheless, in transferring the relevant arguments over to the EIR, the Commissioner has determined that the information does attract legal professional privilege and that the public interest favours maintaining the exception provided by regulation 12(5)(b).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/482776/FS_50223362.pdf

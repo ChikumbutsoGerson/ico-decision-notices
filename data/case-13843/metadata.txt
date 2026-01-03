@@ -1,0 +1,6 @@
+Organisation: Financial Ombudsman Service
+Date: 2017-04-25
+Sector: Other
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested correspondence between the Financial Ombudsman Service (FOS) and the Financial Conduct Authority (FCA) relating to a complaint from a named individual. The FOS refused to either confirm or deny if the information was held by virtue of section 40 and 36 of the FOIA. The Commissioner’s decision is that the FOS has correctly applied the provision at section 40(5) to neither confirm nor deny if the requested information is held as to do so would be a disclosure of personal data. She requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2013976/fs50639392.pdf

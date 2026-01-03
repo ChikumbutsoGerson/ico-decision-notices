@@ -1,0 +1,6 @@
+Organisation: Department for Work and Pensions
+Date: 2013-02-12
+Sector: Central government
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested the qualifications and credentials of those involved in the administrative and medical reviews of incapacity benefit assessments. The Department for Work and Pensions (the ‘DWP’) argued that it did not hold the information. In the alternative it argued that the information was exempt under sections 40(2) and 43(2) of the FOIA. The Commissioner has found that the DWP holds the qualifications of the doctors but it does not hold the qualifications of the administrative assessors. The Commissioner considers the doctors’ qualifications to be their personal data. Moreover he is satisfied that disclosure would be unfair and would therefore breach the first data protection principle. Therefore the DWP was correct to refuse to provide the doctors’ qualifications on the basis that they are exempt under section 40(2) of the FOIA. The Commissioner has suggested that as a matter of good practice the DWP should consider making further general information publicly available about the minimum qualification requirements for those involved in incapacity benefit assessment reviews but no remedial steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/801348/fs_50435720.pdf

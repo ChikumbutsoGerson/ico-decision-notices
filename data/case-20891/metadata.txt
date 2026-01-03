@@ -1,0 +1,6 @@
+Organisation: Cabinet Office
+Date: 2011-08-16
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 35: Not upheld
+Abstract: The complainant requested correspondence sent from Baroness Warsi to the Deputy Prime Minister on the issue of electoral fraud, and information relating to this. The public authority refused the request, citing the exemptions provided by sections 35(1)(a) (information relating to the formulation or development of government policy) and 35(1)(b) (information relating to Ministerial communications). The Commissioner finds that the exemption provided by section 35(1)(b) was cited correctly and the public authority is not required to disclose this information. However, the Commissioner also finds that the public authority breached the procedural requirements of the Act in that it failed to respond to the request within 20 working days of receipt.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/640726/fs_50373696.pdf

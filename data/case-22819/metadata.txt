@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2008-10-22
+Sector: Central government
+Decision: FOI 17: Upheld, FOI 44: Not upheld
+Abstract: The complainant requested a number of pieces of information from HMRC about a particular trust and a particular company. HMRC refused to confirm or deny whether it held any information falling within the scope of the request on the basis of section 44(2) of the Act and its interaction with section 44(1)(a) of the Act and sections 18(1) and 23(1) of the Commissioners for Revenue and Customs Act 2005. The Commissioner has concluded that HMRC was correct to refuse to confirm or deny whether it holds any  information falling within the scope of the request. However, the Commissioner has concluded that by failing to issue a refusal notice within 20 working days HMRC breached section 17(1) of the Act.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/451416/FS_50202967.pdf

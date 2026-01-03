@@ -1,0 +1,6 @@
+Organisation: Intellectual Property Office
+Date: 2010-07-06
+Sector: Central government
+Decision: FOI 10: Upheld
+Abstract: The complainant requested relevant recorded information about how the public authority dealt with a request for information in respect of a complaint made by him. He received some information but disputed the application of section 42(1) in respect to the legal advice that had been received. The public authority applied section 42(1) [legal professional privilege] to this information. The Commissioner has decided that this information is the complainant’s personal data and that the public authority should have applied section 40(1) to it and considered the request under the Data Protection Act (the ‘DPA’). He will conduct a further assessment under section 42 of the DPA and the result will be communicated to the complainant. He requires no remedial steps to be taken in this case.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/543928/FS_50300314.pdf

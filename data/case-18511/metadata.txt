@@ -1,0 +1,6 @@
+Organisation: Monitor
+Date: 2013-09-23
+Sector: Health
+Decision: FOI 31: Not upheld
+Abstract: The complainant has requested information relating to reports held by Monitor. Monitor has disclosed some of the requested information, however it refused to disclose the remainder, citing sections 31, 33, 40 and 41 of FOIA as a basis for non-disclosure. The Commissioner’s decision is that section 31(1)(g) by virtue of section 31(2)(c) of FOIA is engaged in relation to the entirety of the withheld information and that the public interest in all the circumstances of the cases favours maintaining the exemption. Therefore the Commissioner requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/903418/fs_50496598.pdf

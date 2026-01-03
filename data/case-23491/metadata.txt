@@ -1,0 +1,6 @@
+Organisation: Stafford Borough Council
+Date: 2006-11-14
+Sector: Local government
+Decision: EIR 12(5)(b): Not upheld
+Abstract: The complainant asked Stafford Borough Council for a copy of legal advice supplied to it by its legal adviser in connection with a planning dispute. The request was declined by the council on the basis that the information was subject to legal professional privilege and was therefore exempt under section 42 of the Act. After requesting a copy of the withheld information and further information about the refusal, the Commissioner concluded that although the request should have been dealt with under the Environmental Information Regulations 2004, the claim that the information was subject to legal professional privilege nevertheless applied and the information was exempt from disclosure by virtue of regulation 12(5)(b). The Information Tribunal has ruled on this decision and has dismissed the appeal.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/384776/DECISION_NOTICE_FER0078604.pdf

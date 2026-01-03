@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2006-02-15
+Sector: Other
+Decision: FOI 36: Not upheld
+Abstract: The complainant requested a copy of the minutes from the BBC's Board of Governors meeting held on 28 and 29 January 2004. The BBC refused to disclose this information requested, citing the exemption provided by section 36 (2) (b) (ii) (prejudice to effective conduct of public affairs). The Commissioner confirmed that the requirement under this section of the Act that the decision be made by the appropriate qualified person exercising a reasonable opinion was properly carried out. The Commissioner also agreed that section 36 (2) (b) (ii) had been correctly applied to the information sought. While acknowledging the public interest argument in favour of disclosure the Commissioner decided that, given the particular circumstances of the case, the public interest in maintaining the exemption outweighed the public interest in disclosure.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/360080/DECISION_NOTICE_FS50066295.pdf

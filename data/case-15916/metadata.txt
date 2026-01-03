@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2015-09-17
+Sector: Central government
+Decision: FOI 44: Not upheld
+Abstract: The complainant has requested information from HM Revenue and Customs (HMRC) about its calculation of losses sustained by a partnership. HMRC stated that the information, if held, would be exempt under section 44(1)(a) of the FOIA and explained that the duty to confirm or deny whether the information is held does not arise under section 44(2). The Commissioner’s decision is that HMRC was correct to refuse to confirm or deny that it holds the requested information under section 44(2)(a) of the FOIA.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1432828/fs_50579569.pdf

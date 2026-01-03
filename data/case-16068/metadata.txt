@@ -1,0 +1,6 @@
+Organisation: Information Commissioner's Office
+Date: 2015-07-29
+Sector: Other
+Decision: FOI 31: Not upheld, FOI 40: Not upheld
+Abstract: The complainant has requested information about an alleged data protection breach involving discs containing information relating to the deaths of Mark Duggan, Azelle Rodney and Robert Hamill. The ICO provided the complainant with some of the information he requested. It withheld the remaining information under section 31(1)(g) with subsection (2) (a) and (c), and section 40(2) of the Freedom of Information Act 2000 (FOIA). The Commissioner’s decision is that the ICO has correctly applied section 31(1)(g) with subsection 2(a) and (c), and section 40(2) FOIA to the withheld information. The Commissioner requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1432281/fs_50576961.pdf

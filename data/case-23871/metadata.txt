@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2005-06-10
+Sector: Central government
+Decision: FOI 1: Upheld
+Abstract: Complainant requested information used in order to determine his council tax band. The VOA had provided this on several occasions previously and the complainant was in fact disputing the information used to calculate the band. However, the FOI Act does not give the ICO powers to investigate the quality of information held by public authorities. Given that the VOA did not respond in 20 working days, the Decision Notice was issued without steps. The Information Tribunal has ruled on this decision and has dismissed this appeal.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/347700/76626 DN.pdf

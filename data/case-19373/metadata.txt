@@ -1,0 +1,6 @@
+Organisation: Ministry of Defence
+Date: 2013-01-07
+Sector: Central government
+Decision: FOI 41: Upheld, FOI 43: Not upheld
+Abstract: The complainant requested information about the winning bid supplied as part of a MOD procurement exercise. The MOD disclosed some information but refused to disclose the remainder citing a number of exemptions including sections 43 (commercial interests) and 41 (information provided in confidence). The Commissioner has only considered the MOD’s citing of those exemptions. The Commissioner’s decision is that the MOD was incorrect to rely on sections 43(2) and (41) to withhold some of the information in scope of the request. The Commissioner requires the MOD to disclose the information specified in the confidential schedule annexed to this notice, to ensure compliance with the legislation.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/792528/fs_50451496.pdf

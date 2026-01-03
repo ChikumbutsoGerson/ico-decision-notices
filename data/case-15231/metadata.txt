@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2016-03-22
+Sector: Central government
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested information relating to whether a named high profile individual held a British passport. The Home Office refused to confirm or deny whether it held this information and cited the exemption provided by section 40(5) of the FOIA. The Commissioner’s decision is that the Home Office cited section 40(5) correctly, so it was not obliged to confirm or deny whether the requested information was held.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1623808/fs50612473.pdf

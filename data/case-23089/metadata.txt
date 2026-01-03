@@ -1,0 +1,6 @@
+Organisation: Information Commissioner
+Date: 2008-01-08
+Sector: Other
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested the job titles and wages of the five most senior staff members in the Information Commissioner’s Office (ICO). The ICO disclosed the job titles and salary bands to the complainant but refused to disclose the exact salary details under section 40(2) of the Act ‘personal data’. The Commissioner has investigated and found that the ICO was correct to withhold the exact salary details under section 40 as disclosure would breach the first data protection principles. The Commissioner also found that the refusal notice breached the requirements of section 17 of the Act.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/426328/FS_50163927.pdf

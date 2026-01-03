@@ -1,0 +1,6 @@
+Organisation: Department for Business Enterprise and Regulatory Reform
+Date: 2009-03-31
+Sector: Central government
+Decision: FOI 17: Upheld, FOI 36: Not upheld
+Abstract: The complainant asked the then DTI for the names of creators of documents and folders on its internal Matrix electronic record and data management system. DTI refused to release the information, initially citing section 40 of the Act but later relying on 36 and 40. The Commissioner upheld the DTI’s decision that section 36(2)(c) was engaged in relation to all of the names of individuals who were creators of records on Matrix, and concluded that in all the circumstances of the case, the public interest in maintaining the exemption outweighed the public interest in releasing the information. He found the DTI to have breached section 17(1) (b) and (c) by failing to apply section 36 by the completion of the internal review. Information Tribunal appeal number EA/2009/0035 has been dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/459746/FS_50078514.pdf

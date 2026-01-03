@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2013-08-07
+Sector: Central government
+Decision: EIR 12(5)(d): Not upheld
+Abstract: The complainant has requested from HMRC the names of the ten entities who declared the highest total waste landfilled on returns for a specified quarter together with copies of the associated Landfill Tax Returns. HMRC claimed that the requested information was exempt from disclosure under regulations 12(5)(d) (confidentiality of proceedings) and 12(5)(e) (confidentiality of commercial or industrial information) of the EIR. They also argued that the exemption set out at section 44(1) (statutory prohibitions) would apply where it was decided that any part of the records should be processed in accordance with FOIA and the EIR. The Commissioner’s decision is that the EIR is the relevant access-regime in this case, that regulation 12(5)(d) is engaged and the public interest in maintaining the exception outweighs the public interest in disclosure. In light of this finding, the Commissioner has not gone on to assess HMRC’s application of regulation 12(5)(e) of the EIR. Furthermore, he does not require HMRC to take any steps as a result of this notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/888228/fer_0479391.pdf

@@ -1,0 +1,6 @@
+Organisation: Worcestershire County Council
+Date: 2006-05-31
+Sector: Local government
+Decision: FOI 1: Not upheld
+Abstract: The complainant requested various information about WCC's treatment of her mother. There is no evidence that the Complainant had any right to act on her mother's behalf, or that her mother has given consent for information about her care to be provided to the Complainant. The Complainant also asked for information about the complaint she had made to WCC about her mother's care. The Information Commissioner agreed that the bulk of the information could be withheld because it is the personal data of a third party and its release would breach the data protection principles. Some of the information is exempt from disclosure because it is the personal data of the complainant herself. This could be and was obtained by making a subject access request under section 7 of the Data Protection Act 1998. The Information Commissioner agreed with WCC's use of the exemption to withhold the information under section 40 of the Freedom of Information Act 2000.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/368802/DECISION_NOTICE_FS50085454.pdf

@@ -1,0 +1,6 @@
+Organisation: BBC
+Date: 2014-06-25
+Sector: Other
+Decision: FOI 31: Not upheld
+Abstract: The complainant has requested information relating to the reasons why some prosecutions for not having a TV licence failed. The BBC withheld this information under section 31, the exception relating to various law enforcement functions. The Commissioner’s decision is that the BBC is entitled to rely on the exception provided by section 31(1)(a) to withhold the requested information in its entirety. This provision exempts information, the disclosure of which, would prejudice the prevention and detection of crime. As the Commissioner is satisfied the information is exempt under section 31(1)(a), he has not gone on to consider the application of any of the other exemptions cited. The Commissioner does not require the public authority to take any further action in this matter. Information Tribunal appeal EA/2014/0183 dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1006234/fs_50539573.pdf

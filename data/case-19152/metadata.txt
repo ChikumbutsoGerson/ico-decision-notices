@@ -1,0 +1,6 @@
+Organisation: London Fire Brigade
+Date: 2013-02-27
+Sector: Local government
+Decision: FOI 40: Not upheld
+Abstract: The complainant has requested a copy of a fire investigation report. The London Fire Brigade (LFB) disclosed this report, but withheld some of the content of it under the exemption provided by section 40(2) (personal information) of the FOIA. The Commissioner’s decision is that section 40(2) was applied correctly and so LFB is not required to disclose any further information. Information Tribunal appeal EA/2013/0051 dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/806444/fs_50463724.pdf

@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2014-03-11
+Sector: Central government
+Decision: FOI 42: Not upheld
+Abstract: The complainant has requested the amount of VAT that HM Revenue and Customs (HMRC) estimated it might have to refund to investment trust companies depending on the result of ongoing litigation for the recovery of overpaid VAT. HMRC originally withheld the information under sections 31(1)(c) and (d) on the basis that its disclosure would prejudice the course of justice and the collection of taxes respectively. During the Commissioner’s investigation HMRC also applied section 42(1) on the grounds the information was also protected by legal professional privilege. The Commissioner’s decision is that HMRC has correctly withheld the information under section 42. Therefore he has not gone onto to consider the application of the exemptions provided by section 31. The Commissioner does not require HMRC to take any action in respect of this complaint.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/968252/fs_50514027.pdf

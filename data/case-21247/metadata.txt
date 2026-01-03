@@ -1,0 +1,6 @@
+Organisation: Royal Mail
+Date: 2011-03-30
+Sector: Private companies
+Decision: FOI 43: Not upheld
+Abstract: The complainant made a request to Royal Mail Group PLC (the “Royal Mail”) under the Freedom of Information Act 2000 (the “Act”) for a list of all current agreements held to deliver unaddressed mail in a certain postcode area.  Royal Mail confirmed that it held the requested information but stated that it believed it was exempt from disclosure by virtue of section 43(1) and section 43(2) of the Act. The Commissioner has concluded that section 43(1) is engaged and that the public interest is in favour of maintaining the exemption. The Commissioner finds that the exemption was correctly applied and he requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/600180/fs_50313967.pdf

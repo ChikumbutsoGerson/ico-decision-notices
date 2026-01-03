@@ -1,0 +1,6 @@
+Organisation: Information Commissioner
+Date: 2008-01-08
+Sector: Other
+Decision: FOI 40: Not upheld
+Abstract: The complainant made a request to the Information Commissioner’s Office (ICO) for the postcodes of all employees at the ICO. The ICO disclosed to the complainant the first half of the postcode but refused to disclose the second half under section 40(2) of the Act, ‘personal data’. The Commissioner has investigated and found that the information withheld is personal data and that disclosure would breach the first data protection and was therefore exempt under section 40(2) of the Act.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/426426/FS_50169424.pdf

@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2009-07-09
+Sector: Central government
+Decision: FOI 1: Not upheld, FOI 40: Not upheld
+Abstract: The complainant asked HM Revenue &amp; Customs (HMRC) to provide him with information about the ‘weeding’ of his tax files. HMRC provided him with relevant information but, when HMRC denied holding more information, he complained to the Commissioner. The Commissioner found that the Council was excluded from its duty to respond to the request under section 1(1)(a) by virtue of the provisions of section 40(5)(a) because if the information were held, it would constitute the personal data of the complainant.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/474446/FS50199605.pdf

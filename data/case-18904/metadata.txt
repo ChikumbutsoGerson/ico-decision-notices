@@ -1,0 +1,6 @@
+Organisation: Supreme Court
+Date: 2013-05-16
+Sector: Central government
+Decision: FOI 32: Not upheld
+Abstract: The complainant requested copies of the submissions from the appellants in a specified case. The Commissioner’s decision is that the section 32(1) FOIA exemption is engaged. As section 32 FOIA is an absolute exemption, the Commissioner did not proceed to consider the public interest, and concluded that UKSC had correctly withheld the requested information. The Commissioner does not require UKSC to take any action.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/867788/fs_50485583.pdf

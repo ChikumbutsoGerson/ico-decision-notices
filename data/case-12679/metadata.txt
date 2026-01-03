@@ -1,0 +1,6 @@
+Organisation: West Lancashire Borough Council
+Date: 2018-03-07
+Sector: Local government
+Decision: FOI 31: Upheld, FOI 40: Not upheld
+Abstract: The complainant requested information held by West Lancashire Borough Council (the council) relating to business (non-residential) property rates data. Whilst the council provided some information, it withheld certain information under section 30(1)(a)-prevention and detection of a crime and section 40(2)-personal information, of the FOIA. The Commissioner has decided that whilst the council was correct to apply section 31(1)(a), the public interest in the information being disclosed outweighs that in maintaining the exemption in this instance. However, the Commissioner has gone on to conclude that the council has correctly applied section 40(2) to information relating to sole traders and partnerships. The Commissioner requires the public authority to take the following steps to ensure compliance with the legislation: to disclose the withheld information to the complainant, with the relevant third party personal information redacted.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2258372/fs50685375.pdf

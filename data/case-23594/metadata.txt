@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2006-07-12
+Sector: Central government
+Decision: FOI 1: Not upheld
+Abstract: The complainant requested aggregated information relating to the total combined income declared and tax paid by the highest earners in the UK. The public authority replied that it did not hold the requested information, and additionally stated that it would be exempt from release if it was held. Having investigated the case the Commissioner has decided that HMRC does not hold the requested information, but failed to provide an adequate level of advice and assistance to the complainant. The Commissioner therefore requires the public authority to explain to the complainant why its systems do not permit the calculation of the requested sums in order to assist the modification or rephrasing of the request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/375564/DECISION_NOTICE_FS50075094.pdf

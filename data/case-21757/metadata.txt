@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2010-09-21
+Sector: Central government
+Decision: FOI 10: Upheld
+Abstract: The complainant made a request to Her Majesty’s Revenue and Customs (“the public authority”) for information about VAT liability of UK-based businesses which undertake betting exchange transactions for third parties. The public authority claimed that some information was held but was exempt by virtue of sections 35(1)(a) and 42(1). It also refused to confirm or deny whether further information was held by virtue of section 44(1)(a). This was later varied to sections 21, 31(1)(d) and 42(1) in respect of information the public authority confirmed it held, and 44(2) in respect of whether any further information is held. Reliance on sections 21 and 42 were not challenged by the complainant. The Commissioner’s decision is that the exemption at section 31(1)(d) is engaged but that the public interest in maintaining the exemption does not outweigh that in disclosure. He also finds that the public authority was incorrect to neither confirm nor deny that it holds any further information by virtue of section 44(2). The public authority’s handling of the request also resulted in breaches of certain procedural requirements of the Act as identified in this Notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/551866/FS_50261662.pdf

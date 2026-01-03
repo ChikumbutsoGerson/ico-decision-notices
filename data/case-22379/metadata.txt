@@ -1,0 +1,6 @@
+Organisation: NHS Information Centre
+Date: 2009-11-09
+Sector: Health
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 40: Partly upheld
+Abstract: The complainant requested information from an entry on the national register that was established under the National Registration Act 1939. Specifically he asked for information relating to a particular address, and the records of the people listed there. The public authority confirmed that it held information relevant to the request, but withheld it under sections 22, 40 and 41. During the course of the Commissioner’s investigation the public authority informed him that it was no longer relying upon sections 22 and 41, and was only relying upon sections 40(2) and 40(3)(a)(i). It also informed him that some of the withheld information related to deceased people. After investigating the case the Commissioner decided that the information relating to deceased people should be disclosed to the complainant. However, he also decided that the information relating to living individuals should be withheld under sections 40(2) and 40(3)(a)(i). The Commissioner also found that the NHSIC failed to meet the requirements of sections 1(1)(b), 10(1) and 17(1)(b). Information Tribunal appeal number EA/2009/0109 has been dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/499044/FS_50248664.pdf

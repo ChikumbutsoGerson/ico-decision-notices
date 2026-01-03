@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2007-12-19
+Sector: Central government
+Decision: FOI 31: Not upheld
+Abstract: The complainant requested details of items seized by HMRC at Bristol airport, Avonmouth and Portbury docks for the financial years 2004/05 and 2005/06. HMRC refused to disclose this information because it considered it to be exempt from disclosure on the basis of section 31(1)(a) (prevention or detection of crime). Having reviewed the withheld information the Commissioner has decided that HMRC appropriately relied upon section 31 when refusing the information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/421918/FS_50142321.pdf

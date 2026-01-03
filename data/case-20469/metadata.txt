@@ -1,0 +1,6 @@
+Organisation: National Audit Office
+Date: 2011-12-13
+Sector: Other
+Decision: FOI 44: Not upheld
+Abstract: The complainant made a request to the National Audit Office (“NAO”) for the identities of the largest businesses in the UK as mentioned in their report “Management of large business Corporation Tax”. The complainant also asked the NAO to specifically identify the companies who paid no corporation tax and those that paid less than £10 million per year. The NAO stated it did not hold information on the specific companies and their corporation tax payments and, whilst it did hold a list of the largest UK companies, this was being withheld under the section 44 and section 33 exemptions. The Commissioner’s decision is that section 44 by virtue of section 182 of the Finance Act 1989 is engaged and the NAO were correct to withhold the identities of the largest companies under this exemption. The Commissioner is also satisfied that the NAO does not hold the other information requested.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/682866/fs_50405369.pdf

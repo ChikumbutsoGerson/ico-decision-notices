@@ -1,0 +1,6 @@
+Organisation: Leeds City Council
+Date: 2007-04-10
+Sector: Local government
+Decision: FOI 1: Partly upheld
+Abstract: The complainant requested copies of the responses given to a market research exercise undertaken by Swift Research Ltd (“Swift”) on behalf of Leeds City Council (the “Council”).  The Council concluded that it did not hold the requested information, as it only asked Swift to provide it with a final report and not the completed questionnaires.  The Commissioner found that the questionnaire responses, however not the names and addresses of those asked to complete the survey or the respondents to it, were held by Swift on behalf of the Council.  The Commissioner therefore requires the Council to supply the complainant with the questionnaire responses, in such a way that individual respondents may not be identified.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/399280/DECISION_NOTICE_FS50118044.pdf

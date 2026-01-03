@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2016-03-31
+Sector: Central government
+Decision: FOI 16: Upheld, FOI 17: Upheld, FOI 36: Not upheld
+Abstract: The complainant requested training materials used for Immigration Presenting Officers. The Home Office refused this request and cited the exemption provided by section 36(2)(c) (prejudice to the effective conduct of public affairs) of the FOIA. The Commissioner’s decision is that the Home Office cited section 36(2)(c) correctly and so it was not obliged to disclose this information. However, the Commissioner also finds that the Home Office breached section 16(1) through failing to seek clarification of the scope of the request from the complainant when it was necessary to do so, and section 17(1) by failing to respond to the request within 20 working days. These breaches do not necessitate remedial action.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1624026/fs_50577532.pdf

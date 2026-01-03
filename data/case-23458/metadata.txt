@@ -1,0 +1,6 @@
+Organisation: Department for Environment Food and Rural Affairs
+Date: 2006-12-20
+Sector: Central government
+Decision: FOI 38: Not upheld
+Abstract: The complainant asked Defra for a copy of the list showing details of the producers to whom the farm ID numbers on eggs relate. Defra initially refused to provide the information, saying that it was personal information covered by the Data Protection Act. Defra subsequently decided that the request should have been dealt with under the Freedom of Information Act, but still declined to release the information, citing sections 38 and 43(2) of that Act. The Commissioner decided that section 38 was engaged in relation to the information sought and that the public interest lay in favour of maintaining that exemption. He also decided that section 40 was engaged in respect of certain personal information. Since those exemptions covered all of the information in question, he saw no need to consider whether section 43(2) was also engaged. The Commissioner welcomed Defra’s agreement to release to the complainant a list relating farm ID numbers to particular counties. However, he concluded that Defra had breached section 17 of the Act.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/387128/FS_50089403.pdf

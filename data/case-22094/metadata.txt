@@ -1,0 +1,6 @@
+Organisation: Cornwall Council
+Date: 2010-03-18
+Sector: Local government
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 44: Not upheld
+Abstract: The complainant requested information from the Council regarding its investigation into Ambient Pressure Diving Ltd. The Council refused to disclose the information on the basis that it was exempt under section 30 of the Act. During the course of the Commissioner’s investigation, some information was disclosed, and the Council also sought to rely on the exemptions contained at sections 43 and 44 of the Act to withhold the remaining information. The Council cited section 237 of the Enterprise Act 2002 as the relevant statutory bar on disclosure. The Commissioner found that the withheld information was exempt under section 44 of the Act. As section 44 is an ‘absolute’ exemption, there was no requirement to determine whether the public interest in maintaining the exemption outweighed the public interest in disclosure.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/524034/FS_50232320.pdf

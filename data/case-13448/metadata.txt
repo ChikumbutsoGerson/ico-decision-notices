@@ -1,0 +1,6 @@
+Organisation: West Midlands Police
+Date: 2017-08-14
+Sector: Police and criminal justice
+Decision: FOI 40: Upheld
+Abstract: The complainant has requested information about a recent promotion to Chief Inspector campaign from West Midlands Police (“WMP”). WMP provided most of the information but refused the name of a police force on the basis that it was personal information and therefore exempt by virtue of section 40(2) (personal information) of the FOIA. The Commissioner’s decision is that the WMP has incorrectly applied the exemption for personal data at section 40(2) of the FOIA as the withheld information is sufficiently anonymised to take it out of the definition of personal data. She therefore requires WMP to disclose the information withheld under section 40(2).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2014682/fs50673219.pdf

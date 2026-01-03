@@ -1,0 +1,6 @@
+Organisation: London Borough of Merton
+Date: 2016-09-05
+Sector: Local government
+Decision: EIR 5(3): Not upheld
+Abstract: The complainant has requested information or correspondence sent between the London Borough of Merton (the “Council”) and the Lawn Tennis Association (the “LTA”) in connection with the registration of a named tennis club as a tennis venue (place to play) and regarding any of its members. The Council initially refused this request under the EIR and the Data Protection Act 1998 (the “DPA”). However on review it considered that the whole request fell under the DPA. The Commissioner’s decision is that the request is for personal data and is therefore exempt under regulation 5(3) of the EIR. The Commissioner requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1624981/fer0628322.pdf

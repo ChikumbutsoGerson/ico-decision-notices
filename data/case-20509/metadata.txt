@@ -1,0 +1,6 @@
+Organisation: London Borough of Harrow
+Date: 2011-11-29
+Sector: Local government
+Decision: FOI 10: Upheld, FOI 17: Upheld, FOI 36: Upheld, FOI 42: Not upheld
+Abstract: The complainant requested copies of any correspondence between council officers or between council officers and councillors that relate in any way to requests for information that he had made about “the Challenge Panel papers”. The council relied on the exemption under section 36(2)(b)(i) and (ii). The Commissioner investigated and found that a small amount of the information was the complainant’s own personal data and needed to be considered separately under the Data Protection Act 1998 (“the DPA”). He also found that some of the withheld information was actually exempt under section 42(1) and the public interest favoured maintaining that exemption. In relation to the remaining information, the Commissioner found that section 36(2)(b)(i) and (ii) was engaged but the public interest favoured disclosure of the information. The council is required to disclose this information within 35 days. The Commissioner found breaches of section 1(1)(b), section 10(1) and 17(1). Information Tribunal appeal number EA/2012/0003 has been disposed of by way of a consent order.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/672184/fs_50381681.pdf

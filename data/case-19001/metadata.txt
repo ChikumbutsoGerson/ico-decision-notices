@@ -1,0 +1,6 @@
+Organisation: HM Revenue and Customs
+Date: 2013-04-08
+Sector: Central government
+Decision: FOI 10: Upheld, FOI 12: Not upheld
+Abstract: The complainant has requested information relating to a problem which occurred with National Insurance contributions following the installation of a new electronic system. The Commissioner’s decision is that Her Majesty’s Revenue &amp; Customs (HMRC) has correctly applied section 12(1) of the FOIA. However, the Commissioner also finds that HMRC has breached section 10(1) of the FOIA by not responding to the request within the statutory time frame. The Commissioner does not require any steps to be taken as a result of this decision notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/825064/fs_50459444.pdf

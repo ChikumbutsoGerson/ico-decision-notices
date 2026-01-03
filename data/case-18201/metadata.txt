@@ -1,0 +1,6 @@
+Organisation: National Archives
+Date: 2013-12-17
+Sector: Central government
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested extracts withheld from a file containing information relating to communications between the then Prime Minister and Jimmy Savile concerning tax deductions for charitable donations following his fundraising for Stoke Mandeville Hospital. The National Archives (TNA) withheld this information under the exemption provided by section 40(2) (personal information of third parties) of the FOIA. The Commissioner’s decision is that section 40(2) was cited correctly and so TNA was not required to disclose this information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/930858/fs_50497015.pdf

@@ -1,0 +1,6 @@
+Organisation: Homerton University Hospital NHS Foundation Trust
+Date: 2018-07-10
+Sector: Health
+Decision: FOI 41: Not upheld
+Abstract: The complainant has requested information about maternal deaths since 2013 and the serious incident reports. Homerton University Hospital NHS Foundation Trust (the Trust) provided the statistical information for Q1 of the request but refused to provide the serious incident reports for Q2 of the request. The Information Commissioner’s decision is that the requested information is exempt from disclosure by virtue of section 41 of the FOIA (information provided in confidence) to withhold the remaining information at Q2. The Commissioner does not require any steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2259443/fs50717470.pdf

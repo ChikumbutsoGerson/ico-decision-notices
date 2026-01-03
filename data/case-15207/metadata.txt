@@ -1,0 +1,6 @@
+Organisation: Rotherham NHS Foundation Trust
+Date: 2016-03-23
+Sector: Health
+Decision: FOI 1: Not upheld, FOI 40: Not upheld
+Abstract: The complainant requested information about the numbers of midwives suspended for bullying.  The Rotherham NHS Foundation Trust (the Trust) withheld the information, citing the exemption under section 40(2) of the FOIA (third party personal data) as its basis for doing so for part of the request and section 1 for the remainder of the request. The Commissioner’s decision is that the Trust has correctly applied section 40 (2) and section 1 of FOIA and does not therefore require the Trust to take any steps.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1624067/fs50608891.pdf

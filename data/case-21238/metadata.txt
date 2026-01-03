@@ -1,0 +1,6 @@
+Organisation: Northern Ireland Office
+Date: 2011-03-31
+Sector: Central government
+Decision: FOI 10: Upheld
+Abstract: The complainant requested information relating to firearm permits granted to individuals with criminal convictions. The Northern Ireland Office (the NIO) provided some information, but refused to disclose the remainder under section 40(2) of the Freedom of Information Act 2000 as it comprised sensitive personal data, disclosure of which would be unfair.  The Commissioner considers that the exemption at section 40(2) is engaged in this case in relation to some of the withheld information; however he considers that some information can be disclosed as it does not engage the section 40(2) exemption. The Commissioner requires the NIO to disclose this information to the complainant.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/596554/fs_50299060.pdf

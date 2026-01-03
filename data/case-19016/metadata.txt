@@ -1,0 +1,6 @@
+Organisation: Legal Services Commission
+Date: 2013-03-27
+Sector: Police and criminal justice
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested information from the Legal Services Commission (LSC) about legal aid payments in relation to named defendants and the nature of their cases. The LSC neither confirmed or denied holding the requested information. The Commissioner’s decision is that confirmation or denial would disclose third party personal data and that the disclosure of this personal data would be in breach of the first data protection principle. His decision therefore is that the LSC correctly refused the request for information under section 40(5)(b)(i) of the FOIA. He requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/820948/fs_50470255.pdf

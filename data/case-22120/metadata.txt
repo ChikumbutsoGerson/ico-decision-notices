@@ -1,0 +1,6 @@
+Organisation: Ministry of Defence
+Date: 2010-03-02
+Sector: Central government
+Decision: FOI 17: Upheld, FOI 37: Not upheld, FOI 41: Not upheld
+Abstract: The complainant requested various pieces of information relating to communications between HRH The Prince of Wales and the public authority. The public authority withheld the relevant information held on the basis of the exemptions sections 37(1)(a) (Communications with the Royal Household), 40(2) (Personal data), and 41 (Information provided in confidence). The Commissioner finds that a substantial part of the relevant information was correctly withheld on the basis of the exemption at section 41, and the remainder was also correctly withheld on the basis of the exemption at section 37(1)(a). He however finds the public authority in breach of section 17(1) (late reliance on the exemption from the duty to confirm or deny if information is held) and 17(1)(b) (late reliance on an exemption from disclosure) of the Act.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/519428/FS_50139606.pdf

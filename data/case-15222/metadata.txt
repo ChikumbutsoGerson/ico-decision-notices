@@ -1,0 +1,6 @@
+Organisation: Cabinet Office
+Date: 2016-03-22
+Sector: Central government
+Decision: FOI 23: Not upheld, FOI 24: Not upheld
+Abstract: The complainant has requested Sir Nigel Sheinwald’s report on data sharing between the British government and US corporations. It initially refused the request citing section 21. It directed the complainant to a summary of the report available online. At internal review, it revised its position. It said that any information not already released in the summary was exempt under section 23 (security bodies’ information) and section 24 (safeguarding national security). During the Commissioner’s investigation, it introduced reliance on section 27 (international relations) and section 35 (formulation/development government policy) in the alternative to section 24). The Commissioner’s decision is that the Cabinet Office is entitled to rely on sections 23 and 24 as its basis for withholding the requested information. No steps are required.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1623829/fs_50591408.pdf

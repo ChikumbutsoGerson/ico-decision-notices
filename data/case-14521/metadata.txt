@@ -1,0 +1,6 @@
+Organisation: Cornwall Council
+Date: 2016-10-04
+Sector: Local government
+Decision: EIR 12(4)(b): Not upheld
+Abstract: The complainant has requested the location of a named council officer on a given day, reports relating to a specified planning application, and correspondence between the named council officer and third parties. Cornwall Council (the council) initially withheld the location of the officer under regulation 13 as it considered that it was personal data, it provided some information and withheld other material under regulation 12(4)(b) as it would be manifestly unreasonable to provide the information. The complainant asked the Commissioner to investigate the application of regulation 12(4)(b).  The Commissioner’s decision is that the council was correct to rely on the exception in this case to withhold the requested information. Information Tribunal appeal EA/2016/0263 withdrawn.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1625168/fer0628339.pdf

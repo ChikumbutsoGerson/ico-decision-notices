@@ -1,0 +1,6 @@
+Organisation: General Medical Council
+Date: 2007-01-03
+Sector: Health
+Decision: FOI 40: Not upheld
+Abstract: The complainant made a request for “the name of the Medical Screener to whom the complaint about me was referred.”  The public authority refused to release this information citing the exemptions provided at section 40 of the Act for personal data and at section 44 of the Act for prohibitions on disclosure. The Commissioners decision is to uphold the public authority’s application of section 40(2) to withhold the information.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/389480/FS_50090630.pdf

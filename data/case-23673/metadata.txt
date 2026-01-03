@@ -1,0 +1,6 @@
+Organisation: City and County of Swansea
+Date: 2006-04-27
+Sector: Local government
+Decision: FOI 31: Not upheld
+Abstract: The complainant requested two reports compiled by the Royal Society for the Prevention of Accidents into public safety at Swansea Marina. The Council confirmed that one such report was held but was exempt from disclosure under the exemptions at sections 31(1)(c) (prejudice to the administration of justice) and evidence submitted to a Coroner's inquest its release at the same time of the request would be likely to prejudice that inquest, but the report would subsequently be released. The Council acknowledged a public interest in disclosure, but concluded that the public interest in allowing the inquest to proceed without prejudice outweighed that in favour of disclosure. The Commissioner's decision is that, at the time that the request was made, the Council applied the Act correctly in withholding the report by virtue of the exemption at section 31 of the Act.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/365960/DECISION_NOTICE_FS50082845.pdf

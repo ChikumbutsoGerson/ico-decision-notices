@@ -1,0 +1,6 @@
+Organisation: Department of Health
+Date: 2006-05-04
+Sector: Central government
+Decision: FOI 1: Upheld
+Abstract: The complainant requested a list of NHS suppliers together with fax and telephone numbers. Although the list of NHS suppliers was provided, the fax and telephone numbers were refused on the grounds that the information comprised personal data and that disclosure would breach the Data Protection Act. The Commissioner contacted the public authority which advised him that the true ground for refusal was that this information was not held by them, but rather by a private sector contractor. The Commissioner was not persuaded that the information was not held by the public authority. Moreover he was not persuaded that disclosure of the requested information would breach the Data Protection Act. He therefore upheld the complaint.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/367038/DECISION_NOTICE_FS50063717_VERSION2.pdf

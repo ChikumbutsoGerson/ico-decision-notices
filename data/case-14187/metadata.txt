@@ -1,0 +1,6 @@
+Organisation: Independent Police Complaints Commission
+Date: 2017-01-16
+Sector: Police and criminal justice
+Decision: FOI 10: Upheld, FOI 40: Not upheld
+Abstract: The complainant has requested information about the duties, remuneration and responsibilities of an individual employed by the Independent Police Complaints Commission (IPCC). The IPCC disclosed some information but withheld the remainder, citing the exemption at section 40(2) (personal information) of the FOIA. The Information Commissioner’s decision is that the IPCC was entitled to rely upon section 40(2) to withhold the information. However, by failing to issue a response within the statutory 20 working day timescale, the IPCC breached section 10(1).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1625828/fs50650446.pdf

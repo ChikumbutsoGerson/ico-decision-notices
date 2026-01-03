@@ -1,0 +1,6 @@
+Organisation: Legal Services Commission
+Date: 2006-10-23
+Sector: Police and criminal justice
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested information on the amount of money his opponent in legal proceedings had received in legal aid. The Legal Services Commission refused the request on the basis that the information constituted personal data about the complainant’s opponent and so was exempt under section 40(2) of the Act. The Commissioner agrees with the LSC that the information is personal data. Furthermore, although it is likely that some of the information requested was already known by the complainant as a consequence of his involvement in the legal proceedings, disclosing the information to the public at large, which is the test under section 40(2), would breach the Data Protection Act 1998. Therefore the information is exempt and the Commissioner upholds the LSC’s decision to refuse the request.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/383306/DECISION_NOTICE_FS50076855.pdf

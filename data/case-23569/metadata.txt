@@ -1,0 +1,6 @@
+Organisation: Denbighshire County Council
+Date: 2006-07-27
+Sector: Local government
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested information relating to the unexpected retirement of the Corporate Director of Lifelong Learning at Denbighshire County Council ("DCC").  Although DCC released some information in response to this request, it withheld other information.  DCC argued that the withheld information was personal data and that disclosure would breach the Data Protection Act.  It specified FOIA Section 40 as the relevant exemption from its duty to disclose this information. The Commissioner’s decision is that the public authority was correct when it cited Section 40(2) as its basis for withholding the information that the complainants requested. However, the Commissioner finds that it failed to comply with Section 17(1)(b), Section 17(7)(a) and Section 17(7)(b) of the Act when it did not specify which exemption it sought to apply to the requested information and when it did not provide the complainants with information about its review procedure and about the right to complain to the Information Commissioner’s office.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/374290/DECISION_NOTICE_FS50068239.pdf

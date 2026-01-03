@@ -1,0 +1,6 @@
+Organisation: General Medical Council
+Date: 2016-10-24
+Sector: Health
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested information about the qualifications of a named doctor.  The General Medical Council (GMC) withheld the information, citing the exemption under section 40(2) of the FOIA (third party personal data) as its basis for doing so. The Commissioner’s decision is that the GMC has correctly applied this exemption and does not need to take any further action.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1625310/fs50639366.pdf

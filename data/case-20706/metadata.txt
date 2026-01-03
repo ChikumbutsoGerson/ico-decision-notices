@@ -1,0 +1,6 @@
+Organisation: Northern Ireland Water
+Date: 2011-10-05
+Sector: Other
+Decision: FOI 40: Not upheld
+Abstract: The complainant requested the name of an individual within Northern Ireland Water (“NI Water”) who had sent certain emails in connection with a previous request the complainant had made.  NI Water withheld that information under section 40 of the FOIA (personal information of third parties). The Information Commissioner’s decision is that NI Water correctly applied the above exemption to the withheld information. The Information Commissioner requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/657288/FER_0357934.pdf

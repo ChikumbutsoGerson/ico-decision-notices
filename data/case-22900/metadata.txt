@@ -1,0 +1,6 @@
+Organisation: Ministry of Justice
+Date: 2008-07-03
+Sector: Central government
+Decision: FOI 12: Not upheld
+Abstract: The complainant requested information about cases held on the Clearing House Case Management System. Some of the information requested by the complainant was disclosed, but other information was withheld on the basis that an automated search for this information was not within the capabilities of the Clearing House Case Management System and a manual search for this information would exceed the cost limit. The Commissioner finds that the cost estimate made by the public authority was accurate and that the public authority complied with the duty to provide advice and assistance.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/443772/FS_50130305.pdf

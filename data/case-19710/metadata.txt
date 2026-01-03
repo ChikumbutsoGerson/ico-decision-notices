@@ -1,0 +1,6 @@
+Organisation: Department for Transport
+Date: 2012-08-30
+Sector: Central government
+Decision: FOI 1: Upheld, FOI 41: Upheld, FOI 43: Upheld
+Abstract: The complainant made a freedom of information request to the Department for Transport (DfT) for reports produced by National Air Traffic Services Ltd on its methodology for assessing third party risks at airports in the event of an aircraft crash. The DfT disclosed several reports falling within the scope of the request although some information was redacted under the section 43 (Commercial interests) and section 41 (Information provided in confidence) exemptions because it said that the information had been obtained under a commercial licence from a third party supplier. The Commissioner has investigated the complaint and found that neither exemption is engaged. The Commissioner’s decision is that the DfT has breached section 1 of FOIA by failing to disclose the information which it had redacted from the reports falling within the scope of the request. The Commissioner requires the public authority to disclose to the complainant full copies of the reports falling within the scope of the request with the exception of individual’s names and annex B of R &amp; D Report 0007 being removed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/755190/fs_50449512.pdf

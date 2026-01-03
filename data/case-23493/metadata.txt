@@ -1,0 +1,6 @@
+Organisation: Epsom and St Helier University Hospitals NHS Trust
+Date: 2006-10-25
+Sector: Health
+Decision: FOI 41: Not upheld
+Abstract: The decision concerns a request made for records held by an NHS Trust relating to an individual, now deceased. The request was refused on the grounds that a duty of confidence was owed to the deceased and that as this would still be actionable the information was therefore exempt under section 41 of the Act. After requesting a copy of the withheld information and a further explanation of the refusal the Commissioner concluded that the section 41 exemption was valid. In addition, some of the requested information was subject to legal professional privilege and was therefore exempt under section 42. However, the Commissioner also concluded that the Trust had not fully complied with section 17 of the Act when refusing the original request. The Information Tribunal has ruled on this decision and has dismissed the appeal.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/382914/DECISION_NOTICE_FS50071069.pdf

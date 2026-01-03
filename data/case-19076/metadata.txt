@@ -1,0 +1,6 @@
+Organisation: NHS Bristol
+Date: 2013-03-19
+Sector: Health
+Decision: FOI 40: Not upheld
+Abstract: The complainant made a request to NHS Bristol for information regarding a report into allegations made concerning breaches of the Code of Conduct for NHS Managers. NHS Bristol refused the request under the exemptions in section 31(1)(g) (law enforcement), section 40(2) (personal information) and section 41 (information provided in confidence). The Commissioner has investigated the complaint and found that the information is exempt from disclosure under section 40(2) as it is the personal data of a third party. The Commissioner requires no steps to be taken.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/822712/fs_50475328.pdf

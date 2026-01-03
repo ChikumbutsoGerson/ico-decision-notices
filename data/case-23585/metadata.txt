@@ -1,0 +1,6 @@
+Organisation: North Yorkshire Police
+Date: 2006-07-20
+Sector: Police and criminal justice
+Decision: FOI 21: Upheld
+Abstract: The complainant requested information related to police injury awards, which the public authority withheld under sections 21 and 40. The Commissioner has found that section 21 was applied correctly in that the information in question is indeed available elsewhere. However, section 40 has not been applied correctly in that the disclosure of the personal data in question would not contravene the data protection principles. The public authority is therefore required to disclose the information withheld under section 40 within 35 days of the date of this notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/376544/DECISION_NOTICE_FS50086060.pdf

@@ -1,0 +1,6 @@
+Organisation: Mid Devon District Council
+Date: 2006-05-04
+Sector: Local government
+Decision: FOI 1: Upheld
+Abstract: The complainant's request for a list of council houses was refused on the basis that, combined with other information which the complainant might possess or have access to (such as the Electoral Roll), the requested information was personal data of which the complainant was not the subject. It was argued by the council that disclosure would breach the data protection principles. The Commissioner agreed that the requested information constituted personal information but found that providing the list of properties was not sorted by the characteristics of tenants (such as 'asylum seeker' or 'ex-offender') there would be unlikely to be any unfairness to those tenants. The Commissioner therefore upheld the complaint.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/368606/DECISION_NOTICE_FS50082890.pdf

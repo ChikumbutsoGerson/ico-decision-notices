@@ -1,0 +1,6 @@
+Organisation: University of Cambridge
+Date: 2015-06-16
+Sector: Education
+Decision: FOI 38: Upheld, FOI 40: Not upheld, FOI 43: Upheld
+Abstract: The complainant requested information on animal research conducted by the university. The university refused disclosure under s38(1)(b), s40(2) and s43(2) FOIA. The Commissioner’s decision is that the university incorrectly relied upon s38 and s43 to withhold the information and that s40(2) applies to some items of personal data. The Commissioner requires the university to disclose the information that has been withheld under s38 and s43 apart from that which is subject to the exemption at s40(2). The public authority must take these steps within 35 calendar days of the date of this decision notice. Failure to comply may result in the Commissioner making written certification of this fact to the High Court pursuant to section 54 of the Act and may be dealt with as a contempt of court.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/1431951/fs_50564059.pdf

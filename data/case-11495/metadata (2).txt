@@ -1,0 +1,6 @@
+Organisation: West Midlands Police
+Date: 2019-01-17
+Sector: Police and criminal justice
+Decision: FOI 31: Not upheld, FOI 40: Upheld
+Abstract: The complainant requested information relating to an historic police investigation and trial. West Midlands Police (“WMP”) disclosed the majority of the requested information, but it withheld the names of two alleged police informants under the exemption at section 30(2)(b) (investigations and proceedings) and private addresses contained within court transcripts, under section 40(2) (personal information). The Commissioner’s decision is that WMP was entitled to rely on section 30(2)(b) to withhold information, but that section 40(2) was not engaged.  The Commissioner requires WMP to disclose to the complainant the address information which has previously been withheld under section 40(2).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/2614185/fs50776969.pdf

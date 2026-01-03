@@ -1,0 +1,6 @@
+Organisation: Information Commissioner
+Date: 2012-01-12
+Sector: Other
+Decision: FOI 40: Not upheld, FOI 44: Not upheld
+Abstract: The complainant requested the names of the journalists that were identified by the ICO in Operation Motorman, whose generic details were provided in its What Price Privacy? report. The ICO confirmed that it held this information, but argued that it was exempt by virtue of section 40(2) [the ‘third party personal data’ exemption]. The Commissioner finds that the ICO correctly withheld the information by virtue of section 40(2). He has also found that the information could also be correctly withheld by virtue of section 44(1). He requires no remedial steps to be taken. Information Tribunal appeal GIA/702/2014 dismissed.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/694626/fs_50422884.pdf

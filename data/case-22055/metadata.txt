@@ -1,0 +1,6 @@
+Organisation: Environment Agency
+Date: 2010-03-31
+Sector: Central government
+Decision: EIR 12(4)(e): Not upheld, EIR 12(5)(b): Not upheld, EIR 14: Upheld
+Abstract: The complainant requested information in relation to non-prosecution concerning illegal landfill gas emissions at Welbeck landfill site. The Environment Agency refused to disclose this information on the basis that regulation 12(4)(e) of the EIR applied, and the public interest in maintaining the exception outweighed the public interest in disclosure. After investigating the case the Commissioner decided that both regulations 12(4)(e) and 12(5)(b) were engaged, and that the public interest in maintaining the exceptions outweighed the public interest in disclosing the information. Therefore he has decided that the Environment Agency was correct to withhold the information in question.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/518154/FER_0220864.pdf

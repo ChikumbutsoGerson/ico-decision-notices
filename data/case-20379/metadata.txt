@@ -1,0 +1,6 @@
+Organisation: Foreign and Commonwealth Office
+Date: 2012-01-16
+Sector: Central government
+Decision: EIR 12(5)(a): Not upheld, EIR 13: Not upheld, FOI 27: Not upheld, FOI 40: Not upheld
+Abstract: The complainant requested information from the Foreign and Commonwealth Office (FCO) about a number of companies and developments on the Turks and Caicos Islands. The FCO provided some information but withheld the remainder on the basis that it was exempt from disclosure on the basis of section 27 (international relations) and section 40 (personal data) of the Act. The Commissioner decided that some of the withheld information was in fact environmental information and thus this should have been considered under the Environmental Information Regulations. Nevertheless the Commissioner is satisfied that this environmental information is exempt from disclosure under the equivalent provisions in that legislation, regulation 12(5)(a) and 13(1).
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/689138/fs_50385845.pdf

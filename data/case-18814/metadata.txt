@@ -1,0 +1,6 @@
+Organisation: Home Office
+Date: 2013-06-17
+Sector: Central government
+Decision: FOI 17: Upheld, FOI 21: Not upheld
+Abstract: The complainant requested submissions to Home Office Ministers regarding the proposed filtering mechanism set out in the draft Communications Data Bill. In particular the complainant sought (a) submissions on the operation of the mechanism; (b) submissions on the risks associated with the mechanism; and (c) submissions on the costs of operating the mechanism. The Home Office withheld information falling within the scope of parts (a) and (b) on the basis of section 35(1)(a) (government policy) of FOIA but refused to confirm or deny whether it held any further information on the basis of section 23(5) (security bodies) of FOIA. The Home Office argued that all of the information it held falling within the scope of part (c) was available online and thus was exempt on the basis of section 21 (information reasonably accessible via other means). The Commissioner is satisfied that the Home Office is entitled to rely on all three of these exemptions. However, by only citing section 21 during the course of the Commissioner’s investigation the Home Office has breached section 17(1) of FOIA by failing to issue a timely refusal notice.
+PDF URL: https://ico.org.uk/media2/migrated/decision-notices/872660/fs_50474177.pdf
